@@ -1,0 +1,96 @@
+name: Esquema nodo v1 (KiCad 9)
+
+# Convierte el esquema a formato KiCad 9, pasa ERC, exporta PDF/netlist/BOM,
+# compara el netlist con tools/design.py y guarda los resultados en la rama.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [hardware/esquema-v1]
+    paths:
+      - 'hardware/kicad/nodo_v1/**'
+      - 'hardware/kicad/tools/**'
+      - '!hardware/kicad/nodo_v1/out/**'
+      - '.github/workflows/esquema-nodo-v1.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: esquema-nodo-v1-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  esquema:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: KiCad 9 (imagen oficial)
+        run: docker pull kicad/kicad:9.0
+
+      - name: Conversión a KiCad 9, ERC y exportes
+        run: |
+          P=hardware/kicad/nodo_v1
+          rm -rf $P/out && mkdir -p $P/out
+          docker run --rm -u 0 -e HOME=/tmp -v "$PWD":/w -w /w/$P kicad/kicad:9.0 bash -c '
+            set -x
+            kicad-cli version > out/kicad_version.txt
+            for f in *.kicad_sch; do kicad-cli sch upgrade "$f" >> out/upgrade.log 2>&1 || echo "upgrade $f falló" >> out/upgrade.log; done
+            kicad-cli sch erc --format json --severity-all --units mm -o out/erc.json obd.kicad_sch
+            kicad-cli sch erc --format report --severity-all --units mm -o out/erc.rpt obd.kicad_sch
+            kicad-cli sch export pdf -o out/nodo_v1_esquema.pdf obd.kicad_sch
+            kicad-cli sch export netlist --format kicadsexpr -o out/nodo_v1.net obd.kicad_sch
+            kicad-cli sch export bom --fields "Reference,Value,Footprint,MPN,\${QUANTITY}" --group-by "Value,Footprint" --ref-range-delimiter "" -o out/nodo_v1_bom.csv obd.kicad_sch
+            chmod -R a+rw out . 
+          '
+          sudo chmod -R a+rw $P || true
+
+      - name: Netlist frente al diseño
+        run: |
+          P=hardware/kicad/nodo_v1
+          python3 hardware/kicad/tools/check.py $P/out/nodo_v1.net | tee $P/out/netlist_check.txt
+
+      - name: Resumen ERC
+        id: erc
+        run: |
+          P=hardware/kicad/nodo_v1
+          python3 - <<'PY' | tee $P/out/erc_resumen.txt
+          import json, collections
+          d = json.load(open('hardware/kicad/nodo_v1/out/erc.json'))
+          c = collections.Counter(); t = collections.Counter()
+          for s in d.get('sheets', []):
+              for v in s.get('violations', []):
+                  c[v['severity']] += 1; t[(v['severity'], v['type'])] += 1
+          print('Severidad:', dict(c))
+          for (sev, typ), n in sorted(t.items()):
+              print(f'{sev:8} {n:4}  {typ}')
+          open('/tmp/erc_errors', 'w').write(str(c.get('error', 0)))
+          PY
+          echo "errors=$(cat /tmp/erc_errors)" >> $GITHUB_OUTPUT
+
+      - name: Guardar resultados en la rama
+        if: always()
+        run: |
+          git config user.name "avo-cad-bot"; git config user.email "avo-cad-bot@users.noreply.github.com"
+          P=hardware/kicad/nodo_v1
+          T=$(mktemp -d); cp -r $P/. $T/
+          git fetch origin ${{ github.ref_name }}
+          git reset -q --hard origin/${{ github.ref_name }}
+          cp -r $T/. $P/
+          git add -A $P
+          git commit -m "esquema nodo v1: resultados de KiCad 9 de ${GITHUB_SHA::7} (ERC errores: ${{ steps.erc.outputs.errors }}) [skip ci]" || echo "sin cambios"
+          git push origin HEAD:${{ github.ref_name }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esquema-nodo-v1
+          path: hardware/kicad/nodo_v1/out
+
+      - name: Resultado
+        run: |
+          if [ "${{ steps.erc.outputs.errors }}" != "0" ]; then
+            echo "::error title=ERC::El esquema tiene ${{ steps.erc.outputs.errors }} errores de ERC (ver out/erc.rpt)"
+            exit 1
+          fi
