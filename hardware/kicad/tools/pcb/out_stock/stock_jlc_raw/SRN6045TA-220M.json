@@ -1,0 +1,219 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 1,
+   "list": [
+    {
+     "componentId": 2135877,
+     "componentLibraryType": "expand",
+     "stockCount": 2652,
+     "componentTypeEn": "Power Inductors",
+     "erpComponentName": "22uH \u00b120% 3.3A",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/power-inductors_bourns-srn6045ta-220m_C2044314.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3843
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.3078
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 999,
+       "productPrice": 0.2751
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": 1999,
+       "productPrice": 0.225
+      },
+      {
+       "startNumber": 2000,
+       "endNumber": 4999,
+       "productPrice": 0.2068
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1959
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1000,
+       "endNumber": 1999,
+       "productPrice": 0.2167
+      },
+      {
+       "startNumber": 2000,
+       "endNumber": 4999,
+       "productPrice": 0.1992
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1887
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 999,
+       "productPrice": 0.265
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3702
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2965
+      }
+     ],
+     "firstSortAccessId": "85c6b138230a4e15a2194c0849a3d6ae",
+     "secondSortAccessId": "b3e40b0323bb4714b4f411a802fab96e",
+     "canPresaleNumber": 2596,
+     "componentProductType": 0,
+     "mergedComponentCode": "",
+     "urlSuffix": "BOURNS-SRN6045TA220M/C2044314",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": "",
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 1000,
+     "shopCostPrice": 0.95028,
+     "preMinPurchaseNum": 24,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.3843,
+     "componentCode": "C2044314",
+     "componentBrandEn": "BOURNS",
+     "componentModelEn": "SRN6045TA-220M",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8781292067194851328-C2044314-front.jpg?x-oss-date=20261209T230818Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=1801b0d4777f9fed3d277ccabbec280cc78d97ae5cebb1c3be5c400946cba007",
+     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410010302_BOURNS-SRN6045TA-220M_C2044314.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8589871585596104704-C2044314.pdf?response-content-disposition=attachment%3B%20filename%3DC2044314.pdf%3B%20filename%2A%3DUTF-8%27%27C2044314.pdf&x-oss-date=20261209T230818Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d2fae0ded68894d367d8c2072fe86556ca7775941f53731e03f6f566b2e51e9a",
+     "dataManualOfficialLink": "",
+     "componentName": "BOURNS SRN6045TA-220M",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8781292068042100736-C2044314-front.jpg?x-oss-date=20261209T230818Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=520f5d3bf5cbdebaaf1d4dbd3c73ce77ef919b6545879d431cad9a5bb4590a7e",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SMD,6x6mm",
+     "describe": "2.3A 22uH 3.3A 96m\u03a9 \u00b120% SMD,6x6mm Power Inductors ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Current - Saturation(Isat)",
+       "attribute_value_name": "3.3A"
+      },
+      {
+       "attribute_name_en": "Inductance",
+       "attribute_value_name": "22uH"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Tolerance",
+       "attribute_value_name": "\u00b120%"
+      },
+      {
+       "attribute_name_en": "Current Rating",
+       "attribute_value_name": "2.3A"
+      },
+      {
+       "attribute_name_en": "Application Grade",
+       "attribute_value_name": "Automotive Grade"
+      },
+      {
+       "attribute_name_en": "DC Resistance(DCR)",
+       "attribute_value_name": "96m\u03a9"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Power Inductors",
+     "secondSortName": "Inductors, Coils, Chokes",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>SRN6045TA-220M</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "SRN6045TA-220M"
+ },
+ "message": null
+}

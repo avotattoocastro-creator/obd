@@ -1,0 +1,218 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 1,
+   "list": [
+    {
+     "componentId": 164371,
+     "componentLibraryType": "expand",
+     "stockCount": 3958,
+     "componentTypeEn": "Interface - Specialized",
+     "erpComponentName": "L9637 \u5355\u7247\u603b\u7ebf\u9a71\u52a8\u5668\uff0c\u5e26ISO 9141\u63a5\u53e3",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/interface-specialized_stmicroelectronics-e-l9637d013tr_C153038.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 1.726
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 1.4642
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 1.3006
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 1.1338
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 1.0585
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 1.0258
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 1.4105
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 1.6626
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 1.0922
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 1.2529
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.9881
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 1.0197
+      }
+     ],
+     "firstSortAccessId": "2ade39b3eb5f47a0b806a0d0611c9b6c",
+     "secondSortAccessId": "3cc82ecca1c1418d9f8a90b8626689ab",
+     "canPresaleNumber": 3763,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "STMicroelectronics-EL9637D013TR/C153038",
+     "leastPatchNumber": 0,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 5.2301,
+     "preMinPurchaseNum": 6,
+     "minPurchaseNum": 1,
+     "initialPrice": 1.726,
+     "componentCode": "C153038",
+     "componentBrandEn": "STMicroelectronics",
+     "componentModelEn": "E-L9637D013TR",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8582981019267420160-C153038/C153038-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230800Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=fc151d6c76b8fda52123a245742b6cd276d0486a42b6c7cba3ef4616f8ff3066",
+     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_STMicroelectronics-E-L9637D013TR_C153038.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588879839713902592-C153038.pdf?response-content-disposition=attachment%3B%20filename%3DC153038.pdf%3B%20filename%2A%3DUTF-8%27%27C153038.pdf&x-oss-date=20261209T230800Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=63f673088a690c3e995c925979efbaf5ef026b3cde77b8c6fc926cca156e06a1",
+     "dataManualOfficialLink": "",
+     "componentName": "ST E-L9637D013TR",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8582981020253081600-C153038/C153038-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230800Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=86e81c80afc1dacf7902ed70e0c9a28bd012963aecbb29d0c928f7e19ae88993",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SOIC-8",
+     "describe": "-40\u2103~+150\u2103 3mA 4.5V~36V 50Kbps Wake-up function SOIC-8 Interface - Specialized ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-40\u2103~+150\u2103"
+      },
+      {
+       "attribute_name_en": "Data Rate",
+       "attribute_value_name": "50Kbps"
+      },
+      {
+       "attribute_name_en": "Voltage - Supply",
+       "attribute_value_name": "4.5V~36V"
+      },
+      {
+       "attribute_name_en": "Supply Current",
+       "attribute_value_name": "3mA"
+      },
+      {
+       "attribute_name_en": "Features",
+       "attribute_value_name": "Wake-up function"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Interface - Specialized",
+     "secondSortName": "Interface",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "E-<span class='lucene_highlight_class'>L9637D013TR</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "L9637D013TR"
+ },
+ "message": null
+}

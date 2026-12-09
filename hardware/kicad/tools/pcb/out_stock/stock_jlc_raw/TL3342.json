@@ -1,0 +1,1374 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 7,
+   "list": [
+    {
+     "componentId": 3101686,
+     "componentLibraryType": "expand",
+     "stockCount": 3996,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "5.2*5.2*1.54mm \u7acb\u8d34 \u8f7b\u89e6\u5f00\u5173",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f260qg_C2886894.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 1.016
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.8098
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.7051
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.6021
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.5415
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.5088
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.58
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.6793
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.9787
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.4902
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.5217
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.7801
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": 3855,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "ESwitch-TL3342F260QG/C2886894",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 4000,
+     "shopCostPrice": 2.00272,
+     "preMinPurchaseNum": 9,
+     "minPurchaseNum": 1,
+     "initialPrice": 1.016,
+     "componentCode": "C2886894",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F260QG",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583592790865821696-C2886894/C2886894-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=659f6afb860c4c170c70906e23d5cda28068fefd018c51f802a5c9b6f0311418",
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2109061530_E-Switch-TL3342F260QG_C2886894.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588944810992947201-C2886894.pdf?response-content-disposition=attachment%3B%20filename%3DC2886894.pdf%3B%20filename%2A%3DUTF-8%27%27C2886894.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=8fb1a0f188523cfbbad219e0e78adf7dab38115819b5dd70bf42a0cff46a4516",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F260QG",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583592791729848320-C2886894/C2886894-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=9b38543b4112d4c7de028ca4c2e6b7f39cf8a2d16fab39d42e68b52c6cb084c9",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+     "describe": "-20\u2103~+70\u2103 1.54mm 100,000 cycles 12V 2.6N 5.2mm 5.2mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "with Bracket",
+       "attribute_value_name": "Without Bracket"
+      },
+      {
+       "attribute_name_en": "Switch Height",
+       "attribute_value_name": "1.54mm"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      },
+      {
+       "attribute_name_en": "Actuator/Cap Color",
+       "attribute_value_name": "Yellow"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "2.6N"
+      },
+      {
+       "attribute_name_en": "Length",
+       "attribute_value_name": "5.2mm"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 cycles"
+      },
+      {
+       "attribute_name_en": "Width",
+       "attribute_value_name": "5.2mm"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F260QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3101687,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "TL3342F500QG",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f500qg_C2886895.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2863
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2765
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.27
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2601
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2758
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2664
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": "",
+     "urlSuffix": "ESwitch-TL3342F500QG/C2886895",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": "",
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 4000,
+     "shopCostPrice": 0.0,
+     "preMinPurchaseNum": 13,
+     "minPurchaseNum": 13,
+     "initialPrice": 0.7362,
+     "componentCode": "C2886895",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F500QG",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021200_E-Switch-TL3342F500QG_C2886895.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590196547708219392-C2886895.pdf?response-content-disposition=attachment%3B%20filename%3DC2886895.pdf%3B%20filename%2A%3DUTF-8%27%27C2886895.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d0ef9d66296fc9846b7fc23646db8433f7bfa36c1c0c3cc08782f3d0703ee166",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F500QG",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "-",
+     "describe": "-20\u2103~+70\u2103 12V 50mA 5N Gull Wing Round Button SPST-NO Surface Mount,Vertical - Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "5N"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST - Normally Open"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F500QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3101688,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "TL3342F320QG",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f320qg_C2886896.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.7362
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2863
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2765
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.27
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2601
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2758
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.7092
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2664
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": "",
+     "urlSuffix": "ESwitch-TL3342F320QG/C2886896",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": "",
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 4000,
+     "shopCostPrice": 0.0,
+     "preMinPurchaseNum": 13,
+     "minPurchaseNum": 13,
+     "initialPrice": 0.7362,
+     "componentCode": "C2886896",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F320QG",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2404021200_E-Switch-TL3342F320QG_C2886896.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590196790302838784-C2886896.pdf?response-content-disposition=attachment%3B%20filename%3DC2886896.pdf%3B%20filename%2A%3DUTF-8%27%27C2886896.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=295a36d0c53bafaa5bd4bf8bc6356bb725c3728d71e89a5b5f94a532b9f51db1",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F320QG",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "-",
+     "describe": "-20\u2103~+70\u2103 12V 3.2N 50mA Gull Wing Round Button SPST-NO Surface Mount,Vertical - Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "with Bracket",
+       "attribute_value_name": "Without Bracket"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST-NO"
+      },
+      {
+       "attribute_name_en": "Switch Height",
+       "attribute_value_name": "1.54mm"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "3.2N"
+      },
+      {
+       "attribute_name_en": "Length",
+       "attribute_value_name": "5.2mm"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 cycles"
+      },
+      {
+       "attribute_name_en": "With Lamp",
+       "attribute_value_name": "No"
+      },
+      {
+       "attribute_name_en": "Width",
+       "attribute_value_name": "5.2mm"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F320QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3101689,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "12V 50mA",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f450qg_C2886897.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.9374
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.7477
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.6512
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.5579
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.5007
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.4712
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.5374
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.6273
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.903
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.4539
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.4823
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.7202
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": -140,
+     "componentProductType": 0,
+     "mergedComponentCode": "",
+     "urlSuffix": "ESwitch-TL3342F450QG/C2886897",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": "",
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 4000,
+     "shopCostPrice": 2.69943,
+     "preMinPurchaseNum": 13,
+     "minPurchaseNum": 13,
+     "initialPrice": 0.7477,
+     "componentCode": "C2886897",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F450QG",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583884928291782656-C2886897/C2886897-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=92341923fa22ff227268830c846f366c1cd3b41ed92c9d35a9f8c429d65db227",
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2205161616_E-Switch-TL3342F450QG_C2886897.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8590196966685499392-C2886897.pdf?response-content-disposition=attachment%3B%20filename%3DC2886897.pdf%3B%20filename%2A%3DUTF-8%27%27C2886897.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=96ae80bd48515f4f1f6f5e85c2a36c524ae8ab9599708d645a9ac02caf24967b",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F450QG",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583884929134432256-C2886897/C2886897-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=ea515a61f56902a644dc19f87cf45486fd03f7d2ab58a2674df5d60e5e17136b",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+     "describe": "-20\u2103~+70\u2103 1.54mm 100,000 cycles 12V 4.5N 5.2mm 50mA Gull Wing Round Button SPST-NO Surface Mount,Vertical SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "4.5N"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 Cycles"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST - Normally Open"
+      },
+      {
+       "attribute_name_en": "Switch Height",
+       "attribute_value_name": "1.54mm"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      },
+      {
+       "attribute_name_en": "Width",
+       "attribute_value_name": "5.2mm"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F450QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3101690,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "5.2*5.2*1.54mm \u7acb\u8d34 \u8f7b\u89e6\u5f00\u5173",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342f160qg_C2886898.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.5775
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.5645
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.5563
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 0.5465
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 0.5465
+      },
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 0.5465
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 0.5264
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.5359
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.5563
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 0.5264
+      },
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 0.5264
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.5437
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": -73,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "ESwitch-TL3342F160QG/C2886898",
+     "leastPatchNumber": 0,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 4000,
+     "shopCostPrice": 2.8718,
+     "preMinPurchaseNum": 16,
+     "minPurchaseNum": 16,
+     "initialPrice": 0.5645,
+     "componentCode": "C2886898",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F160QG",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583600962141360128-C2886898/C2886898-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=40eefe91ad5cfc2804feea27044baa176f3ebe1ebde624c79d2f59d27448ab14",
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2109061530_E-Switch-TL3342F160QG_C2886898.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588945756027412480-C2886898.pdf?response-content-disposition=attachment%3B%20filename%3DC2886898.pdf%3B%20filename%2A%3DUTF-8%27%27C2886898.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d8b5e7e010b7f2b900e72bcb6eeca7215e223587a6e0eff03a65ec73149eb8c6",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F160QG",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583600963000651776-C2886898/C2886898-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=167674ff73809c4eba688fb81e96858caea6e558ae86dde9c977ee393b902da9",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SMD-4P,5.2x5.2mm",
+     "describe": "-20\u2103~+70\u2103 1.54mm 1.6N 100,000 cycles 12V 5.2mm 5.2mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "with Bracket",
+       "attribute_value_name": "Without Bracket"
+      },
+      {
+       "attribute_name_en": "Switch Height",
+       "attribute_value_name": "1.54mm"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      },
+      {
+       "attribute_name_en": "Actuator/Cap Color",
+       "attribute_value_name": "Yellow"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "1.6N"
+      },
+      {
+       "attribute_name_en": "Length",
+       "attribute_value_name": "5.2mm"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 cycles"
+      },
+      {
+       "attribute_name_en": "Width",
+       "attribute_value_name": "5.2mm"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F160QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 4935721,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "TL3342AF160QG",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/tactile-switches_e-switch-tl3342af160qg_C4364807.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.289
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.289
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.289
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.289
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.289
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.289
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2784
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2784
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.2784
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.2784
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.2784
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2784
+      }
+     ],
+     "firstSortAccessId": "40dca760dc0b4eeabb9db4593427352f",
+     "secondSortAccessId": "a1d999237cf24332971a76b137b80868",
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "ESwitch-TL3342AF160QG/C4364807",
+     "leastPatchNumber": 5,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 3000,
+     "shopCostPrice": 0.0,
+     "preMinPurchaseNum": 32,
+     "minPurchaseNum": 32,
+     "initialPrice": 0.289,
+     "componentCode": "C4364807",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342AF160QG",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": "",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8755891077406564352-C4364807.pdf?response-content-disposition=attachment%3B%20filename%3DC4364807.pdf%3B%20filename%2A%3DUTF-8%27%27C4364807.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=754847e84bd45d440d49e84d4b7eb594590555fa65c7fcb75d8e122f714ee150",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342AF160QG",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "-",
+     "describe": "-20\u2103~+70\u2103 1.6N 100,000 cycles 12V 50mA Gull Wing Round Button SPST Surface Mount,Vertical - Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "1.6N"
+      },
+      {
+       "attribute_name_en": "IP Rating",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 cycles"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>AF160QG",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3219983,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Tactile Switches",
+     "erpComponentName": "TL3342F160QG/TR",
+     "componentSource": "shop",
+     "lcscGoodsUrl": null,
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.6135
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.6135
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.6135
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2389
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2291
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2258
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2175
+      },
+      {
+       "startNumber": 200,
+       "endNumber": 499,
+       "productPrice": 0.2301
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.591
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 199,
+       "productPrice": 0.591
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.591
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2207
+      }
+     ],
+     "firstSortAccessId": "3db4bff6cfd743f6af1575bf175e9774",
+     "secondSortAccessId": "cfa9bf2378174788abc09e74d45d5b30",
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "ESwitch-TL3342F160QGTR/C2918453",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 1000,
+     "shopCostPrice": 0.001,
+     "preMinPurchaseNum": 15,
+     "minPurchaseNum": 15,
+     "initialPrice": 0.6135,
+     "componentCode": "C2918453",
+     "componentBrandEn": "E-Switch",
+     "componentModelEn": "TL3342F160QG/TR",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": null,
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588920092155383808-C2918453.pdf?response-content-disposition=attachment%3B%20filename%3DC2918453.pdf%3B%20filename%2A%3DUTF-8%27%27C2918453.pdf&x-oss-date=20261209T230822Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=867df9e7c459017bfc2fdd08eeb26b3bb739f9786abe14307f88da623a331558",
+     "dataManualOfficialLink": "",
+     "componentName": "E-Switch TL3342F160QG/TR",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "SMD-4P,5.2x5.2",
+     "describe": "-20\u2103~+70\u2103 1.54mm 1.6N 100,000 Cycles 12V 5.2mm 5.2mm 50mA Gull Wing No Round Button SPST - Normally Open Surface Mount,Vertical Without Bracket SMD-4P,5.2x5.2 Tactile Switches ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-20\u2103~+70\u2103"
+      },
+      {
+       "attribute_name_en": "Contact Current",
+       "attribute_value_name": "50mA"
+      },
+      {
+       "attribute_name_en": "Termination Style",
+       "attribute_value_name": "Gull Wing"
+      },
+      {
+       "attribute_name_en": "Voltage Rating",
+       "attribute_value_name": "12V"
+      },
+      {
+       "attribute_name_en": "Actuator Style",
+       "attribute_value_name": "Round Button"
+      },
+      {
+       "attribute_name_en": "with Bracket",
+       "attribute_value_name": "Without Bracket"
+      },
+      {
+       "attribute_name_en": "Circuit",
+       "attribute_value_name": "SPST - Normally Open"
+      },
+      {
+       "attribute_name_en": "Switch Height",
+       "attribute_value_name": "1.54mm"
+      },
+      {
+       "attribute_name_en": "Mounting Type",
+       "attribute_value_name": "Surface Mount,Vertical"
+      },
+      {
+       "attribute_name_en": "Operating Force",
+       "attribute_value_name": "1.6N"
+      },
+      {
+       "attribute_name_en": "Length",
+       "attribute_value_name": "5.2mm"
+      },
+      {
+       "attribute_name_en": "Life",
+       "attribute_value_name": "100,000 Cycles"
+      },
+      {
+       "attribute_name_en": "With Lamp",
+       "attribute_value_name": "No"
+      },
+      {
+       "attribute_name_en": "Width",
+       "attribute_value_name": "5.2mm"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Tactile Switches",
+     "secondSortName": "Switches",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>TL3342</span>F160QG/TR",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "TL3342"
+ },
+ "message": null
+}

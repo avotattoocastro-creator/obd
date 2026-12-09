@@ -1,0 +1,6740 @@
+{
+ "date_utc": "2026-12-09 23:07 UTC",
+ "api": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList",
+ "parts": {},
+ "search": {
+  "STM32H563VIT6": [
+   {
+    "lcsc": "C6937834",
+    "mpn": "STM32H563VIT6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      28.2774
+     ],
+     [
+      10,
+      27.8112
+     ],
+     [
+      12,
+      27.8112
+     ],
+     [
+      14,
+      27.8112
+     ],
+     [
+      16,
+      27.8112
+     ],
+     [
+      18,
+      27.8112
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 250MHz 2MB 32 Bit 640KB 80 ARM Cortex-M33 Built-in+External FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "ESP32-C6-MINI-1-N4": [
+   {
+    "lcsc": "C5736265",
+    "mpn": "ESP32-C6-MINI-1-N4",
+    "maker": "Espressif Systems",
+    "package": "SMD-53P",
+    "stock": 1888,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      3.9918
+     ],
+     [
+      10,
+      3.4912
+     ],
+     [
+      30,
+      3.2343
+     ],
+     [
+      100,
+      2.8924
+     ],
+     [
+      650,
+      2.7697
+     ],
+     [
+      1300,
+      2.7157
+     ]
+    ],
+    "describe": "-106dBm -40℃~+85℃ 2.4GHz 21dBm 354mA 3V~3.6V 71mA ESP32-C6FH4 Integrated Bluetooth function、Integrated Zigbee function On-board PCB Antenna UART、SPI、I2C、GPIO、I2S SMD-53P WiFi Modules ROHS"
+   }
+  ],
+  "LMR36510ADDAR": [
+   {
+    "lcsc": "C1858393",
+    "mpn": "LMR36510ADDAR",
+    "maker": "Texas Instruments",
+    "package": "SOP-8-EP",
+    "stock": 30,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      2.0941
+     ],
+     [
+      10,
+      1.7701
+     ],
+     [
+      30,
+      1.5673
+     ],
+     [
+      100,
+      1.3612
+     ],
+     [
+      500,
+      1.2679
+     ],
+     [
+      1000,
+      1.227
+     ]
+    ],
+    "describe": "-40℃~+125℃@(TJ) 1 1A 1V~61.75V 26uA 4.2V~65V 400kHz Adjustable Buck Buck Built-in Yes SOP-8-EP DC-DC Converters ROHS"
+   }
+  ],
+  "LM74700QDBVRQ1": [
+   {
+    "lcsc": "C22468156",
+    "mpn": "MX74700T",
+    "maker": "Wuxi Maxinmicro",
+    "package": "SOT-23-6",
+    "stock": 114128,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.5465
+     ],
+     [
+      10,
+      0.4139
+     ],
+     [
+      30,
+      0.3501
+     ],
+     [
+      100,
+      0.2929
+     ],
+     [
+      500,
+      0.2716
+     ],
+     [
+      1000,
+      0.2618
+     ]
+    ],
+    "describe": "-40℃~+150℃ 100V 13V 2.37A 2.3A 29mV 3.2V~100V 300uA 3mA External FET Reverse current blocking、Reverse polarity protection、With enable SOT-23-6 ORing Controllers ROHS"
+   },
+   {
+    "lcsc": "C2941042",
+    "mpn": "LM74700QDBVRQ1",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 2086,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      2.611
+     ],
+     [
+      10,
+      2.3362
+     ],
+     [
+      30,
+      2.1644
+     ],
+     [
+      100,
+      1.9337
+     ],
+     [
+      500,
+      1.8552
+     ],
+     [
+      1000,
+      1.8209
+     ]
+    ],
+    "describe": "-40℃~+150℃ 11mA 15V 2.37A 20mV 3.2V~65V 65V 80uA External FET Reverse current blocking、Reverse polarity protection、With enable SOT-23-6 ORing Controllers ROHS"
+   }
+  ],
+  "TLV75733PDBVR": [
+   {
+    "lcsc": "C485517",
+    "mpn": "TLV75733PDBVR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-5",
+    "stock": 67137,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2041
+     ],
+     [
+      50,
+      0.1571
+     ],
+     [
+      150,
+      0.1342
+     ],
+     [
+      500,
+      0.1137
+     ],
+     [
+      3000,
+      0.1082
+     ],
+     [
+      6000,
+      0.1048
+     ]
+    ],
+    "describe": "-40℃~+125℃@(Tj) 1 1A 3.3V 40uA 46dB@(100kHz) 5.5V 650mV@(1A) 71.5uVrms Fixed Positive Under Voltage Lockout、Over Current Protection、Over Temperature Protection、Soft Start SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+   },
+   {
+    "lcsc": "C55114420",
+    "mpn": "TPTLV75733PDBVR",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23-5",
+    "stock": 2875,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2497
+     ],
+     [
+      50,
+      0.1952
+     ],
+     [
+      150,
+      0.1719
+     ],
+     [
+      500,
+      0.1429
+     ],
+     [
+      3000,
+      0.1298
+     ],
+     [
+      6000,
+      0.1221
+     ]
+    ],
+    "describe": "SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+   },
+   {
+    "lcsc": "C54539933",
+    "mpn": "TLV75733PDBVR-MS",
+    "maker": "MSKSEMI",
+    "package": "SOT-23-5",
+    "stock": 2604,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1185
+     ],
+     [
+      50,
+      0.0941
+     ],
+     [
+      150,
+      0.082
+     ],
+     [
+      500,
+      0.0728
+     ],
+     [
+      3000,
+      0.0655
+     ],
+     [
+      6000,
+      0.0619
+     ]
+    ],
+    "describe": "SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+   },
+   {
+    "lcsc": "C189779",
+    "mpn": "PTLV75733PDBVR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-5",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.4398
+     ],
+     [
+      10,
+      0.3603
+     ],
+     [
+      30,
+      0.3261
+     ],
+     [
+      100,
+      0.2836
+     ],
+     [
+      500,
+      0.2646
+     ],
+     [
+      1000,
+      0.2533
+     ],
+     [
+      3000,
+      0.2508
+     ],
+     [
+      6000,
+      0.2494
+     ]
+    ],
+    "describe": "1 1A 3.3V 46dB@(100kHz)、52dB@(1MHz) 475mV@(1A) 5.5V Fixed Positive SOT-23-5 Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS"
+   }
+  ],
+  "W25Q128JVSIQ": [
+   {
+    "lcsc": "C97521",
+    "mpn": "W25Q128JVSIQ",
+    "maker": "Winbond Elec",
+    "package": "SOIC-8-208mil",
+    "stock": 72423,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      2.1448
+     ],
+     [
+      10,
+      1.8634
+     ],
+     [
+      30,
+      1.6638
+     ],
+     [
+      100,
+      1.4822
+     ],
+     [
+      500,
+      1.3988
+     ],
+     [
+      1000,
+      1.3644
+     ]
+    ],
+    "describe": "-40℃~+85℃ 100,000 cycles 120ms@(32KB) 128Mbit 133MHz 1uA 2.7V~3.6V 20 Years 3ms Power-on reset、Hardware write protection、Software write protection、Write enable latch、Absolute write protection SPI SOIC-8-208mil NOR FLASH ROHS"
+   },
+   {
+    "lcsc": "C113767",
+    "mpn": "W25Q128JVSIQ",
+    "maker": "Winbond Elec",
+    "package": "SOIC-8-208mil",
+    "stock": 63,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      2.6797
+     ],
+     [
+      10,
+      2.2364
+     ],
+     [
+      30,
+      1.9583
+     ],
+     [
+      90,
+      1.6736
+     ],
+     [
+      540,
+      1.5444
+     ],
+     [
+      990,
+      1.4888
+     ]
+    ],
+    "describe": "-40℃~+85℃ 100,000 cycles 10uA 128Mbit 133MHz 2.7V~3.6V 20 Years 3ms SPI SOIC-8-208mil NOR FLASH ROHS"
+   },
+   {
+    "lcsc": "C2921483",
+    "mpn": "W25Q128JVSIQTR -YJLTY",
+    "maker": "Winbond Elec",
+    "package": "SOIC-8-208mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.1207
+     ],
+     [
+      10,
+      0.9162
+     ],
+     [
+      30,
+      0.8131
+     ],
+     [
+      100,
+      0.7117
+     ],
+     [
+      500,
+      0.5857
+     ],
+     [
+      1000,
+      0.5546
+     ]
+    ],
+    "describe": "-40℃~+85℃ 100,000 cycles 128Mbit 133MHz 1uA 2.7V~3.6V 20 Years SPI SOIC-8-208mil NOR FLASH ROHS"
+   },
+   {
+    "lcsc": "C2613931",
+    "mpn": "W25Q128JVSIQ",
+    "maker": "Winbond Elec",
+    "package": "SOIC-8-208mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.1109
+     ],
+     [
+      10,
+      0.9391
+     ],
+     [
+      30,
+      0.8426
+     ],
+     [
+      90,
+      0.7362
+     ],
+     [
+      540,
+      0.6888
+     ],
+     [
+      990,
+      0.6659
+     ]
+    ],
+    "describe": "SOIC-8-208mil Non-Volatile Memory (ROM) ROHS"
+   },
+   {
+    "lcsc": "C9900161531",
+    "mpn": "W25Q128JVSIQ",
+    "maker": "JLCPCB Assembly",
+    "package": "SOIC-8_208-mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOIC-8_208-mil New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900245429",
+    "mpn": "W25Q128JVSIQ",
+    "maker": "JLCPCB Assembly",
+    "package": "SOP-8-208mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOP-8-208mil SMT ROHS"
+   },
+   {
+    "lcsc": "C2441428",
+    "mpn": "W25Q128JVSIQ TR",
+    "maker": "Winbond Elec",
+    "package": "SOIC-8-208mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.0749
+     ],
+     [
+      10,
+      0.89
+     ],
+     [
+      30,
+      0.7869
+     ],
+     [
+      100,
+      0.6724
+     ],
+     [
+      500,
+      0.6201
+     ],
+     [
+      1000,
+      0.5972
+     ]
+    ],
+    "describe": "-40℃~+85℃ 100,000 cycles 128Mbit 133MHz 1uA 2.7V~3.6V 20 Years 3ms Power-on reset、Hardware Write Protection、Software Write Protection、Write enable latch、Absolute Write Protection、Power lock protection SPI SOIC-8-208mil NOR FLASH ROHS"
+   },
+   {
+    "lcsc": "C9900336020",
+    "mpn": "W25Q128JVSIQ_16MB",
+    "maker": "JLCPCB Assembly",
+    "package": "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL SMT ROHS"
+   },
+   {
+    "lcsc": "C9900049713",
+    "mpn": "W25Q128JVSIQ(Programmed)",
+    "maker": "JLCPCB Assembly",
+    "package": "SOP8-208Mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOP8-208Mil New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900315310",
+    "mpn": "XM25QH128D/W25Q128JVSIQ",
+    "maker": "JLCPCB Assembly",
+    "package": "SOP-8-208mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOP-8-208mil SMT ROHS"
+   }
+  ],
+  "ATECC608B-MAHDA": [
+   {
+    "lcsc": "C1518773",
+    "mpn": "ATECC608B-MAHDA-S",
+    "maker": "Microchip Tech",
+    "package": "UDFN-8(2x3)",
+    "stock": 2797,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.6851
+     ],
+     [
+      10,
+      1.425
+     ],
+     [
+      30,
+      1.2614
+     ],
+     [
+      100,
+      1.0929
+     ],
+     [
+      500,
+      1.0176
+     ],
+     [
+      1000,
+      0.9849
+     ]
+    ],
+    "describe": "-40℃~+85℃ 150nA 2V~5.5V I2C、1-Wire SHA-256、ECDSA、ECDH、HMAC、AES-128 Unique ID、Anti-copy protection、Secure key storage、Secure boot verification、Security counter UDFN-8(2x3) Security Verification / Encryption ICs ROHS"
+   },
+   {
+    "lcsc": "C17561150",
+    "mpn": "ATECC608B-MAHDA-T",
+    "maker": "Microchip Tech",
+    "package": "UDFN-8(2x3)",
+    "stock": 562,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.8421
+     ],
+     [
+      10,
+      1.5444
+     ],
+     [
+      30,
+      1.3595
+     ],
+     [
+      100,
+      1.1681
+     ],
+     [
+      500,
+      1.083
+     ],
+     [
+      1000,
+      1.0454
+     ]
+    ],
+    "describe": "-40℃~+85℃ 150nA 2V~5.5V I2C、1-Wire SHA-256、ECDSA、ECDH、HMAC、AES-128 Unique ID、Anti-copy protection、Secure key storage、Secure boot verification、Security counter UDFN-8(2x3) Security Verification / Encryption ICs ROHS"
+   }
+  ],
+  "TCAN1462DRQ1": [
+   {
+    "lcsc": "C22445414",
+    "mpn": "TCAN1462DRQ1",
+    "maker": "Texas Instruments",
+    "package": "SOIC-8",
+    "stock": 40,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.371
+     ],
+     [
+      10,
+      1.2254
+     ],
+     [
+      30,
+      1.088
+     ],
+     [
+      100,
+      0.9849
+     ],
+     [
+      500,
+      0.944
+     ],
+     [
+      1000,
+      0.9227
+     ]
+    ],
+    "describe": "-40℃~+150℃ 1 14uA 4.5V~5.5V 70mA 8Mbps CAN FD Transceiver Low-power mode、Wake-up function、TXD dominant timeout、ESD Protection、Undervoltage Protection、Thermal shutdown protection、Bus Fault Protection、Integrated level shifting、Hot-swap protection SOIC-8 CAN Transceivers ROHS"
+   }
+  ],
+  "TJA1463AT": [
+   {
+    "lcsc": "C3233821",
+    "mpn": "TJA1463AT/0Z",
+    "maker": "NXP Semicon",
+    "package": "SOIC-14",
+    "stock": 6007,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.1648
+     ],
+     [
+      10,
+      0.9554
+     ],
+     [
+      30,
+      0.8409
+     ],
+     [
+      100,
+      0.7117
+     ],
+     [
+      500,
+      0.6528
+     ],
+     [
+      1000,
+      0.6266
+     ]
+    ],
+    "describe": "-40℃~+150℃ 2uA 4.5V~5.5V 70mA 8Mbps CAN FD Transceiver SOIC-14 CAN Transceivers ROHS"
+   },
+   {
+    "lcsc": "C3216139",
+    "mpn": "TJA1463ATK/0Z",
+    "maker": "NXP Semicon",
+    "package": "HVSON-14-EP(3x4.5)",
+    "stock": 138,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.919
+     ],
+     [
+      10,
+      1.6196
+     ],
+     [
+      30,
+      1.4331
+     ],
+     [
+      100,
+      1.2417
+     ],
+     [
+      500,
+      1.155
+     ],
+     [
+      1000,
+      1.119
+     ]
+    ],
+    "describe": "-40℃~+150℃ 26uA 4.5V~5.5V 70mA 8Mbps CAN FD Transceiver HVSON-14-EP(3x4.5) CAN Transceivers ROHS"
+   }
+  ],
+  "L9637D013TR": [
+   {
+    "lcsc": "C153038",
+    "mpn": "E-L9637D013TR",
+    "maker": "STMicroelectronics",
+    "package": "SOIC-8",
+    "stock": 3958,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.726
+     ],
+     [
+      10,
+      1.4642
+     ],
+     [
+      30,
+      1.3006
+     ],
+     [
+      100,
+      1.1338
+     ],
+     [
+      500,
+      1.0585
+     ],
+     [
+      1000,
+      1.0258
+     ]
+    ],
+    "describe": "-40℃~+150℃ 3mA 4.5V~36V 50Kbps Wake-up function SOIC-8 Interface - Specialized ROHS"
+   }
+  ],
+  "USBLC6-2SC6": [
+   {
+    "lcsc": "C2827654",
+    "mpn": "USBLC6-2SC6",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23-6",
+    "stock": 173353,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0449
+     ],
+     [
+      100,
+      0.0357
+     ],
+     [
+      300,
+      0.0311
+     ],
+     [
+      3000,
+      0.0272
+     ],
+     [
+      6000,
+      0.0259
+     ],
+     [
+      9000,
+      0.0249
+     ]
+    ],
+    "describe": "-55℃~+125℃ 0.35pF 12V 150W 2 5V 6A 6V 80nA ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C2687116",
+    "mpn": "USBLC6-2SC6",
+    "maker": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "package": "SOT-23-6",
+    "stock": 147298,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0478
+     ],
+     [
+      100,
+      0.0385
+     ],
+     [
+      300,
+      0.0338
+     ],
+     [
+      3000,
+      0.0244
+     ],
+     [
+      6000,
+      0.0231
+     ],
+     [
+      9000,
+      0.0221
+     ]
+    ],
+    "describe": "0.35pF、0.8pF 100nA 150W@8/20us 15V 2 5V 6A@8/20us 6V ESD SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5180249",
+    "mpn": "USBLC6-2SC6-ES",
+    "maker": "ElecSuper",
+    "package": "SOT-23-6L",
+    "stock": 98143,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0367
+     ],
+     [
+      200,
+      0.0284
+     ],
+     [
+      600,
+      0.0238
+     ],
+     [
+      3000,
+      0.021
+     ],
+     [
+      9000,
+      0.0185
+     ],
+     [
+      21000,
+      0.0172
+     ]
+    ],
+    "describe": "-40℃~+85℃ 0.6pF 15V 1uA 2 4.5A 5V 6V 70W@8/20us ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5261088",
+    "mpn": "USBLC6-2SC6",
+    "maker": "HXY MOSFET",
+    "package": "SOT-23-6L",
+    "stock": 66547,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0408
+     ],
+     [
+      50,
+      0.0331
+     ],
+     [
+      150,
+      0.029
+     ],
+     [
+      500,
+      0.0264
+     ],
+     [
+      3000,
+      0.0192
+     ],
+     [
+      6000,
+      0.0179
+     ]
+    ],
+    "describe": "0.5pF、0.8pF 14V 1uA 2 5V 6A 6V Bidirectional ESD IEC 61000-4-2 SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C21713975",
+    "mpn": "USBLC6-2SC6",
+    "maker": "GOODWORK",
+    "package": "SOT-23-6",
+    "stock": 28991,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0391
+     ],
+     [
+      100,
+      0.0313
+     ],
+     [
+      300,
+      0.0274
+     ],
+     [
+      3000,
+      0.0239
+     ],
+     [
+      6000,
+      0.0215
+     ],
+     [
+      9000,
+      0.0203
+     ]
+    ],
+    "describe": "-55℃~+125℃ 0.6pF 14V 2 4.5A@8/20us 500nA 5V 60W@8/20us 6V IEC 61000-4-2、IEC 61000-4-5 TVS Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C558442",
+    "mpn": "TPUSBLC6-2SC6",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23-6",
+    "stock": 13860,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0462
+     ],
+     [
+      100,
+      0.0365
+     ],
+     [
+      300,
+      0.0318
+     ],
+     [
+      3000,
+      0.0284
+     ],
+     [
+      6000,
+      0.0254
+     ],
+     [
+      9000,
+      0.0241
+     ]
+    ],
+    "describe": "-55℃~+125℃ 0.35pF、0.8pF 100nA 15V 2 5V 9V ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C48971164",
+    "mpn": "USBLC6-2SC6",
+    "maker": "Slkor(SLKORMICRO Elec.)",
+    "package": "SOT-23-6L",
+    "stock": 10695,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0365
+     ],
+     [
+      200,
+      0.029
+     ],
+     [
+      600,
+      0.0248
+     ],
+     [
+      3000,
+      0.0208
+     ],
+     [
+      9000,
+      0.0185
+     ],
+     [
+      21000,
+      0.0174
+     ]
+    ],
+    "describe": "-40℃~+125℃ 0.4pF、0.8pF 100nA 13V 2 5V 6A@8/20us 78W@8/20us 9V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5310974",
+    "mpn": "USBLC6-2SC6Y",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23-6",
+    "stock": 8891,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2031
+     ],
+     [
+      50,
+      0.1614
+     ],
+     [
+      150,
+      0.1435
+     ],
+     [
+      500,
+      0.1211
+     ],
+     [
+      3000,
+      0.0953
+     ],
+     [
+      6000,
+      0.0894
+     ]
+    ],
+    "describe": "-55℃~+125℃ 0.6pF、1pF 12V 150W@8/20us 5V 6.5V 80nA 9A@8/20us IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C3029034",
+    "mpn": "USBLC6-2SC6-MS",
+    "maker": "MSKSEMI",
+    "package": "SOT-23-6",
+    "stock": 5118,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0676
+     ],
+     [
+      100,
+      0.0558
+     ],
+     [
+      300,
+      0.0499
+     ],
+     [
+      3000,
+      0.0349
+     ],
+     [
+      6000,
+      0.0313
+     ],
+     [
+      9000,
+      0.0295
+     ]
+    ],
+    "describe": "-40℃~+125℃ 0.8pF 150W 15V 1uA 2 4.5A 5V 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C7519",
+    "mpn": "USBLC6-2SC6",
+    "maker": "STMicroelectronics",
+    "package": "SOT-23-6L",
+    "stock": 3791,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1732
+     ],
+     [
+      50,
+      0.1362
+     ],
+     [
+      150,
+      0.1182
+     ],
+     [
+      500,
+      0.102
+     ],
+     [
+      3000,
+      0.0976
+     ],
+     [
+      6000,
+      0.0949
+     ]
+    ],
+    "describe": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS"
+   }
+  ],
+  "NUP2105LT1G": [
+   {
+    "lcsc": "C233494",
+    "mpn": "SZNUP2105LT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 173491,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0562
+     ],
+     [
+      100,
+      0.0436
+     ],
+     [
+      300,
+      0.0372
+     ],
+     [
+      3000,
+      0.032
+     ],
+     [
+      6000,
+      0.03
+     ],
+     [
+      9000,
+      0.0288
+     ]
+    ],
+    "describe": "100nA 2 24V 30pF 32V 350W@8/20us 44V 8A@8/20us Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C2890118",
+    "mpn": "NUP2105LT1G",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23",
+    "stock": 117029,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0535
+     ],
+     [
+      100,
+      0.0427
+     ],
+     [
+      300,
+      0.0372
+     ],
+     [
+      3000,
+      0.0324
+     ],
+     [
+      6000,
+      0.031
+     ],
+     [
+      9000,
+      0.0298
+     ]
+    ],
+    "describe": "-55℃~+125℃ 2 24V 25pF 26.7V 300W@8/20us 43V 7A 80nA Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C14486",
+    "mpn": "NUP2105LT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 76182,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0743
+     ],
+     [
+      100,
+      0.0609
+     ],
+     [
+      300,
+      0.054
+     ],
+     [
+      3000,
+      0.0357
+     ],
+     [
+      6000,
+      0.0338
+     ],
+     [
+      9000,
+      0.0323
+     ]
+    ],
+    "describe": "-55℃~+150℃ 100nA 2 24V 30pF 32V 350W@8/20us 44V 8A@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 TVS SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C2976509",
+    "mpn": "NUP2105LT1G",
+    "maker": "DOWO",
+    "package": "SOT-23",
+    "stock": 50727,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0468
+     ],
+     [
+      100,
+      0.0375
+     ],
+     [
+      300,
+      0.0328
+     ],
+     [
+      3000,
+      0.0279
+     ],
+     [
+      6000,
+      0.0251
+     ],
+     [
+      9000,
+      0.0236
+     ]
+    ],
+    "describe": "-55℃~+125℃ 2 200nA 24V 26.7V 30pF 420W@8/20us 43V 8A Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C21713988",
+    "mpn": "NUP2105LT1G",
+    "maker": "GOODWORK",
+    "package": "SOT-23",
+    "stock": 38382,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      200,
+      0.032
+     ],
+     [
+      600,
+      0.028
+     ],
+     [
+      3000,
+      0.0251
+     ],
+     [
+      9000,
+      0.0226
+     ],
+     [
+      30000,
+      0.0215
+     ]
+    ],
+    "describe": "-55℃~+125℃ 100nA 2 20pF 24V 26.7V 350W 40V 8A Bidirectional ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C558428",
+    "mpn": "TPNUP2105LT1G",
+    "maker": "TECH PUBLIC",
+    "package": "SOT-23",
+    "stock": 29070,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0625
+     ],
+     [
+      100,
+      0.0496
+     ],
+     [
+      300,
+      0.0432
+     ],
+     [
+      3000,
+      0.0356
+     ],
+     [
+      6000,
+      0.0318
+     ],
+     [
+      9000,
+      0.0298
+     ]
+    ],
+    "describe": "2 24V 25pF 26.7V 43V 80nA Bidirectional ESD IEC 61000-4-2、IEC 61000-4-4 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5180311",
+    "mpn": "NUP2105LT1G-ES",
+    "maker": "ElecSuper",
+    "package": "SOT-23",
+    "stock": 15167,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0266
+     ],
+     [
+      100,
+      0.0233
+     ],
+     [
+      300,
+      0.0213
+     ],
+     [
+      3000,
+      0.0189
+     ],
+     [
+      6000,
+      0.0179
+     ],
+     [
+      9000,
+      0.0174
+     ]
+    ],
+    "describe": "1uA 2 24V 24pF 26.5V 48V 600W@8/20us 8A Bidirectional ESD IEC 61000-4-2 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5261087",
+    "mpn": "NUP2105LT1G",
+    "maker": "HXY MOSFET",
+    "package": "SOT-23",
+    "stock": 9314,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0439
+     ],
+     [
+      100,
+      0.0367
+     ],
+     [
+      300,
+      0.0331
+     ],
+     [
+      3000,
+      0.0231
+     ],
+     [
+      6000,
+      0.021
+     ],
+     [
+      9000,
+      0.02
+     ]
+    ],
+    "describe": "1 10pF 160W 24V 26V 40V 4A 500nA Bidirectional ESD IEC 61000-4-2 SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C920312",
+    "mpn": "NUP2105LT1G-N",
+    "maker": "BORN",
+    "package": "SOT-23",
+    "stock": 8323,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0683
+     ],
+     [
+      100,
+      0.0549
+     ],
+     [
+      300,
+      0.0481
+     ],
+     [
+      3000,
+      0.0356
+     ],
+     [
+      6000,
+      0.0316
+     ],
+     [
+      9000,
+      0.0295
+     ]
+    ],
+    "describe": "12pF 24V 280W@8/20us 30V 500nA 55V 6A@8/20us ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Unidirectional SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C23083861",
+    "mpn": "SZNUP2105LT1G-ES",
+    "maker": "ElecSuper",
+    "package": "SOT-23",
+    "stock": 2792,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0367
+     ],
+     [
+      200,
+      0.0287
+     ],
+     [
+      600,
+      0.0243
+     ],
+     [
+      3000,
+      0.021
+     ],
+     [
+      9000,
+      0.0187
+     ],
+     [
+      21000,
+      0.0174
+     ]
+    ],
+    "describe": "-40℃~+125℃ 100nA 18pF 2 24V 28V 340W@8/20us 42V 8A@8/20us Bidirectional IEC 61000-4-2 TVS SOT-23 ESD and Surge Protection (TVS/ESD) ROHS"
+   }
+  ],
+  "SMCJ26CA": [
+   {
+    "lcsc": "C438209",
+    "mpn": "SMCJ26CA",
+    "maker": "Shandong Jingdao Microelectronics",
+    "package": "SMC",
+    "stock": 20588,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1082
+     ],
+     [
+      50,
+      0.0863
+     ],
+     [
+      150,
+      0.0753
+     ],
+     [
+      500,
+      0.0671
+     ],
+     [
+      3000,
+      0.0606
+     ],
+     [
+      6000,
+      0.0573
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 1.5kW@10/1000us 1uA 26V 31.9V 35.7A@10/1000us 42.1V SMC ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C310043",
+    "mpn": "SMCJ26CA/TR13",
+    "maker": "Brightking",
+    "package": "SMC(DO-214AB)",
+    "stock": 12353,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1548
+     ],
+     [
+      50,
+      0.1237
+     ],
+     [
+      150,
+      0.1082
+     ],
+     [
+      500,
+      0.0966
+     ],
+     [
+      3000,
+      0.0846
+     ],
+     [
+      6000,
+      0.08
+     ]
+    ],
+    "describe": "-65℃~+150℃ 1.5kW 1uA 26V 28.9V 35.7A 42.1V Bidirectional TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C152084",
+    "mpn": "SMCJ26CA",
+    "maker": "BORN",
+    "package": "SMC(DO-214AB)",
+    "stock": 4656,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1854
+     ],
+     [
+      50,
+      0.1458
+     ],
+     [
+      150,
+      0.1288
+     ],
+     [
+      500,
+      0.1077
+     ],
+     [
+      3000,
+      0.0905
+     ],
+     [
+      6000,
+      0.0848
+     ]
+    ],
+    "describe": "1.5kW@10/1000us 1uA 26V 31.9V 35.6A@10/1000us 42.1V Bidirectional TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C2984999",
+    "mpn": "SMCJ26CA",
+    "maker": "GOODWORK",
+    "package": "DO-214AB(SMC)",
+    "stock": 4135,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.092
+     ],
+     [
+      50,
+      0.0715
+     ],
+     [
+      150,
+      0.0614
+     ],
+     [
+      500,
+      0.0537
+     ],
+     [
+      3000,
+      0.0488
+     ],
+     [
+      6000,
+      0.0459
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.5kW 26V 28.9V 35.6A 42.1V 5uA Bidirectional TVS DO-214AB(SMC) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C435574",
+    "mpn": "SMCJ26CA",
+    "maker": "AnBon",
+    "package": "SMC(DO-214AB)",
+    "stock": 3419,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1021
+     ],
+     [
+      50,
+      0.0935
+     ],
+     [
+      150,
+      0.0892
+     ],
+     [
+      500,
+      0.0859
+     ],
+     [
+      3000,
+      0.0634
+     ],
+     [
+      6000,
+      0.0622
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.5kW@10/1000us 26V 28.9V 35.6A 42.1V 5uA Bidirectional TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C10244",
+    "mpn": "SMCJ26CA",
+    "maker": "RUILON(Shenzhen Ruilongyuan Elec)",
+    "package": "DO-214AB(SMC)",
+    "stock": 3226,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3088
+     ],
+     [
+      50,
+      0.2549
+     ],
+     [
+      150,
+      0.2319
+     ],
+     [
+      500,
+      0.1885
+     ],
+     [
+      2500,
+      0.1756
+     ],
+     [
+      5000,
+      0.1679
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.5kW@10/1000us 26V 33.2V 35.7A 42.1V 5uA Bidirectional TVS DO-214AB(SMC) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C3012577",
+    "mpn": "SMCJ26CA",
+    "maker": "PAKER",
+    "package": "SMC(DO-214AB)",
+    "stock": 2979,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1051
+     ],
+     [
+      50,
+      0.083
+     ],
+     [
+      150,
+      0.072
+     ],
+     [
+      500,
+      0.0639
+     ],
+     [
+      3000,
+      0.0571
+     ],
+     [
+      6000,
+      0.0539
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.5kW@10/1000us 1uA 26V 28.9V 35.7A 42.1V Bidirectional Single-channel TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5270629",
+    "mpn": "SMCJ26CA",
+    "maker": "YFW",
+    "package": "DO-214AB(SMC)",
+    "stock": 2769,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1227
+     ],
+     [
+      50,
+      0.0977
+     ],
+     [
+      150,
+      0.0851
+     ],
+     [
+      500,
+      0.0756
+     ],
+     [
+      3000,
+      0.0653
+     ],
+     [
+      6000,
+      0.0616
+     ]
+    ],
+    "describe": "-65℃~+150℃ 1.5kW@10/1000us 1A 26V 31.9V 35.7V 42.1uA TVS DO-214AB(SMC) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C357971",
+    "mpn": "SMCJ26CA",
+    "maker": "DOWO",
+    "package": "SMC(DO-214AB)",
+    "stock": 2340,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0985
+     ],
+     [
+      50,
+      0.0773
+     ],
+     [
+      150,
+      0.0666
+     ],
+     [
+      500,
+      0.0588
+     ],
+     [
+      3000,
+      0.054
+     ],
+     [
+      6000,
+      0.0509
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.5kW@10/1000us 1uA 26V 28.9V 35.63A 42.1V Bidirectional IEC 61000-4-2 TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C521618",
+    "mpn": "SMCJ26CA",
+    "maker": "Leiditech",
+    "package": "SMC(DO-214AB)",
+    "stock": 955,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2747
+     ],
+     [
+      50,
+      0.2189
+     ],
+     [
+      150,
+      0.1951
+     ],
+     [
+      500,
+      0.1653
+     ],
+     [
+      3000,
+      0.1463
+     ],
+     [
+      6000,
+      0.1383
+     ]
+    ],
+    "describe": "1.5kW@10/1000us 1uA 26V 28.9V 35.6A 42.1V Bidirectional TVS SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) ROHS"
+   }
+  ],
+  "IPD50N06S4L-12": [
+   {
+    "lcsc": "C7428997",
+    "mpn": "IPD50N06S4L-12-VB",
+    "maker": "VBsemi Elec",
+    "package": "TO-252",
+    "stock": 367,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.679
+     ],
+     [
+      10,
+      0.5546
+     ],
+     [
+      30,
+      0.4925
+     ],
+     [
+      100,
+      0.4303
+     ],
+     [
+      500,
+      0.3567
+     ],
+     [
+      1000,
+      0.3371
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 136W 2.65nF 225pF 3V 58A 60V 70nC@10V TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C536778",
+    "mpn": "IPD50N06S4L-12",
+    "maker": "Infineon Technologies",
+    "package": "TO-252-3",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.7608
+     ],
+     [
+      10,
+      0.6283
+     ],
+     [
+      30,
+      0.5612
+     ],
+     [
+      100,
+      0.4957
+     ],
+     [
+      500,
+      0.4074
+     ],
+     [
+      1000,
+      0.3861
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 60V TO-252-3 MOSFETs ROHS"
+   }
+  ],
+  "BSS84": [
+   {
+    "lcsc": "C8492",
+    "mpn": "LBSS84LT1G",
+    "maker": "LRC",
+    "package": "SOT-23",
+    "stock": 128559,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0285
+     ],
+     [
+      200,
+      0.0223
+     ],
+     [
+      600,
+      0.0189
+     ],
+     [
+      3000,
+      0.0151
+     ],
+     [
+      9000,
+      0.0133
+     ],
+     [
+      21000,
+      0.0123
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 10pF 10Ω@5V 130mA 225mW 2V 30pF 50V 5pF 6nC P-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C114481",
+    "mpn": "BSS84",
+    "maker": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "package": "SOT-23",
+    "stock": 124008,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0207
+     ],
+     [
+      500,
+      0.0164
+     ],
+     [
+      3000,
+      0.0137
+     ],
+     [
+      6000,
+      0.0123
+     ],
+     [
+      24000,
+      0.011
+     ],
+     [
+      51000,
+      0.0104
+     ]
+    ],
+    "describe": "1 P-Channel 10pF 130mA 225mW 2V 30pF 50V P-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C383206",
+    "mpn": "LBSS8402DW1T1G",
+    "maker": "LRC",
+    "package": "SC-88",
+    "stock": 85161,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0445
+     ],
+     [
+      200,
+      0.036
+     ],
+     [
+      600,
+      0.0313
+     ],
+     [
+      3000,
+      0.0241
+     ],
+     [
+      9000,
+      0.0216
+     ],
+     [
+      21000,
+      0.0203
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-Channel + 1 P-Channel 1.5V 10Ω@2.75V 130mA 15pF 380mW 3pF 42pF 50V 6nC N-Channel + P-Channel SC-88 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C85202",
+    "mpn": "BSS84-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-23",
+    "stock": 79014,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0549
+     ],
+     [
+      100,
+      0.0437
+     ],
+     [
+      300,
+      0.0382
+     ],
+     [
+      3000,
+      0.0341
+     ],
+     [
+      6000,
+      0.0308
+     ],
+     [
+      9000,
+      0.0292
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 130mA 2.8pF 24.6pF 2V 3.2Ω@5V 300mW 4.7pF 50V 590pC@10V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C127273",
+    "mpn": "BSS84AK,215",
+    "maker": "Nexperia",
+    "package": "SOT-23",
+    "stock": 68750,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0303
+     ],
+     [
+      200,
+      0.0233
+     ],
+     [
+      600,
+      0.0195
+     ],
+     [
+      3000,
+      0.0171
+     ],
+     [
+      9000,
+      0.0151
+     ],
+     [
+      21000,
+      0.014
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 1.3pF 1.6V 13.5Ω@10V 180mA 350pC@5V 36pF 4.5pF 420mW 50V P-Channel ±20V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C82079",
+    "mpn": "BSS84LT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 58065,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0411
+     ],
+     [
+      100,
+      0.0318
+     ],
+     [
+      300,
+      0.0269
+     ],
+     [
+      3000,
+      0.023
+     ],
+     [
+      6000,
+      0.0215
+     ],
+     [
+      9000,
+      0.0205
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 10Ω@5V 130mA 17pF 2.2nC@10V 225mW 2V 36pF 50V 6.5pF P-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C110490",
+    "mpn": "BSS84W-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-323",
+    "stock": 38316,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1589
+     ],
+     [
+      50,
+      0.1237
+     ],
+     [
+      150,
+      0.1087
+     ],
+     [
+      500,
+      0.0899
+     ],
+     [
+      3000,
+      0.0815
+     ],
+     [
+      6000,
+      0.0766
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 10Ω@5V 12pF 130mA 200mW 25pF 2V 45pF 50V P-Channel SOT-323 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C347485",
+    "mpn": "BSS84",
+    "maker": "UMW(Youtai Semiconductor Co., Ltd.)",
+    "package": "SOT-23",
+    "stock": 18964,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0216
+     ],
+     [
+      200,
+      0.0169
+     ],
+     [
+      600,
+      0.0142
+     ],
+     [
+      3000,
+      0.012
+     ],
+     [
+      9000,
+      0.0106
+     ],
+     [
+      21000,
+      0.0099
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 P-Channel 10Ω@5V 12pF 130mA 25pF 2V 300mW 45pF 60V P-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C161617",
+    "mpn": "BSS84DW-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-363",
+    "stock": 16078,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2109
+     ],
+     [
+      50,
+      0.1617
+     ],
+     [
+      150,
+      0.1406
+     ],
+     [
+      500,
+      0.1142
+     ],
+     [
+      3000,
+      0.1025
+     ],
+     [
+      6000,
+      0.0954
+     ]
+    ],
+    "describe": "-55℃~+150℃ 10Ω@5V 12pF 130mA 2 P-Channel 25pF 2V 300mW 45pF 50V P-Channel SOT-363 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C156386",
+    "mpn": "BSS8402DW-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-363",
+    "stock": 14513,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3035
+     ],
+     [
+      50,
+      0.2387
+     ],
+     [
+      150,
+      0.2111
+     ],
+     [
+      500,
+      0.1764
+     ],
+     [
+      3000,
+      0.161
+     ],
+     [
+      6000,
+      0.1517
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-Channel + 1 P-Channel 13.5Ω@10V 130mA 2.5V 200mW 25pF 50pF 60V N-Channel + P-Channel SOT-363 MOSFETs ROHS"
+   }
+  ],
+  "2N7002": [
+   {
+    "lcsc": "C8545",
+    "mpn": "2N7002",
+    "maker": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "package": "SOT-23",
+    "stock": 5125581,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0151
+     ],
+     [
+      500,
+      0.0114
+     ],
+     [
+      3000,
+      0.0098
+     ],
+     [
+      6000,
+      0.0086
+     ],
+     [
+      24000,
+      0.0081
+     ],
+     [
+      51000,
+      0.0078
+     ]
+    ],
+    "describe": "1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 5Ω@10V 60V N-Channel ±20V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C12779",
+    "mpn": "L2N7002LT1G",
+    "maker": "LRC",
+    "package": "SOT-23",
+    "stock": 878843,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0134
+     ],
+     [
+      500,
+      0.0103
+     ],
+     [
+      3000,
+      0.0088
+     ],
+     [
+      6000,
+      0.0078
+     ],
+     [
+      24000,
+      0.0073
+     ],
+     [
+      51000,
+      0.0071
+     ]
+    ],
+    "describe": "1 N-channel 1.4Ω@10V 10pF 115mA 17pF 2.5pF 225mW 2V 60V N-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C85047",
+    "mpn": "2N7002K-7",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-23",
+    "stock": 819754,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0707
+     ],
+     [
+      50,
+      0.0567
+     ],
+     [
+      150,
+      0.0495
+     ],
+     [
+      500,
+      0.0436
+     ],
+     [
+      3000,
+      0.0369
+     ],
+     [
+      6000,
+      0.0356
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 1.2Ω@10V、1.4Ω@5V 1.6V 2.9pF 300pC@4.5V 30pF 380mA 4.2pF 540mW 60V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C83571",
+    "mpn": "2N7002DW-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-363",
+    "stock": 292001,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1026
+     ],
+     [
+      50,
+      0.0828
+     ],
+     [
+      150,
+      0.0728
+     ],
+     [
+      500,
+      0.0655
+     ],
+     [
+      3000,
+      0.0594
+     ],
+     [
+      6000,
+      0.0565
+     ]
+    ],
+    "describe": "-55℃~+150℃ 11pF 2 N-Channel 22pF 230mA 2V 2pF 400mW 60V 7.5Ω@5V N-Channel SOT-363 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C16338",
+    "mpn": "2N7002LT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 272662,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.03
+     ],
+     [
+      200,
+      0.0228
+     ],
+     [
+      600,
+      0.0197
+     ],
+     [
+      3000,
+      0.0162
+     ],
+     [
+      9000,
+      0.0153
+     ],
+     [
+      21000,
+      0.0147
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 115mA 2.5V 225mW 25pF 50pF 5pF 60V 7.5Ω@10V N-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C116584",
+    "mpn": "2N7002KT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 242839,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0306
+     ],
+     [
+      200,
+      0.0228
+     ],
+     [
+      600,
+      0.0192
+     ],
+     [
+      3000,
+      0.0166
+     ],
+     [
+      9000,
+      0.0155
+     ],
+     [
+      21000,
+      0.0148
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 2.3V 2.5Ω@4.5V 380mA 420mW 45pF 60V 700pC@4.5V N-Channel SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C65189",
+    "mpn": "2N7002,215",
+    "maker": "Nexperia",
+    "package": "SOT-23",
+    "stock": 224245,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0156
+     ],
+     [
+      500,
+      0.0118
+     ],
+     [
+      3000,
+      0.0101
+     ],
+     [
+      6000,
+      0.0088
+     ],
+     [
+      24000,
+      0.0083
+     ],
+     [
+      51000,
+      0.008
+     ]
+    ],
+    "describe": "-65℃~+150℃ 1 N-channel 2.5V 3.5pF 300mA 50pF 5Ω@10V 6.8pF 60V 830mW N-Channel ±30V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C81488",
+    "mpn": "2N7002P,215",
+    "maker": "Nexperia",
+    "package": "SOT-23",
+    "stock": 218760,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0231
+     ],
+     [
+      200,
+      0.0184
+     ],
+     [
+      600,
+      0.0157
+     ],
+     [
+      3000,
+      0.0141
+     ],
+     [
+      9000,
+      0.0127
+     ],
+     [
+      21000,
+      0.012
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 1.6Ω@10V 2.4V 350mW 360mA 4pF 50pF 60V 7pF 800pC@4.5V N-Channel ±20V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C71533",
+    "mpn": "2N7002ET1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 183797,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0441
+     ],
+     [
+      200,
+      0.0333
+     ],
+     [
+      600,
+      0.0274
+     ],
+     [
+      3000,
+      0.0218
+     ],
+     [
+      9000,
+      0.0187
+     ],
+     [
+      21000,
+      0.0171
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 2.5V 2.9pF 300mW 310mA 3Ω@4.5V 40pF 60V 810pC@10V SOT-23 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C81445",
+    "mpn": "2N7002K-T1-GE3",
+    "maker": "Vishay Intertech",
+    "package": "SOT-23",
+    "stock": 150354,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.045
+     ],
+     [
+      100,
+      0.0373
+     ],
+     [
+      300,
+      0.0334
+     ],
+     [
+      3000,
+      0.0243
+     ],
+     [
+      6000,
+      0.0231
+     ],
+     [
+      9000,
+      0.0225
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 2.5V 2.5pF 2Ω@10V 300mA 350mW 600pC@10V 60V SOT-23 MOSFETs ROHS"
+   }
+  ],
+  "BAS16": [
+   {
+    "lcsc": "C79997",
+    "mpn": "BAS16,215",
+    "maker": "Nexperia",
+    "package": "SOT-23",
+    "stock": 408015,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0085
+     ],
+     [
+      500,
+      0.0065
+     ],
+     [
+      3000,
+      0.0054
+     ],
+     [
+      6000,
+      0.0048
+     ],
+     [
+      24000,
+      0.0042
+     ],
+     [
+      51000,
+      0.0039
+     ]
+    ],
+    "describe": "1.25V@150mA 100V 215mA 250mW 4A 4ns 500nA@80V Standalone SOT-23 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C131148",
+    "mpn": "BAS16HT1G",
+    "maker": "onsemi",
+    "package": "SOD-323",
+    "stock": 310400,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0259
+     ],
+     [
+      200,
+      0.0189
+     ],
+     [
+      600,
+      0.015
+     ],
+     [
+      3000,
+      0.012
+     ],
+     [
+      9000,
+      0.01
+     ],
+     [
+      21000,
+      0.0089
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1.25V@150mA 1uA@75V 200mA 200mW 600mA 6ns 85V Standalone SOD-323 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C130413",
+    "mpn": "BAS16H,115",
+    "maker": "Nexperia",
+    "package": "SOD-123F",
+    "stock": 166162,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0303
+     ],
+     [
+      200,
+      0.0234
+     ],
+     [
+      600,
+      0.0197
+     ],
+     [
+      3000,
+      0.0172
+     ],
+     [
+      9000,
+      0.0152
+     ],
+     [
+      21000,
+      0.0142
+     ]
+    ],
+    "describe": "1.25V@150mA 100V 215mA 4A 4ns 500nA@80V Standalone SOD-123F Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C94377",
+    "mpn": "BAS16LT1G",
+    "maker": "onsemi",
+    "package": "SOT-23",
+    "stock": 88828,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.022
+     ],
+     [
+      200,
+      0.0169
+     ],
+     [
+      600,
+      0.014
+     ],
+     [
+      3000,
+      0.011
+     ],
+     [
+      9000,
+      0.0095
+     ],
+     [
+      21000,
+      0.0087
+     ]
+    ],
+    "describe": "-55℃~+150℃@(Tj) 1.25V@150mA 100V 1uA@100V 200mA 225mW 6ns Independent SOT-23 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C99382",
+    "mpn": "BAS16L,315",
+    "maker": "Nexperia",
+    "package": "DFN1006-2",
+    "stock": 42794,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0239
+     ],
+     [
+      200,
+      0.0184
+     ],
+     [
+      600,
+      0.0152
+     ],
+     [
+      2000,
+      0.0134
+     ],
+     [
+      10000,
+      0.0118
+     ],
+     [
+      20000,
+      0.0109
+     ]
+    ],
+    "describe": "1.25V@150mA 100V 215mA 250mW 4A 4ns 500nA@80V Standalone DFN1006-2 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C152479",
+    "mpn": "BAS16XV2T1G",
+    "maker": "onsemi",
+    "package": "SOD-523",
+    "stock": 35927,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1028
+     ],
+     [
+      50,
+      0.0825
+     ],
+     [
+      150,
+      0.072
+     ],
+     [
+      500,
+      0.0635
+     ],
+     [
+      3000,
+      0.0534
+     ],
+     [
+      6000,
+      0.0513
+     ]
+    ],
+    "describe": "-55℃~+150℃@(Tj) 1.25V@150mA 100V 1uA@100V 200mA 200mW 4A 6ns Independent SOD-523 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C78887",
+    "mpn": "LBAS16LT1G",
+    "maker": "LRC",
+    "package": "SOT-23",
+    "stock": 21714,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0243
+     ],
+     [
+      500,
+      0.0187
+     ],
+     [
+      3000,
+      0.0127
+     ],
+     [
+      6000,
+      0.0108
+     ],
+     [
+      24000,
+      0.0092
+     ],
+     [
+      51000,
+      0.0084
+     ]
+    ],
+    "describe": "-55℃~+150℃@(Tj) 1V 1uA 200mA 500mA 6ns 75V Independent SOT-23 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C68959",
+    "mpn": "BAS16X",
+    "maker": "Jiangsu Changjing Electronics Technology Co., Ltd.",
+    "package": "SOD-523",
+    "stock": 18800,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0282
+     ],
+     [
+      200,
+      0.0223
+     ],
+     [
+      600,
+      0.0189
+     ],
+     [
+      2000,
+      0.0169
+     ],
+     [
+      8000,
+      0.0142
+     ],
+     [
+      16000,
+      0.0133
+     ]
+    ],
+    "describe": "1.25V@150mA 150mW 1uA@75V 200mA 2A 6ns 75V Independent SOD-523 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C69162",
+    "mpn": "BAS16-7-F",
+    "maker": "Diodes Incorporated",
+    "package": "SOT-23",
+    "stock": 15533,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0357
+     ],
+     [
+      200,
+      0.0282
+     ],
+     [
+      600,
+      0.0241
+     ],
+     [
+      3000,
+      0.0215
+     ],
+     [
+      9000,
+      0.0194
+     ],
+     [
+      21000,
+      0.0182
+     ]
+    ],
+    "describe": "-65℃~+150℃@(Tj) 1.25V@150mA 200mA 4ns 75V Independent SOT-23 Switching Diodes ROHS"
+   },
+   {
+    "lcsc": "C135826",
+    "mpn": "BAS16VY,115",
+    "maker": "Nexperia",
+    "package": "TSSOP-6",
+    "stock": 14363,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1558
+     ],
+     [
+      50,
+      0.1213
+     ],
+     [
+      150,
+      0.1066
+     ],
+     [
+      500,
+      0.0882
+     ],
+     [
+      3000,
+      0.08
+     ],
+     [
+      6000,
+      0.0751
+     ]
+    ],
+    "describe": "1.25V@150mA 100V 200mA 3 Independent 4A 500nA@80V SOT363-3 Switching Diodes ROHS"
+   }
+  ],
+  "SS14": [
+   {
+    "lcsc": "C2480",
+    "mpn": "SS14",
+    "maker": "MDD(Microdiode Semiconductor)",
+    "package": "SMA(DO-214AC)",
+    "stock": 1924928,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.019
+     ],
+     [
+      500,
+      0.0152
+     ],
+     [
+      1500,
+      0.0135
+     ],
+     [
+      5000,
+      0.0096
+     ],
+     [
+      25000,
+      0.0091
+     ],
+     [
+      50000,
+      0.0088
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1A 25A 300uA@40V 40V 550mV@1A Independent SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C190475",
+    "mpn": "SS14L",
+    "maker": "Guangdong Hottech",
+    "package": "SOD-123FL",
+    "stock": 241777,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.022
+     ],
+     [
+      500,
+      0.0177
+     ],
+     [
+      3000,
+      0.0135
+     ],
+     [
+      6000,
+      0.0121
+     ],
+     [
+      24000,
+      0.0108
+     ],
+     [
+      51000,
+      0.0102
+     ]
+    ],
+    "describe": "1 Independent 1A 30A 40V 500uA@40V 550mV@1A SOD-123FL Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C83852",
+    "mpn": "SS14",
+    "maker": "onsemi",
+    "package": "SMA(DO-214AC)",
+    "stock": 154102,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1098
+     ],
+     [
+      50,
+      0.0892
+     ],
+     [
+      150,
+      0.0786
+     ],
+     [
+      500,
+      0.0699
+     ],
+     [
+      2500,
+      0.0537
+     ],
+     [
+      7500,
+      0.0517
+     ]
+    ],
+    "describe": "-65℃~+125℃ 1 Independent 1A 200uA@40V 40A 40V 500mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C266551",
+    "mpn": "SS14",
+    "maker": "BORN",
+    "package": "SMA(DO-214AC)",
+    "stock": 152837,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0248
+     ],
+     [
+      200,
+      0.02
+     ],
+     [
+      600,
+      0.0172
+     ],
+     [
+      5000,
+      0.0135
+     ],
+     [
+      10000,
+      0.0121
+     ],
+     [
+      20000,
+      0.0113
+     ]
+    ],
+    "describe": "-65℃~+150℃ 1 Independent 1A 40A 40V 500uA@40V 550mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C64880",
+    "mpn": "SS14F",
+    "maker": "MDD(Microdiode Semiconductor)",
+    "package": "SMAF",
+    "stock": 74490,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0216
+     ],
+     [
+      500,
+      0.0171
+     ],
+     [
+      3000,
+      0.013
+     ],
+     [
+      6000,
+      0.0114
+     ],
+     [
+      24000,
+      0.01
+     ],
+     [
+      51000,
+      0.0093
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1A 25A 300uA@40V 40V 550mV@1A Independent SMAF Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C84343",
+    "mpn": "SS14",
+    "maker": "Changzhou Starsea Elec",
+    "package": "SMA(DO-214AC)",
+    "stock": 72454,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0257
+     ],
+     [
+      200,
+      0.0207
+     ],
+     [
+      600,
+      0.0177
+     ],
+     [
+      2000,
+      0.0154
+     ],
+     [
+      10000,
+      0.0139
+     ],
+     [
+      20000,
+      0.0131
+     ]
+    ],
+    "describe": "-65℃~+125℃ 1 Independent 1A 30A 40V 500uA@40V 550mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C111631",
+    "mpn": "SS14G",
+    "maker": "Shikues",
+    "package": "SMA(DO-214AC)",
+    "stock": 56552,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0185
+     ],
+     [
+      500,
+      0.0144
+     ],
+     [
+      1500,
+      0.0121
+     ],
+     [
+      5000,
+      0.0107
+     ],
+     [
+      25000,
+      0.0095
+     ],
+     [
+      50000,
+      0.0089
+     ]
+    ],
+    "describe": "-55℃~+125℃ 1A 25A 300uA@40V 40V 550mV@1A Independent SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C83912",
+    "mpn": "SS14D",
+    "maker": "ST(Semtech)",
+    "package": "SMA(DO-214AC)",
+    "stock": 45186,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0419
+     ],
+     [
+      200,
+      0.0346
+     ],
+     [
+      600,
+      0.0306
+     ],
+     [
+      5000,
+      0.0202
+     ],
+     [
+      10000,
+      0.018
+     ],
+     [
+      20000,
+      0.0169
+     ]
+    ],
+    "describe": "-55℃~+125℃ 1 Independent 1A 30A 40V 500uA@40V 550mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C47460",
+    "mpn": "SS14-E3/61T",
+    "maker": "Vishay Intertech",
+    "package": "SMA(DO-214AC)",
+    "stock": 44746,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0846
+     ],
+     [
+      30,
+      0.0661
+     ],
+     [
+      90,
+      0.057
+     ],
+     [
+      300,
+      0.0499
+     ],
+     [
+      1800,
+      0.0445
+     ],
+     [
+      3600,
+      0.0418
+     ]
+    ],
+    "describe": "-65℃~+150℃ 1 Independent 1A 200uA@40V 40A 40V 500mV@1A SMA(DO-214AC) Schottky Diodes ROHS"
+   },
+   {
+    "lcsc": "C211770",
+    "mpn": "SS14A",
+    "maker": "Yangzhou Yangjie Elec Tech",
+    "package": "SMA(DO-214AC)",
+    "stock": 28266,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0333
+     ],
+     [
+      200,
+      0.0262
+     ],
+     [
+      600,
+      0.0223
+     ],
+     [
+      5000,
+      0.019
+     ],
+     [
+      10000,
+      0.0169
+     ],
+     [
+      20000,
+      0.0158
+     ]
+    ],
+    "describe": "-55℃~+125℃ 1 Independent 1A 30A 40V 500mV@1A 500uA@40V SMA(DO-214AC) Schottky Diodes ROHS"
+   }
+  ],
+  "PESD24VS1UL": [
+   {
+    "lcsc": "C477994",
+    "mpn": "PESD24VS1UL,315",
+    "maker": "Nexperia",
+    "package": "DFN1006-2",
+    "stock": 125460,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0213
+     ],
+     [
+      200,
+      0.0164
+     ],
+     [
+      600,
+      0.0137
+     ],
+     [
+      2000,
+      0.0121
+     ],
+     [
+      10000,
+      0.0107
+     ],
+     [
+      20000,
+      0.0099
+     ]
+    ],
+    "describe": "-65℃~+150℃ 150W 1nA 23pF 24V 26.5V 3A@8/20us 70V ESD IEC 61000-4-2、IEC 61000-4-5 Single-channel Unidirectional DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C7508753",
+    "mpn": "PESD24VS1ULD-QYL",
+    "maker": "Nexperia",
+    "package": "SOD-323",
+    "stock": 10000,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0738
+     ],
+     [
+      100,
+      0.0583
+     ],
+     [
+      300,
+      0.0506
+     ],
+     [
+      1000,
+      0.0447
+     ],
+     [
+      5000,
+      0.0401
+     ],
+     [
+      10000,
+      0.0378
+     ]
+    ],
+    "describe": "SOD-323 Zener Diodes ROHS"
+   },
+   {
+    "lcsc": "C3699825",
+    "mpn": "PESD24VS1ULSYL",
+    "maker": "Nexperia",
+    "package": "SOD-882",
+    "stock": 9776,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0869
+     ],
+     [
+      50,
+      0.0684
+     ],
+     [
+      150,
+      0.0593
+     ],
+     [
+      500,
+      0.0524
+     ],
+     [
+      2500,
+      0.0468
+     ],
+     [
+      5000,
+      0.0441
+     ]
+    ],
+    "describe": "24V 26.5V 4.5A@8/20us 60V TVS SOD-882 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C23380876",
+    "mpn": "PESD24VS1UL",
+    "maker": "TECH PUBLIC",
+    "package": "DFN1006-2",
+    "stock": 9683,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0437
+     ],
+     [
+      100,
+      0.0351
+     ],
+     [
+      300,
+      0.0308
+     ],
+     [
+      1000,
+      0.0275
+     ],
+     [
+      5000,
+      0.0249
+     ],
+     [
+      10000,
+      0.0236
+     ]
+    ],
+    "describe": "-55℃~+125℃ 100nA 24V 26.7V 300W@8/20us 40pF 50V 6.5A@8/20us IEC 61000-4-2、IEC 61000-4-5 Single-channel TVS Unidirectional DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C552477",
+    "mpn": "PESD24VS1ULD,315",
+    "maker": "Nexperia",
+    "package": "DFN1006D-2",
+    "stock": 9128,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0581
+     ],
+     [
+      100,
+      0.0455
+     ],
+     [
+      300,
+      0.0393
+     ],
+     [
+      1000,
+      0.0346
+     ],
+     [
+      5000,
+      0.0308
+     ],
+     [
+      10000,
+      0.029
+     ]
+    ],
+    "describe": "-55℃~+150℃ 150W 1nA 23pF 24V 26.5V 3A@8/20us 70V ESD IEC 61000-4-2、IEC 61000-4-5 Single-channel Unidirectional DFN1006D-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C406227",
+    "mpn": "PESD24VS1UL-N",
+    "maker": "BORN",
+    "package": "DFN1006-2",
+    "stock": 1434,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0442
+     ],
+     [
+      100,
+      0.0356
+     ],
+     [
+      300,
+      0.0313
+     ],
+     [
+      1000,
+      0.028
+     ],
+     [
+      5000,
+      0.0212
+     ],
+     [
+      10000,
+      0.0198
+     ]
+    ],
+    "describe": "225W@8/20us 24V 26.7V 30pF 45V 500nA 5A ESD IEC 61000-4-2、IEC 61000-4-5、IEC 61000-4-4 Single-channel Unidirectional DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C5246445",
+    "mpn": "ESD24VB17-1006",
+    "maker": "TECH PUBLIC",
+    "package": "DFN1006-2",
+    "stock": 352,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0238
+     ],
+     [
+      100,
+      0.0231
+     ],
+     [
+      300,
+      0.0228
+     ],
+     [
+      1000,
+      0.0223
+     ],
+     [
+      1020,
+      0.0223
+     ],
+     [
+      1040,
+      0.0223
+     ]
+    ],
+    "describe": "-55℃~+125℃ 17pF 24V 26.7V 350W@8/20us 50V 50nA 7A@8/20us Bidirectional IEC 61000-4-2、IEC 61000-4-5 Single-channel TVS DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C7327368",
+    "mpn": "PESD24VS1ULZ",
+    "maker": "Nexperia",
+    "package": "DFN1006-2",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0226
+     ],
+     [
+      10,
+      0.0226
+     ],
+     [
+      12,
+      0.0226
+     ],
+     [
+      200,
+      0.0091
+     ],
+     [
+      500,
+      0.0088
+     ],
+     [
+      1000,
+      0.0086
+     ]
+    ],
+    "describe": "-55℃~+150℃ 150W@8/20us 24V 26.5V 3A@8/20us 50pF 70V IEC 61000-4-2、IEC 61000-4-5 Single-channel TVS Unidirectional DFN1006-2 ESD and Surge Protection (TVS/ESD) ROHS"
+   },
+   {
+    "lcsc": "C9900205752",
+    "mpn": "PPESD24VS1UL-N",
+    "maker": "JLCPCB Assembly",
+    "package": "DFN1006",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "DFN1006 SMT ROHS"
+   }
+  ],
+  "0466001.NR": [
+   {
+    "lcsc": "C151135",
+    "mpn": "0466001.NRHF",
+    "maker": "Littelfuse",
+    "package": "1206",
+    "stock": 43631,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0707
+     ],
+     [
+      100,
+      0.0555
+     ],
+     [
+      300,
+      0.048
+     ],
+     [
+      1000,
+      0.0424
+     ],
+     [
+      5000,
+      0.0357
+     ],
+     [
+      10000,
+      0.0334
+     ]
+    ],
+    "describe": "-55℃~+90℃ 0.0423 1.6mm 1A 3.2mm 50A 63V 63V Surface Mount Fuse 1206 Disposable fuses ROHS"
+   },
+   {
+    "lcsc": "C151134",
+    "mpn": "0466001.NR",
+    "maker": "Littelfuse",
+    "package": "1206",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0861
+     ],
+     [
+      50,
+      0.0689
+     ],
+     [
+      150,
+      0.0604
+     ],
+     [
+      500,
+      0.0539
+     ],
+     [
+      2500,
+      0.047
+     ],
+     [
+      5000,
+      0.0444
+     ]
+    ],
+    "describe": "-55℃~+90℃ 0.00064 1.6mm 1A 3.2mm 50A 63V 63V Surface Mount Fuse 1206 Disposable fuses ROHS"
+   }
+  ],
+  "BLM15AG121SN1D": [
+   {
+    "lcsc": "C85812",
+    "mpn": "BLM15AG121SN1D",
+    "maker": "Murata Electronics",
+    "package": "0402",
+    "stock": 175223,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0077
+     ],
+     [
+      1000,
+      0.006
+     ],
+     [
+      3000,
+      0.0053
+     ],
+     [
+      10000,
+      0.0036
+     ],
+     [
+      50000,
+      0.0033
+     ],
+     [
+      100000,
+      0.0032
+     ]
+    ],
+    "describe": "1 120Ω@100MHz 190mΩ 550mA ±25% 0402 Ferrite Beads ROHS"
+   }
+  ],
+  "SRN6045TA-220M": [
+   {
+    "lcsc": "C2044314",
+    "mpn": "SRN6045TA-220M",
+    "maker": "BOURNS",
+    "package": "SMD,6x6mm",
+    "stock": 2652,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3843
+     ],
+     [
+      50,
+      0.3078
+     ],
+     [
+      150,
+      0.2751
+     ],
+     [
+      1000,
+      0.225
+     ],
+     [
+      2000,
+      0.2068
+     ],
+     [
+      5000,
+      0.1959
+     ]
+    ],
+    "describe": "2.3A 22uH 3.3A 96mΩ ±20% SMD,6x6mm Power Inductors ROHS"
+   }
+  ],
+  "TYPE-C-31-M-12": [
+   {
+    "lcsc": "C165948",
+    "mpn": "TYPE-C-31-M-12",
+    "maker": "Korean Hroparts Elec",
+    "package": "SMD",
+    "stock": 211826,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1869
+     ],
+     [
+      50,
+      0.1476
+     ],
+     [
+      150,
+      0.1283
+     ],
+     [
+      1000,
+      0.1041
+     ],
+     [
+      2000,
+      0.0994
+     ],
+     [
+      5000,
+      0.0966
+     ]
+    ],
+    "describe": "-30℃~+80℃ 1 10,000 cycles 16P 20V 5A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS"
+   },
+   {
+    "lcsc": "C5337088",
+    "mpn": "TYPE-C-31-M-12A",
+    "maker": "Korean Hroparts Elec",
+    "package": "SMD",
+    "stock": 1999,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2397
+     ],
+     [
+      50,
+      0.1903
+     ],
+     [
+      150,
+      0.169
+     ],
+     [
+      1000,
+      0.1367
+     ],
+     [
+      2000,
+      0.1249
+     ],
+     [
+      5000,
+      0.1178
+     ]
+    ],
+    "describe": "-30℃~+85℃ 1 10,000 cycles 16P 20V 6A 7.35mm Female Surface Mount, Right Angle Type-C SMD USB Connectors ROHS"
+   },
+   {
+    "lcsc": "C56451877",
+    "mpn": "TYPE-C-31-M-12B",
+    "maker": "Korean Hroparts Elec",
+    "package": "SMD",
+    "stock": 50,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1983
+     ],
+     [
+      50,
+      0.1571
+     ],
+     [
+      150,
+      0.1394
+     ],
+     [
+      1000,
+      0.1175
+     ],
+     [
+      2000,
+      0.1077
+     ],
+     [
+      5000,
+      0.1018
+     ]
+    ],
+    "describe": "SMD USB Connectors ROHS"
+   },
+   {
+    "lcsc": "C56451878",
+    "mpn": "TYPE-C-31-M-12C",
+    "maker": "Korean Hroparts Elec",
+    "package": "SMD",
+    "stock": 47,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2459
+     ],
+     [
+      50,
+      0.1949
+     ],
+     [
+      150,
+      0.1729
+     ],
+     [
+      1000,
+      0.1456
+     ],
+     [
+      2000,
+      0.1334
+     ],
+     [
+      5000,
+      0.1262
+     ]
+    ],
+    "describe": "SMD USB Connectors ROHS"
+   },
+   {
+    "lcsc": "C9900091786",
+    "mpn": "TYPE-C-31-M-12",
+    "maker": "JLCPCB Assembly",
+    "package": "type-c-16",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "type-c-16 New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900015525",
+    "mpn": "USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+    "maker": "JLCPCB Assembly",
+    "package": "USB_C_Receptacle_USB2.0",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "USB_C_Receptacle_USB2.0 SMT ROHS"
+   }
+  ],
+  "TL3342": [
+   {
+    "lcsc": "C2886894",
+    "mpn": "TL3342F260QG",
+    "maker": "E-Switch",
+    "package": "SMD-4P,5.2x5.2mm",
+    "stock": 3996,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.016
+     ],
+     [
+      10,
+      0.8098
+     ],
+     [
+      30,
+      0.7051
+     ],
+     [
+      100,
+      0.6021
+     ],
+     [
+      500,
+      0.5415
+     ],
+     [
+      1000,
+      0.5088
+     ]
+    ],
+    "describe": "-20℃~+70℃ 1.54mm 100,000 cycles 12V 2.6N 5.2mm 5.2mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C2886895",
+    "mpn": "TL3342F500QG",
+    "maker": "E-Switch",
+    "package": "-",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.7362
+     ],
+     [
+      10,
+      0.7362
+     ],
+     [
+      12,
+      0.7362
+     ],
+     [
+      200,
+      0.2863
+     ],
+     [
+      500,
+      0.2765
+     ],
+     [
+      1000,
+      0.27
+     ]
+    ],
+    "describe": "-20℃~+70℃ 12V 50mA 5N Gull Wing Round Button SPST-NO Surface Mount,Vertical - Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C2886896",
+    "mpn": "TL3342F320QG",
+    "maker": "E-Switch",
+    "package": "-",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.7362
+     ],
+     [
+      10,
+      0.7362
+     ],
+     [
+      12,
+      0.7362
+     ],
+     [
+      200,
+      0.2863
+     ],
+     [
+      500,
+      0.2765
+     ],
+     [
+      1000,
+      0.27
+     ]
+    ],
+    "describe": "-20℃~+70℃ 12V 3.2N 50mA Gull Wing Round Button SPST-NO Surface Mount,Vertical - Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C2886897",
+    "mpn": "TL3342F450QG",
+    "maker": "E-Switch",
+    "package": "SMD-4P,5.2x5.2mm",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.9374
+     ],
+     [
+      10,
+      0.7477
+     ],
+     [
+      30,
+      0.6512
+     ],
+     [
+      100,
+      0.5579
+     ],
+     [
+      500,
+      0.5007
+     ],
+     [
+      1000,
+      0.4712
+     ]
+    ],
+    "describe": "-20℃~+70℃ 1.54mm 100,000 cycles 12V 4.5N 5.2mm 50mA Gull Wing Round Button SPST-NO Surface Mount,Vertical SMD-4P,5.2x5.2mm Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C2886898",
+    "mpn": "TL3342F160QG",
+    "maker": "E-Switch",
+    "package": "SMD-4P,5.2x5.2mm",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.5775
+     ],
+     [
+      10,
+      0.5645
+     ],
+     [
+      30,
+      0.5563
+     ],
+     [
+      100,
+      0.5465
+     ],
+     [
+      102,
+      0.5465
+     ],
+     [
+      104,
+      0.5465
+     ]
+    ],
+    "describe": "-20℃~+70℃ 1.54mm 1.6N 100,000 cycles 12V 5.2mm 5.2mm 50mA Gull Wing Round Button SPST Surface Mount,Vertical Without Bracket Yellow SMD-4P,5.2x5.2mm Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C4364807",
+    "mpn": "TL3342AF160QG",
+    "maker": "E-Switch",
+    "package": "-",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.289
+     ],
+     [
+      10,
+      0.289
+     ],
+     [
+      12,
+      0.289
+     ],
+     [
+      200,
+      0.289
+     ],
+     [
+      500,
+      0.289
+     ],
+     [
+      1000,
+      0.289
+     ]
+    ],
+    "describe": "-20℃~+70℃ 1.6N 100,000 cycles 12V 50mA Gull Wing Round Button SPST Surface Mount,Vertical - Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C2918453",
+    "mpn": "TL3342F160QG/TR",
+    "maker": "E-Switch",
+    "package": "SMD-4P,5.2x5.2",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.6135
+     ],
+     [
+      10,
+      0.6135
+     ],
+     [
+      12,
+      0.6135
+     ],
+     [
+      200,
+      0.2389
+     ],
+     [
+      500,
+      0.2291
+     ],
+     [
+      1000,
+      0.2258
+     ]
+    ],
+    "describe": "-20℃~+70℃ 1.54mm 1.6N 100,000 Cycles 12V 5.2mm 5.2mm 50mA Gull Wing No Round Button SPST - Normally Open Surface Mount,Vertical Without Bracket SMD-4P,5.2x5.2 Tactile Switches ROHS"
+   }
+  ],
+  "X322525MOB4SI": [
+   {
+    "lcsc": "C9006",
+    "mpn": "X322525MOB4SI",
+    "maker": "YXC Crystal Oscillators",
+    "package": "SMD3225-4P",
+    "stock": 304144,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0928
+     ],
+     [
+      50,
+      0.0738
+     ],
+     [
+      150,
+      0.064
+     ],
+     [
+      500,
+      0.056
+     ],
+     [
+      3000,
+      0.0477
+     ],
+     [
+      6000,
+      0.0459
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm SMD3225-4P Crystals ROHS"
+   },
+   {
+    "lcsc": "C5444544",
+    "mpn": "XL2EL89COI-111YLC-25M",
+    "maker": "YXC Crystal Oscillators",
+    "package": "SMD3225-4P",
+    "stock": 151966,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0771
+     ],
+     [
+      50,
+      0.0607
+     ],
+     [
+      150,
+      0.0522
+     ],
+     [
+      500,
+      0.0454
+     ],
+     [
+      3000,
+      0.0429
+     ],
+     [
+      6000,
+      0.0413
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12pF 25MHz 50Ω Crystal Oscillator ±10ppm ±20ppm SMD3225-4P Crystals ROHS"
+   },
+   {
+    "lcsc": "C9900007292",
+    "mpn": "X322525MOB4SI-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD-3225_4P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0007
+     ],
+     [
+      1000,
+      0.0003
+     ]
+    ],
+    "describe": "SMD-3225_4P SMT ROHS"
+   },
+   {
+    "lcsc": "C9900043095",
+    "mpn": "X322525MOB4SI-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD3225-4P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD3225-4P New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900203239",
+    "mpn": "CRY(3.2X2.5) X322525MOB4SI",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD3225-4P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD3225-4P SMT ROHS"
+   }
+  ],
+  "Q13FC1350000400": [
+   {
+    "lcsc": "C620155",
+    "mpn": "X321532768KGD2SI",
+    "maker": "YXC Crystal Oscillators",
+    "package": "SMD3215-2P",
+    "stock": 171035,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2412
+     ],
+     [
+      50,
+      0.1838
+     ],
+     [
+      150,
+      0.1556
+     ],
+     [
+      500,
+      0.1306
+     ],
+     [
+      3000,
+      0.12
+     ],
+     [
+      6000,
+      0.1159
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ SMD crystal oscillator ±20ppm ±30ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C18209174",
+    "mpn": "KFC3276812520T",
+    "maker": "KYX",
+    "package": "SMD3215-2P",
+    "stock": 5967,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1706
+     ],
+     [
+      50,
+      0.1352
+     ],
+     [
+      150,
+      0.12
+     ],
+     [
+      500,
+      0.101
+     ],
+     [
+      3000,
+      0.0926
+     ],
+     [
+      6000,
+      0.0876
+     ]
+    ],
+    "describe": "SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C7294751",
+    "mpn": "DF2032K76812001",
+    "maker": "huaxindianzi",
+    "package": "SMD3215-2P",
+    "stock": 5808,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1177
+     ],
+     [
+      50,
+      0.1046
+     ],
+     [
+      150,
+      0.098
+     ],
+     [
+      500,
+      0.0931
+     ],
+     [
+      3000,
+      0.083
+     ],
+     [
+      6000,
+      0.081
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ Crystal Oscillator ±20ppm ±30ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C9900149858",
+    "mpn": "Q13FC1350000400",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD3215-2P New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C49109464",
+    "mpn": "Q13FC1350000400",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1064
+     ],
+     [
+      50,
+      0.1041
+     ],
+     [
+      150,
+      0.1026
+     ],
+     [
+      500,
+      0.101
+     ],
+     [
+      510,
+      0.101
+     ],
+     [
+      520,
+      0.101
+     ]
+    ],
+    "describe": "SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C9900045858",
+    "mpn": "Q13FC1350000400-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD3215-2P New Arrivals ROHS"
+   }
+  ],
+  "RGB LED 1615": [
+   {
+    "lcsc": "C965840",
+    "mpn": "XL-1615RGBC-RF",
+    "maker": "XINGLIGHT",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 439080,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0192
+     ],
+     [
+      500,
+      0.0147
+     ],
+     [
+      1500,
+      0.0126
+     ],
+     [
+      4000,
+      0.0103
+     ],
+     [
+      24000,
+      0.0097
+     ],
+     [
+      48000,
+      0.0093
+     ]
+    ],
+    "describe": "-30℃~+85℃ 0.6mm 1.5mm 1.6mm 1.8V~2.4V 100mcd~180mcd 120mcd~180mcd 120° 2.6V~3.4V 2.6V~3.4V 20mA 20mA 20mA 350mcd~800mcd 460nm~470nm 465nm 50mW 515nm 515nm~530nm 620nm~625nm 625nm 70mW 70mW Common Anode R:2000V、G:2000V、B:2000V Top-mount Water Clear SMD-4P,1.6x1.5mm RGB LEDs ROHS"
+   },
+   {
+    "lcsc": "C41413180",
+    "mpn": "XL-1615RGBC-2812B-S",
+    "maker": "XINGLIGHT",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 258163,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0328
+     ],
+     [
+      200,
+      0.0254
+     ],
+     [
+      600,
+      0.0213
+     ],
+     [
+      4000,
+      0.0202
+     ],
+     [
+      8000,
+      0.018
+     ],
+     [
+      20000,
+      0.0169
+     ]
+    ],
+    "describe": "-40℃~+85℃ 0.35mA 0.6mm 1.5mm 1.6mm 10ns 120° 12ns 280mcd 3.5V~5.5V 3000V 4.5kHz 460nm~475nm 470nm 520nm~530nm 525nm 60mcd 620nm~630nm 625nm 800Kbit/s 80mcd 80ns Top-mount Water Clear 矩形灯头 SMD-4P,1.6x1.5mm RGB LEDs(Built-in IC) ROHS"
+   },
+   {
+    "lcsc": "C5349954",
+    "mpn": "XL-1615RGBC-2812B",
+    "maker": "XINGLIGHT",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 198401,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0591
+     ],
+     [
+      100,
+      0.0465
+     ],
+     [
+      300,
+      0.04
+     ],
+     [
+      1000,
+      0.0346
+     ],
+     [
+      4000,
+      0.0336
+     ],
+     [
+      8000,
+      0.0323
+     ]
+    ],
+    "describe": "-20℃~+85℃ 0.35mA 0.6mm 1.5mm 1.6mm 120° 130mcd、360mcd、110mcd 3.5V~5.5V 3000V 4.5kHz 800Kbit/s G:525nm、R:625nm、B:470nm R:620nm~625nm、B:465nm~470nm、G:525nm~530nm Top-mount Water Clear SMD-4P,1.6x1.5mm RGB LEDs(Built-in IC) ROHS"
+   },
+   {
+    "lcsc": "C779813",
+    "mpn": "TZ-P4-1615RGBTCA1-0.55T",
+    "maker": "TUOZHAN",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 184348,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0189
+     ],
+     [
+      200,
+      0.0143
+     ],
+     [
+      600,
+      0.0118
+     ],
+     [
+      4000,
+      0.0111
+     ],
+     [
+      8000,
+      0.0098
+     ],
+     [
+      20000,
+      0.009
+     ]
+    ],
+    "describe": "-40℃~+80℃ 0.55mm 1.5mm 1.6mm 120° Common Anode G:520nm~530nm、B:460nm~470nm、R:620nm~630nm R:1.8V~2.4V、G:2.9V~3.5V、B:2.9V~3.5V R:100mcd~200mcd、G:500mcd~700mcd、B:70mcd~150mcd R:20mA、G:20mA、B:20mA R:60mW、G:90mW、B:90mW R:7000V、G:2500V、B:2500V Water Clear SMD-4P,1.6x1.5mm RGB LEDs ROHS"
+   },
+   {
+    "lcsc": "C2827305",
+    "mpn": "P4-1615RGYTCA1-0.6T-C",
+    "maker": "TUOZHAN",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 89285,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0171
+     ],
+     [
+      200,
+      0.015
+     ],
+     [
+      600,
+      0.0138
+     ],
+     [
+      4000,
+      0.0132
+     ],
+     [
+      8000,
+      0.0125
+     ],
+     [
+      20000,
+      0.0122
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.6mm x 1.5mm square LED 1.8V~2.4V、1.8V~2.4V、2.8V~3.4V 120° 20mA 250mcd、500mcd、700mcd 515nm~520nm、590nm~595nm、620nm~630nm 60mW、90mW Common Cathode Red, Green, Blue(RGB) Water Clear SMD-4P,1.6x1.5mm LED Indication - Discrete ROHS"
+   },
+   {
+    "lcsc": "C3029071",
+    "mpn": "SZYY1615RGB-B 4pin",
+    "maker": "Yongyu Photoelectric",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 87472,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0455
+     ],
+     [
+      100,
+      0.0357
+     ],
+     [
+      300,
+      0.0308
+     ],
+     [
+      1000,
+      0.0272
+     ],
+     [
+      4000,
+      0.0243
+     ],
+     [
+      8000,
+      0.0228
+     ]
+    ],
+    "describe": "-30℃~+85℃ 120° 2.4V、3.4V、3.4V 20mA 210mcd、300mcd、1.15cd 40mW、90mW、90mW 457nm~475nm、518nm~530nm、620nm~625nm 472nm Common Anode Red, Green, Blue Water Clear SMD-4P,1.6x1.5mm LED Indication - Discrete ROHS"
+   },
+   {
+    "lcsc": "C601684",
+    "mpn": "TJ-S1615CY6TGLCCSRGB-A5",
+    "maker": "TOGIALED",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 29886,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0933
+     ],
+     [
+      50,
+      0.0761
+     ],
+     [
+      150,
+      0.0675
+     ],
+     [
+      500,
+      0.0611
+     ],
+     [
+      2500,
+      0.0457
+     ],
+     [
+      4000,
+      0.0431
+     ]
+    ],
+    "describe": "-40℃~+80℃ 0.6mm 1.5mm 1.6mm 120° Common Cathode G:300mcd~800mcd、R:60mcd~200mcd、B:60mcd~200mcd G:520nm~530nm、B:465nm~475nm、R:620nm~630nm G:520nm、B:464nm、R:635nm R:1.8V~2.4V、G:2.8V~3.4V、B:2.8V~3.6V R:72mW、G:108mW、B:108mW Top-mount Water Clear SMD-4P,1.6x1.5mm RGB LEDs ROHS"
+   },
+   {
+    "lcsc": "C375568",
+    "mpn": "E6C1615RGBC3UDA",
+    "maker": "EKINGLUX",
+    "package": "SMD-6P,1.6x1.5mm",
+    "stock": 19724,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0517
+     ],
+     [
+      100,
+      0.0423
+     ],
+     [
+      300,
+      0.0373
+     ],
+     [
+      1000,
+      0.0338
+     ],
+     [
+      4000,
+      0.027
+     ],
+     [
+      8000,
+      0.0256
+     ]
+    ],
+    "describe": "-40℃~+90℃ 0.6mm 1.5mm 1.6mm 1.9V~2.4V 120° 2.9V~3.4V 2.9V~3.4V 20mA 20mA 20mA 400mcd~800mcd 460nm~472nm 517nm~530nm 617nm~626nm 70mcd~150mcd 70mcd~150mcd Discrete Diode R:2000V、G:2000V、B:2000V Top-mount Water Clear SMD-6P,1.6x1.5mm RGB LEDs ROHS"
+   },
+   {
+    "lcsc": "C55072207",
+    "mpn": "GL-1615RGB01-B",
+    "maker": "Gui guang light",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 15083,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0185
+     ],
+     [
+      500,
+      0.0145
+     ],
+     [
+      1500,
+      0.0123
+     ],
+     [
+      4000,
+      0.011
+     ],
+     [
+      24000,
+      0.0098
+     ],
+     [
+      48000,
+      0.0092
+     ]
+    ],
+    "describe": "-40℃~+85℃ 0.6mm 1.5mm 1.6mm 1.9V~2.5V 1000V (HBM) 120° 2.4V~3.1V 2.7V~3.1V 200mcd~500mcd 30mcd~70mcd 40mcd~100mcd 460nm~465nm 520nm~525nm 5mA 5mA 5mA 620nm~625nm Common Anode Top-mount White Lens SMD-4P,1.6x1.5mm RGB LEDs ROHS"
+   },
+   {
+    "lcsc": "C3029072",
+    "mpn": "SZYY1615RGB-A 4pin",
+    "maker": "Yongyu Photoelectric",
+    "package": "SMD-4P,1.6x1.5mm",
+    "stock": 12536,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0462
+     ],
+     [
+      100,
+      0.0364
+     ],
+     [
+      300,
+      0.0315
+     ],
+     [
+      1000,
+      0.0279
+     ],
+     [
+      4000,
+      0.0241
+     ],
+     [
+      8000,
+      0.0226
+     ]
+    ],
+    "describe": "-30℃~+85℃ 100mcd、280mcd、420mcd 120° 2V~2.4V、2.6V~3V、2.6V~3V 40mW、90mW、90mW 462nm~470nm、515nm~531nm、620nm~624nm 462nm、511nm、630nm 5mA、5mA、20mA Common Cathode Red, Emerald Green, Blue Water Clear SMD-4P,1.6x1.5mm LED Indication - Discrete ROHS"
+   }
+  ],
+  "OBD2 16P male": [
+   {
+    "lcsc": "C53108928",
+    "mpn": "LB310-G16P-B1R",
+    "maker": "LXWCONN",
+    "package": "SMD,P=0.8mm",
+    "stock": 1585,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2162
+     ],
+     [
+      50,
+      0.17
+     ],
+     [
+      150,
+      0.1502
+     ],
+     [
+      1500,
+      0.1255
+     ],
+     [
+      3000,
+      0.1146
+     ],
+     [
+      4500,
+      0.108
+     ]
+    ],
+    "describe": "0.8mm 16P 2 4mm、4.5mm、5mm、5.5mm 500mA Brass Gold Male Slot Type Butting Surface Mount,Vertical With column SMD,P=0.8mm Board-to-Board and Backplane Connector ROHS"
+   },
+   {
+    "lcsc": "C220096",
+    "mpn": "2-1251H16P-0000",
+    "maker": "Ckmtw(Shenzhen Cankemeng)",
+    "package": "P=1.25mm",
+    "stock": 1000,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0832
+     ],
+     [
+      50,
+      0.0668
+     ],
+     [
+      150,
+      0.0586
+     ],
+     [
+      1000,
+      0.0473
+     ],
+     [
+      2000,
+      0.0424
+     ],
+     [
+      5000,
+      0.04
+     ]
+    ],
+    "describe": "-25℃~+85℃ 1 1.25mm 16 1x16P Male Non-Latching PA66 UL94V-2 Without Fins P=1.25mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C5292503",
+    "mpn": "USB-ZL-116PWB",
+    "maker": "HDGC",
+    "package": "Plugin",
+    "stock": 825,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1776
+     ],
+     [
+      50,
+      0.1406
+     ],
+     [
+      200,
+      0.1165
+     ],
+     [
+      500,
+      0.0967
+     ],
+     [
+      2500,
+      0.0879
+     ],
+     [
+      5000,
+      0.0825
+     ]
+    ],
+    "describe": "1 1.5A 18.7mm 30V 9P Blue Male Recessed Type-A Plugin USB Connectors ROHS"
+   },
+   {
+    "lcsc": "C4943392",
+    "mpn": "KH-A1250H-16P-JK",
+    "maker": "Shenzhen Kinghelm Elec",
+    "package": "P=1.25mm",
+    "stock": 530,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0501
+     ],
+     [
+      100,
+      0.0398
+     ],
+     [
+      300,
+      0.0347
+     ],
+     [
+      1000,
+      0.0297
+     ],
+     [
+      5000,
+      0.0266
+     ],
+     [
+      10000,
+      0.0251
+     ]
+    ],
+    "describe": "-25℃~+85℃ 1 1.25mm 16 1x16P Male Non-Latching PA66 UL94V-0 White Without Fins P=1.25mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C169046",
+    "mpn": "2-5557H16P-BM00",
+    "maker": "Ckmtw(Shenzhen Cankemeng)",
+    "package": "P=4.2mm",
+    "stock": 184,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2026
+     ],
+     [
+      50,
+      0.1605
+     ],
+     [
+      150,
+      0.1424
+     ],
+     [
+      500,
+      0.1133
+     ],
+     [
+      2500,
+      0.1033
+     ],
+     [
+      5000,
+      0.0972
+     ]
+    ],
+    "describe": "-25℃~+85℃ 2 2x8P 4.2mm 4.2mm 8 Locking Male PA66 UL94V-2 Without Fins P=4.2mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C55129972",
+    "mpn": "WF-1D200H16P",
+    "maker": "BXCONN",
+    "package": "P=2mm",
+    "stock": 180,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0679
+     ],
+     [
+      100,
+      0.054
+     ],
+     [
+      300,
+      0.0472
+     ],
+     [
+      1000,
+      0.0419
+     ],
+     [
+      5000,
+      0.0378
+     ],
+     [
+      10000,
+      0.0357
+     ]
+    ],
+    "describe": "-25℃~+85℃ 2 2mm 2mm 2x8P 8 Locking Male PA66 White Without Fins P=2mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C55130354",
+    "mpn": "WF-1H200A16P",
+    "maker": "BXCONN",
+    "package": "P=2mm",
+    "stock": 100,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0604
+     ],
+     [
+      100,
+      0.048
+     ],
+     [
+      300,
+      0.0418
+     ],
+     [
+      1000,
+      0.0372
+     ],
+     [
+      5000,
+      0.0323
+     ],
+     [
+      10000,
+      0.0303
+     ]
+    ],
+    "describe": "-25℃~+85℃ 2 2mm 2mm 2x8P 8 Male Non-Latching PA66 White Without Fins P=2mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C55130476",
+    "mpn": "WF-1D008A16P",
+    "maker": "BXCONN",
+    "package": "P=0.8mm",
+    "stock": 100,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3253
+     ],
+     [
+      50,
+      0.2572
+     ],
+     [
+      150,
+      0.2281
+     ],
+     [
+      1000,
+      0.1851
+     ],
+     [
+      2000,
+      0.1688
+     ],
+     [
+      5000,
+      0.1591
+     ]
+    ],
+    "describe": "-40℃~+105℃ 0.8mm 1 16 1x16P Beige LCP Male Non-Latching Without Fins P=0.8mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C55522145",
+    "mpn": "C-0.8-1-Y16P41",
+    "maker": "JXTCONN",
+    "package": "P=0.8mm",
+    "stock": 100,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.324
+     ],
+     [
+      50,
+      0.2564
+     ],
+     [
+      150,
+      0.2273
+     ],
+     [
+      1000,
+      0.1911
+     ],
+     [
+      2000,
+      0.175
+     ],
+     [
+      5000,
+      0.1653
+     ]
+    ],
+    "describe": "-40℃~+105℃ 0.8mm 1 16 1x16P Beige LCP Male Non-Latching UL94V-0 Without Fins P=0.8mm Housings (Wire To Board / Wire To Wire ) ROHS"
+   },
+   {
+    "lcsc": "C441106",
+    "mpn": "KF2EDGKM-3.5-16P",
+    "maker": "Cixi Kefa Elec",
+    "package": "P=3.5mm",
+    "stock": 42,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.7063
+     ],
+     [
+      10,
+      1.443
+     ],
+     [
+      30,
+      1.2794
+     ],
+     [
+      100,
+      1.1109
+     ],
+     [
+      500,
+      1.0356
+     ],
+     [
+      1000,
+      1.0029
+     ]
+    ],
+    "describe": "-40℃~+105℃ 1 1.5 16 16P 1x16P 3.5mm 300V 8A Green Male Plug Screw Screw Connection (M2) Top Entry P=3.5mm Pluggable System Terminal Block ROHS"
+   }
+  ],
+  "CL05B104KO5NNNC": [
+   {
+    "lcsc": "C1525",
+    "mpn": "CL05B104KO5NNNC",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "stock": 38850263,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0021
+     ],
+     [
+      1000,
+      0.0016
+     ],
+     [
+      3000,
+      0.0013
+     ],
+     [
+      10000,
+      0.0012
+     ],
+     [
+      50000,
+      0.0011
+     ],
+     [
+      50200,
+      0.0011
+     ]
+    ],
+    "describe": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900303844",
+    "mpn": "CL05B104KO5NNNC",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C3037616",
+    "mpn": "CL05B104KO5NNNC-YJLTY",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   }
+  ],
+  "CL31A106KBHNNNE": [
+   {
+    "lcsc": "C13585",
+    "mpn": "CL31A106KBHNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "1206",
+    "stock": 3647365,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0728
+     ],
+     [
+      100,
+      0.0583
+     ],
+     [
+      300,
+      0.0508
+     ],
+     [
+      2000,
+      0.0445
+     ],
+     [
+      4000,
+      0.0424
+     ],
+     [
+      10000,
+      0.0409
+     ]
+    ],
+    "describe": "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900056852",
+    "mpn": "CL31A106KBHNNNE-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "C1206",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "C1206 New Arrivals ROHS"
+   }
+  ],
+  "CC0603KRX7R9BB104": [
+   {
+    "lcsc": "C14663",
+    "mpn": "CC0603KRX7R9BB104",
+    "maker": "YAGEO",
+    "package": "0603",
+    "stock": 33903135,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0051
+     ],
+     [
+      1000,
+      0.0039
+     ],
+     [
+      4000,
+      0.0033
+     ],
+     [
+      8000,
+      0.0028
+     ],
+     [
+      48000,
+      0.0025
+     ],
+     [
+      100000,
+      0.0023
+     ]
+    ],
+    "describe": "100nF 50V X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900097451",
+    "mpn": "CC0603KRX7R9BB104",
+    "maker": "JLCPCB Assembly",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0603 New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900299837",
+    "mpn": "CC0603KRX7R9BB104",
+    "maker": "JLCPCB Assembly",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0603 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900018395",
+    "mpn": "CC0603KRX7R9BB104-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "C0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "R0603 SMT ROHS"
+   }
+  ],
+  "CL31B475KBHNNNE": [
+   {
+    "lcsc": "C51205",
+    "mpn": "CL31B475KBHNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "1206",
+    "stock": 210967,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0629
+     ],
+     [
+      100,
+      0.0513
+     ],
+     [
+      300,
+      0.0454
+     ],
+     [
+      2000,
+      0.0405
+     ],
+     [
+      4000,
+      0.0388
+     ],
+     [
+      10000,
+      0.0377
+     ]
+    ],
+    "describe": "4.7uF 50V X7R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   }
+  ],
+  "CL10A105KB8NNNC": [
+   {
+    "lcsc": "C15849",
+    "mpn": "CL10A105KB8NNNC",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "stock": 15971814,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0087
+     ],
+     [
+      500,
+      0.0067
+     ],
+     [
+      1500,
+      0.0058
+     ],
+     [
+      4000,
+      0.0051
+     ],
+     [
+      24000,
+      0.0048
+     ],
+     [
+      48000,
+      0.0046
+     ]
+    ],
+    "describe": "1uF 50V X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C3040247",
+    "mpn": "CL10A105KB8NNNC-YJLTY",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1604
+     ],
+     [
+      100,
+      0.0378
+     ]
+    ],
+    "describe": "1uF 50V X5R 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900188531",
+    "mpn": "CL10A105KB8NNNC-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0603 SMT ROHS"
+   }
+  ],
+  "CL21A226MAQNNNE": [
+   {
+    "lcsc": "C45783",
+    "mpn": "CL21A226MAQNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "stock": 4487254,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.083
+     ],
+     [
+      200,
+      0.0686
+     ],
+     [
+      600,
+      0.0614
+     ],
+     [
+      2000,
+      0.0553
+     ],
+     [
+      10000,
+      0.0532
+     ],
+     [
+      20000,
+      0.0517
+     ]
+    ],
+    "describe": "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C7419435",
+    "mpn": "FCC0805X226M250FT",
+    "maker": "FOJAN",
+    "package": "0805",
+    "stock": 531268,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0606
+     ],
+     [
+      100,
+      0.0491
+     ],
+     [
+      300,
+      0.0432
+     ],
+     [
+      3000,
+      0.0349
+     ],
+     [
+      6000,
+      0.0331
+     ],
+     [
+      9000,
+      0.032
+     ]
+    ],
+    "describe": "-55℃~+85℃ 22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900205101",
+    "mpn": "CL21A226MAQNNNE",
+    "maker": "JLCPCB Assembly",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0805 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900221728",
+    "mpn": "CL21A226MAQNNNE",
+    "maker": "JLCPCB Assembly",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0805 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900318643",
+    "mpn": "CL21A226MAQNNNE",
+    "maker": "JLCPCB Assembly",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0805 SMT ROHS"
+   },
+   {
+    "lcsc": "C3294424",
+    "mpn": "CL21A226MAQNNNE-YJLTY",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0805 New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C2922481",
+    "mpn": "CL21A226MAQNNNE-(Void)",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0359
+     ],
+     [
+      200,
+      0.0279
+     ],
+     [
+      600,
+      0.0234
+     ],
+     [
+      2000,
+      0.0208
+     ],
+     [
+      10000,
+      0.0184
+     ],
+     [
+      20000,
+      0.0172
+     ]
+    ],
+    "describe": "22uF 25V X5R 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   }
+  ],
+  "CL21A106KAYNNNE": [
+   {
+    "lcsc": "C15850",
+    "mpn": "CL21A106KAYNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "stock": 9135214,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0221
+     ],
+     [
+      200,
+      0.0167
+     ],
+     [
+      600,
+      0.0142
+     ],
+     [
+      2000,
+      0.0124
+     ],
+     [
+      10000,
+      0.0117
+     ],
+     [
+      20000,
+      0.0112
+     ]
+    ],
+    "describe": "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C5137488",
+    "mpn": "FCC0805X106K250FT",
+    "maker": "FOJAN",
+    "package": "0805",
+    "stock": 835612,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0264
+     ],
+     [
+      200,
+      0.0205
+     ],
+     [
+      600,
+      0.0177
+     ],
+     [
+      3000,
+      0.0135
+     ],
+     [
+      9000,
+      0.0127
+     ],
+     [
+      21000,
+      0.0122
+     ]
+    ],
+    "describe": "-55℃~+85℃ 10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C2922480",
+    "mpn": "CL21A106KAYNNNE",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0161
+     ],
+     [
+      500,
+      0.0129
+     ],
+     [
+      2000,
+      0.0111
+     ],
+     [
+      4000,
+      0.01
+     ],
+     [
+      24000,
+      0.0091
+     ],
+     [
+      50000,
+      0.0086
+     ]
+    ],
+    "describe": "10uF 25V X5R 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900069401",
+    "mpn": "CL21A106KAYNNNE",
+    "maker": "JLCPCB Assembly",
+    "package": "C0805",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "C0805 New Arrivals ROHS"
+   }
+  ],
+  "CL10A475KO8NNNC": [
+   {
+    "lcsc": "C19666",
+    "mpn": "CL10A475KO8NNNC",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "stock": 3080907,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0138
+     ],
+     [
+      100,
+      0.0104
+     ],
+     [
+      300,
+      0.0088
+     ],
+     [
+      1000,
+      0.0077
+     ],
+     [
+      4000,
+      0.0072
+     ],
+     [
+      8000,
+      0.0069
+     ]
+    ],
+    "describe": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900051889",
+    "mpn": "CL10A475KO8NNNC-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0603 New Arrivals ROHS"
+   }
+  ],
+  "CL05A105KA5NQNC": [
+   {
+    "lcsc": "C52923",
+    "mpn": "CL05A105KA5NQNC",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0402",
+    "stock": 8496781,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0055
+     ],
+     [
+      1000,
+      0.0043
+     ],
+     [
+      3000,
+      0.0038
+     ],
+     [
+      10000,
+      0.0034
+     ],
+     [
+      50000,
+      0.0032
+     ],
+     [
+      100000,
+      0.0031
+     ]
+    ],
+    "describe": "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C9900132232",
+    "mpn": "CL05A105KA5NQNC-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900212656",
+    "mpn": "1uf/25V CL05A105KA5NQNC",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   }
+  ],
+  "CL10A225KO8NNNC": [
+   {
+    "lcsc": "C23630",
+    "mpn": "CL10A225KO8NNNC",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "stock": 3223584,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0082
+     ],
+     [
+      500,
+      0.0062
+     ],
+     [
+      1500,
+      0.0053
+     ],
+     [
+      4000,
+      0.0046
+     ],
+     [
+      24000,
+      0.0043
+     ],
+     [
+      48000,
+      0.0041
+     ]
+    ],
+    "describe": "16V 2.2uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   },
+   {
+    "lcsc": "C3446179",
+    "mpn": "CL10A225KO8NNNC-YJLTY",
+    "maker": "Samsung Electro-Mechanics",
+    "package": "0603",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0603 New Arrivals ROHS"
+   }
+  ],
+  "0402CG100J500NT": [
+   {
+    "lcsc": "C1545",
+    "mpn": "0402CG100J500NT",
+    "maker": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0402",
+    "stock": 51046,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0054
+     ],
+     [
+      1000,
+      0.0042
+     ],
+     [
+      3000,
+      0.0036
+     ],
+     [
+      10000,
+      0.003
+     ],
+     [
+      50000,
+      0.0027
+     ],
+     [
+      100000,
+      0.0025
+     ]
+    ],
+    "describe": "10pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   }
+  ],
+  "0402CG6R8C500NT": [
+   {
+    "lcsc": "C1576",
+    "mpn": "0402CG6R8C500NT",
+    "maker": "FH (Guangdong Fenghua Advanced Tech)",
+    "package": "0402",
+    "stock": 121161,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0027
+     ],
+     [
+      1000,
+      0.0021
+     ],
+     [
+      3000,
+      0.0018
+     ],
+     [
+      10000,
+      0.0015
+     ],
+     [
+      50000,
+      0.0013
+     ],
+     [
+      50200,
+      0.0013
+     ]
+    ],
+    "describe": "50V 6.8pF C0G 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+   }
+  ],
+  "0402WGF1002TCE": [
+   {
+    "lcsc": "C25744",
+    "mpn": "0402WGF1002TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 31321353,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.001
+     ],
+     [
+      1000,
+      0.0007
+     ],
+     [
+      3000,
+      0.0006
+     ],
+     [
+      10000,
+      0.0005
+     ],
+     [
+      50000,
+      0.0005
+     ],
+     [
+      50200,
+      0.0005
+     ]
+    ],
+    "describe": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900285785",
+    "mpn": "0402WGF1002TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C3294429",
+    "mpn": "0402WGF1002TCE-YJLTY",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "0402WGF1003TCE": [
+   {
+    "lcsc": "C25741",
+    "mpn": "0402WGF1003TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 14875822,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.001
+     ],
+     [
+      1000,
+      0.0007
+     ],
+     [
+      3000,
+      0.0006
+     ],
+     [
+      10000,
+      0.0006
+     ],
+     [
+      50000,
+      0.0005
+     ],
+     [
+      50200,
+      0.0005
+     ]
+    ],
+    "describe": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900273675",
+    "mpn": "0402WGF1003TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   }
+  ],
+  "0402WGF4701TCE": [
+   {
+    "lcsc": "C25900",
+    "mpn": "0402WGF4701TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 12661834,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0012
+     ],
+     [
+      1000,
+      0.0009
+     ],
+     [
+      3000,
+      0.0008
+     ],
+     [
+      10000,
+      0.0007
+     ],
+     [
+      50000,
+      0.0006
+     ],
+     [
+      50200,
+      0.0006
+     ]
+    ],
+    "describe": "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900167540",
+    "mpn": "0402WGF4701TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   }
+  ],
+  "0402WGF1001TCE": [
+   {
+    "lcsc": "C11702",
+    "mpn": "0402WGF1001TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 24678140,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.001
+     ],
+     [
+      1000,
+      0.0008
+     ],
+     [
+      3000,
+      0.0007
+     ],
+     [
+      10000,
+      0.0006
+     ],
+     [
+      50000,
+      0.0005
+     ],
+     [
+      50200,
+      0.0005
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900178352",
+    "mpn": "0402WGF1001TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C3294733",
+    "mpn": "0402WGF1001TCE-YJLTY",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "1kΩ ±1% 0402 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "0402WGF5101TCE": [
+   {
+    "lcsc": "C25905",
+    "mpn": "0402WGF5101TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 5722339,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0008
+     ],
+     [
+      1000,
+      0.0006
+     ],
+     [
+      3000,
+      0.0005
+     ],
+     [
+      10000,
+      0.0005
+     ],
+     [
+      50000,
+      0.0004
+     ],
+     [
+      50200,
+      0.0004
+     ]
+    ],
+    "describe": "-55℃~+155℃ 5.1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900178354",
+    "mpn": "0402WGF5101TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   }
+  ],
+  "0402WGF2002TCE": [
+   {
+    "lcsc": "C25765",
+    "mpn": "0402WGF2002TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 3836335,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0009
+     ],
+     [
+      1000,
+      0.0007
+     ],
+     [
+      3000,
+      0.0006
+     ],
+     [
+      10000,
+      0.0006
+     ],
+     [
+      50000,
+      0.0005
+     ],
+     [
+      50200,
+      0.0005
+     ]
+    ],
+    "describe": "-55℃~+155℃ 20kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900340107",
+    "mpn": "0402WGF2002TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900170122",
+    "mpn": "0402WGF2002TCE-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900141352",
+    "mpn": "20KΩ0402+/-1%0402WGF2002TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 New Arrivals ROHS"
+   }
+  ],
+  "0402WGF2492TCE": [
+   {
+    "lcsc": "C25874",
+    "mpn": "0402WGF2492TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 395793,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0012
+     ],
+     [
+      1000,
+      0.001
+     ],
+     [
+      3000,
+      0.0008
+     ],
+     [
+      10000,
+      0.0008
+     ],
+     [
+      50000,
+      0.0007
+     ],
+     [
+      50200,
+      0.0007
+     ]
+    ],
+    "describe": "-55℃~+155℃ 24.9kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "0402WGF1004TCE": [
+   {
+    "lcsc": "C26083",
+    "mpn": "0402WGF1004TCE",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "0402",
+    "stock": 3441701,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.001
+     ],
+     [
+      1000,
+      0.0008
+     ],
+     [
+      3000,
+      0.0007
+     ],
+     [
+      10000,
+      0.0006
+     ],
+     [
+      50000,
+      0.0005
+     ],
+     [
+      50200,
+      0.0005
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1MΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C9900279389",
+    "mpn": "0402WGF1004TCE-YJLTY",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   },
+   {
+    "lcsc": "C9900149202",
+    "mpn": "0402WGF1004TCE1MΩ±1%62.5mW",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900212674",
+    "mpn": "1M RF0402-1M-HS 0402WGF1004TCE",
+    "maker": "JLCPCB Assembly",
+    "package": "0402",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "0402 SMT ROHS"
+   }
+  ],
+  "RC2010FK-07510RL": [
+   {
+    "lcsc": "C877493",
+    "mpn": "RC2010FK-07510RL",
+    "maker": "YAGEO",
+    "package": "2010",
+    "stock": 120,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.037
+     ],
+     [
+      200,
+      0.0302
+     ],
+     [
+      600,
+      0.0264
+     ],
+     [
+      4000,
+      0.0231
+     ],
+     [
+      8000,
+      0.021
+     ],
+     [
+      20000,
+      0.02
+     ]
+    ],
+    "describe": "-55℃~+155℃ 200V 510Ω 750mW Thick Film Resistor ±1% ±100ppm/℃ 2010 Chip Resistor - Surface Mount ROHS"
+   }
+  ]
+ }
+}
