@@ -1,0 +1,234 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 1,
+   "list": [
+    {
+     "componentId": 557317,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "IPD90N06S4-04",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mosfets_infineon-technologies-ipd90n06s4-04_C536904.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 6.7778
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 6.0547
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 5.613
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 5.2433
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 5.2433
+      },
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 5.2433
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 6.5291
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 5.8325
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 5.407
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 5.0509
+      },
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 5.0509
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 5.0509
+      }
+     ],
+     "firstSortAccessId": "af6f8457ec9d400e9ccbfa9dd9889152",
+     "secondSortAccessId": "c379c2fda52a490e92606b90e6c81760",
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "InfineonTechnologies-IPD90N06S404/C536904",
+     "leastPatchNumber": 0,
+     "lossNumber": 0,
+     "isBuyComponent": "0",
+     "noBuyReason": "This product is no longer manufactured.",
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 4.7298,
+     "preMinPurchaseNum": 2,
+     "minPurchaseNum": 2,
+     "initialPrice": 6.7778,
+     "componentCode": "C536904",
+     "componentBrandEn": "Infineon Technologies",
+     "componentModelEn": "IPD90N06S4-04",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583459466591817728-C536904/C536904-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231154Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=931fe9c5ccfaf157ae49637f54e69b09c20cf5533af98b0bc8c87a092555577d",
+     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2005292111_Infineon-Technologies-IPD90N06S4-04_C536904.pdf",
+     "dataManualFileAccessId": "",
+     "dataManualFileAccessIdUrl": null,
+     "dataManualOfficialLink": "",
+     "componentName": "Infineon IPD90N06S4-04",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583459467517677568-C536904/C536904-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231154Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=eefd04c032131e81b0439dc3f83b8ce7871b63deb08645499518576cb32baa77",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252-3",
+     "describe": "TO-252-3 MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "-"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>IPD90N06S4-04</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "IPD90N06S4-04"
+ },
+ "message": null
+}

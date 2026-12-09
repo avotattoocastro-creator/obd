@@ -1,0 +1,1213 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 6,
+   "list": [
+    {
+     "componentId": 113145,
+     "componentLibraryType": "expand",
+     "stockCount": 27,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "AOD4186",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mosfets_alpha-omega-semicon-aod4186_C111914.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3601
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2859
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2541
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.2144
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1967
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1861
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3469
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1895
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1792
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2448
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2754
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.2065
+      }
+     ],
+     "firstSortAccessId": "af6f8457ec9d400e9ccbfa9dd9889152",
+     "secondSortAccessId": "c379c2fda52a490e92606b90e6c81760",
+     "canPresaleNumber": 20,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "Alpha_OmegaSemicon-AOD4186/C111914",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 0.9,
+     "preMinPurchaseNum": 26,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.3601,
+     "componentCode": "C111914",
+     "componentBrandEn": "Alpha & Omega Semicon",
+     "componentModelEn": "AOD4186",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583001620565676032-C111914/C111914-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=5513780903061e05e25eabf903a5306ad5295a6538b28e5e93040aee62aa6374",
+     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_1810010325_Alpha---Omega-Semicon-AOD4186_C111914.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8586202679928360960-C111914.pdf?response-content-disposition=attachment%3B%20filename%3DC111914.pdf%3B%20filename%2A%3DUTF-8%27%27C111914.pdf&x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=1a3c02cacc24af2568af85b50cb1417fe0ef16aac4ad4aca9cf59c0f87040f88",
+     "dataManualOfficialLink": "",
+     "componentName": "AOS AOD4186",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8583001621542678528-C111914/C111914-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=16c88a470c1692e96ddd44d6495f3f1c33273dfde76f8c3e72d1568aedee0bcf",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252",
+     "describe": "-55\u2103~+175\u2103 1 N-channel 1.2nF 110pF 170pF 19m\u03a9@4.5V 2.7V 20nC@10V 35A 40V 50W N-Channel TO-252 MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-55\u2103~+175\u2103"
+      },
+      {
+       "attribute_name_en": "Vgs",
+       "attribute_value_name": "\u00b120V"
+      },
+      {
+       "attribute_name_en": "Configuration",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "20nC@10V"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "110pF"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "35A"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "40V"
+      },
+      {
+       "attribute_name_en": "Output Capacitance(Coss)",
+       "attribute_value_name": "170pF"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "19m\u03a9@4.5V"
+      },
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "1.2nF"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "N-Channel"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "2.7V"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "1 N-channel"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "50W"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 37353593,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Lack of specifications",
+     "erpComponentName": "AOD4186",
+     "componentSource": "shop",
+     "lcscGoodsUrl": null,
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.3683
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.3683
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 200,
+       "productPrice": 0.3683
+      },
+      {
+       "startNumber": 201,
+       "endNumber": 500,
+       "productPrice": 0.147
+      },
+      {
+       "startNumber": 501,
+       "endNumber": 998,
+       "productPrice": 0.1421
+      },
+      {
+       "startNumber": 999,
+       "endNumber": -1,
+       "productPrice": 0.1396
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 201,
+       "endNumber": 500,
+       "productPrice": 0.1416
+      },
+      {
+       "startNumber": 999,
+       "endNumber": -1,
+       "productPrice": 0.1345
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 11,
+       "productPrice": 0.3548
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.3548
+      },
+      {
+       "startNumber": 12,
+       "endNumber": 200,
+       "productPrice": 0.3548
+      },
+      {
+       "startNumber": 501,
+       "endNumber": 998,
+       "productPrice": 0.1368
+      }
+     ],
+     "firstSortAccessId": null,
+     "secondSortAccessId": null,
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "Alpha_Taiwan-AOD4186/C35630321",
+     "leastPatchNumber": 5,
+     "lossNumber": 5,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 3,
+     "shopCostPrice": 0.0,
+     "preMinPurchaseNum": 3,
+     "minPurchaseNum": 3,
+     "initialPrice": 0.3683,
+     "componentCode": "C35630321",
+     "componentBrandEn": "Alpha (Taiwan)",
+     "componentModelEn": "AOD4186",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": null,
+     "dataManualFileAccessId": "",
+     "dataManualFileAccessIdUrl": null,
+     "dataManualOfficialLink": "",
+     "componentName": "Alpha (Taiwan) AOD4186",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "-",
+     "describe": "- Lack of specifications ROHS",
+     "attributes": null,
+     "rankScore": null,
+     "firstSortName": "Lack of specifications",
+     "secondSortName": "Others",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 3597491,
+     "componentLibraryType": "expand",
+     "stockCount": 8,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "AOD4186-VB",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mosfets_vbsemi-elec-aod4186-vb_C3040326.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.5448
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.4352
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.3878
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.3289
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2912
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2749
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 500,
+       "endNumber": 999,
+       "productPrice": 0.2806
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 0.3735
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 0.5248
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 499,
+       "productPrice": 0.3168
+      },
+      {
+       "startNumber": 1000,
+       "endNumber": -1,
+       "productPrice": 0.2648
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 0.4192
+      }
+     ],
+     "firstSortAccessId": "af6f8457ec9d400e9ccbfa9dd9889152",
+     "secondSortAccessId": "c379c2fda52a490e92606b90e6c81760",
+     "canPresaleNumber": 8,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "VBsemiElec-AOD4186VB/C3040326",
+     "leastPatchNumber": 5,
+     "lossNumber": 5,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 1.33,
+     "preMinPurchaseNum": 21,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.5448,
+     "componentCode": "C3040326",
+     "componentBrandEn": "VBsemi Elec",
+     "componentModelEn": "AOD4186-VB",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8585535914680725504-C3040326/C3040326-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6971a13fa1291c50268aa23aadf64ac87ed3441aabc504803ca065a257d92ea7",
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2305051357_VBsemi-Elec-AOD4186-VB_C3040326.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8603048201649725440-C3040326.pdf?response-content-disposition=attachment%3B%20filename%3DC3040326.pdf%3B%20filename%2A%3DUTF-8%27%27C3040326.pdf&x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=cee1acee2e771c18a7c836a92f5b24e89a2437be96719250a3b874bb43f5f4af",
+     "dataManualOfficialLink": "",
+     "componentName": "VBsemi Elec AOD4186-VB",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8585535915657728000-C3040326/C3040326-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=765121ef68c35978748442bf9f65f280b854efc2adcfea8a37f56afde98f1065",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252",
+     "describe": "-55\u2103~+175\u2103 1 N-channel 1.801nF 100W 120nC@10V 14m\u03a9@4.5V 2.5V 40V 55A 570pF 725pF N-Channel TO-252 MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-55\u2103~+175\u2103"
+      },
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "1.801nF"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "N-Channel"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "1 N-channel"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "2.5V"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "120nC@10V"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "570pF"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "55A"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "40V"
+      },
+      {
+       "attribute_name_en": "Output Capacitance(Coss)",
+       "attribute_value_name": "725pF"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "100W"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "14m\u03a9@4.5V"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>-VB",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 19340904,
+     "componentLibraryType": "expand",
+     "stockCount": 2244,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "AOD4186-JSM",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mosfets_jsmsemi-aod4186-jsm_C18191823.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3515
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.276
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2436
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.2032
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1852
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1745
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1784
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1681
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.1958
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3386
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2659
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2347
+      }
+     ],
+     "firstSortAccessId": "af6f8457ec9d400e9ccbfa9dd9889152",
+     "secondSortAccessId": "c379c2fda52a490e92606b90e6c81760",
+     "canPresaleNumber": 2244,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "JSMSEMI-AOD4186JSM/C18191823",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 0.91542,
+     "preMinPurchaseNum": 26,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.3515,
+     "componentCode": "C18191823",
+     "componentBrandEn": "JSMSEMI",
+     "componentModelEn": "AOD4186-JSM",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8585920319815634944-C18191823/C18191823-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=d0701e78a2dc95253b64573fec95c5cf8eb56fe78b1d423b69b2cb03facb1ce3",
+     "dataManualUrl": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410110925_JSMSEMI-AOD4186-JSM_C18191823.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8604432621850284032-C18191823.pdf?response-content-disposition=attachment%3B%20filename%3DC18191823.pdf%3B%20filename%2A%3DUTF-8%27%27C18191823.pdf&x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=2ec96c1fc84c78ae91941479144213ef5a4cdbb484e57cdd744899309ee80fa5",
+     "dataManualOfficialLink": "",
+     "componentName": "JSMSEMI AOD4186-JSM",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8585920320771936256-C18191823/C18191823-%E6%AD%A3%E9%9D%A2.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=95bb3fbb9d77264ea5c5920dbc443300b945b0f85c93f4dca44fbe4969df11d1",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252",
+     "describe": "-55\u2103~+175\u2103 1 N-channel 1.8nF 12m\u03a9@10V 190pF 2.5V 29nC@10V 40V 60A 65W N-Channel TO-252 MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-55\u2103~+175\u2103"
+      },
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "1.8nF"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "N-Channel"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "2.5V"
+      },
+      {
+       "attribute_name_en": "Configuration",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "1 N-channel"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "29nC@10V"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "190pF"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "60A"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "40V"
+      },
+      {
+       "attribute_name_en": "Output Capacitance(Coss)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "65W"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "12m\u03a9@10V"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>-JSM",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 23837468,
+     "componentLibraryType": "expand",
+     "stockCount": 94,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "AOD4186-HXY",
+     "componentSource": "shop",
+     "lcscGoodsUrl": "https://www.lcsc.com/product-detail/mosfets_hxy-mosfet-aod4186-hxy_C22366834.html",
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3459
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2716
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2397
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.2
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1823
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1717
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2617
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1654
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.3332
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.2309
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.1926
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1756
+      }
+     ],
+     "firstSortAccessId": "af6f8457ec9d400e9ccbfa9dd9889152",
+     "secondSortAccessId": "c379c2fda52a490e92606b90e6c81760",
+     "canPresaleNumber": 94,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "HXYMOSFET-AOD4186HXY/C22366834",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 0.90078,
+     "preMinPurchaseNum": 27,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.3459,
+     "componentCode": "C22366834",
+     "componentBrandEn": "HXY MOSFET",
+     "componentModelEn": "AOD4186-HXY",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8790025938203758592-C22366834-front.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=c3d1768a0143c4acfd8908aa9206fdcb8d4f538dc8924ad5b2aeb71e174fbf98",
+     "dataManualUrl": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403261738_HXY-MOSFET-AOD4186-HXY_C22366834.pdf",
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8758123685935374336-C22366834.pdf?response-content-disposition=attachment%3B%20filename%3DC22366834.pdf%3B%20filename%2A%3DUTF-8%27%27C22366834.pdf&x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=9dce788ebca240b5ed99491b0ea9b9030be1aee8eed0b932088cb0832862d41b",
+     "dataManualOfficialLink": "",
+     "componentName": "HXY MOSFET AOD4186-HXY",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8790025939147341824-C22366834-front.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=4c4dbb3609a22c4d9f63af5ed48092da8edf33ee7de87d1198d89d24f8aec7d9",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252-2L",
+     "describe": "-55\u2103~+150\u2103 1 N-channel 1.5V 109pF 11m\u03a9@10V 20W 22.9nC@10V 40V 50A 964pF 96pF N-Channel Standalone \u00b120V TO-252-2L MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-55\u2103~+150\u2103"
+      },
+      {
+       "attribute_name_en": "Vgs",
+       "attribute_value_name": "\u00b120V"
+      },
+      {
+       "attribute_name_en": "Configuration",
+       "attribute_value_name": "Standalone"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "22.9nC@10V"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "96pF"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "50A"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "40V"
+      },
+      {
+       "attribute_name_en": "Output Capacitance(Coss)",
+       "attribute_value_name": "109pF"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "11m\u03a9@10V"
+      },
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "964pF"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "N-Channel"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "1.5V"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "1 N-channel"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "20W"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>-HXY",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    },
+    {
+     "componentId": 59449988,
+     "componentLibraryType": "expand",
+     "stockCount": 344,
+     "componentTypeEn": "MOSFETs",
+     "erpComponentName": "AOD4186(ES)",
+     "componentSource": "shop",
+     "lcscGoodsUrl": null,
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.2777
+      },
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2199
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.1952
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.1644
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1507
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1424
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 50,
+       "endNumber": 149,
+       "productPrice": 0.2119
+      },
+      {
+       "startNumber": 150,
+       "endNumber": 499,
+       "productPrice": 0.1881
+      },
+      {
+       "startNumber": 2500,
+       "endNumber": 4999,
+       "productPrice": 0.1452
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 49,
+       "productPrice": 0.2675
+      },
+      {
+       "startNumber": 5000,
+       "endNumber": -1,
+       "productPrice": 0.1372
+      },
+      {
+       "startNumber": 500,
+       "endNumber": 2499,
+       "productPrice": 0.1584
+      }
+     ],
+     "firstSortAccessId": null,
+     "secondSortAccessId": null,
+     "canPresaleNumber": 344,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "ElecSuper-AOD4186_ES/C55471184",
+     "leastPatchNumber": 2,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 2500,
+     "shopCostPrice": 0.7,
+     "preMinPurchaseNum": 33,
+     "minPurchaseNum": 1,
+     "initialPrice": 0.2777,
+     "componentCode": "C55471184",
+     "componentBrandEn": "ElecSuper",
+     "componentModelEn": "AOD4186(ES)",
+     "componentImageUrl": "",
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8778222899172675584-C55471184-front.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=62c82a349d25b95f1dad3040bb7ed080569f50c5de721547c95f4ac66cd4166f",
+     "dataManualUrl": null,
+     "dataManualFileAccessId": "",
+     "dataManualFileAccessIdUrl": null,
+     "dataManualOfficialLink": "",
+     "componentName": "ElecSuper AOD4186(ES)",
+     "minImage": "",
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtComponentImageFile/8778222899575463936-C55471184-front.jpg?x-oss-date=20261209T231153Z&x-oss-expires=1800&x-oss-security-token=CAIShQN1q6Ft5B2yfSjIr6L3A9TW2ppm1Y%2B4YEOJvXgvTeFDu4DErzz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qd49hgkM557b16cNrbH4M4b6aXeirie7AYjQSNfaZY3iCTTtnTNyxr3XbCirW0ffX7SClZ9gaKZwPGy%2FdiEUK9pKAQFgpcQGT12zU8ygKRn3mGHdIVN1sw5n8wNF5L%2B439eX52iE7gXzwfRHoJ%2FqcNr2LZtuOJw6S82y0Kltc7aGyytMwB9P7KBwgapY2DLOsdyzAl1cpFekS7OOq4UycVAiNvBjSvEY86jG%2BKcm6rCJpePe0A1QOOxZaSPbSb27zdHMcOHTbY5hJe2nYi6WionfaMGu7Vx6exQBPQZNYMEmLHthExElRiFUukYafacxCO3KaN9msMleufIdpz1jTQgJlcNCDZ%2FNEOvKm14tIm7JZsz45xaVVoUsXWIy3X2pqXh7g3s9Iv5wp90W32nwEhkE5BUxG5Vw8JQl5ch3ARqAAS1LqIVKbxUklKbwJyH0DfyBgp5%2F46Cow58vrpTyYDUvqLIE73tWF4N7B6S1pJY19%2BTEKEiNmUFRW7Ni0E8yi41Uuae2Mc5vbacmtfS%2F5%2FHd5lfivFNyi0OUIdHZxIr6bMFcx411%2FQX2DjBC8TUyT3t3YVGOJnoUy89%2Byvr0uXiSIAA%3D&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NaBHnb7EGbMSbe8YxzAnoTEoM%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=b4913294425c3e68e261d3ed8e3a01a54e36f94c936003363aad82e0d302e26b",
+     "imageList": [
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      },
+      {
+       "productImage": null,
+       "productImageAccessId": null,
+       "productBigImage": null,
+       "productBigImageAccessId": null,
+       "fileType": null
+      }
+     ],
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "TO-252",
+     "describe": "TO-252 MOSFETs ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Vgs",
+       "attribute_value_name": "\u00b120V"
+      },
+      {
+       "attribute_name_en": "Configuration",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Gate Charge(Qg)",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Reverse Transfer Capacitance (Crss@Vds)",
+       "attribute_value_name": "52pF"
+      },
+      {
+       "attribute_name_en": "Current - Continuous Drain(Id)",
+       "attribute_value_name": "43A"
+      },
+      {
+       "attribute_name_en": "Drain to Source Voltage",
+       "attribute_value_name": "40V"
+      },
+      {
+       "attribute_name_en": "Output Capacitance(Coss)",
+       "attribute_value_name": "60pF"
+      },
+      {
+       "attribute_name_en": "RDS(on)",
+       "attribute_value_name": "14m\u03a9@10V"
+      },
+      {
+       "attribute_name_en": "Input Capacitance(Ciss)",
+       "attribute_value_name": "817pF"
+      },
+      {
+       "attribute_name_en": "Type",
+       "attribute_value_name": "N-Channel"
+      },
+      {
+       "attribute_name_en": "Gate Threshold Voltage (Vgs(th))",
+       "attribute_value_name": "1.6V"
+      },
+      {
+       "attribute_name_en": "Number",
+       "attribute_value_name": "1 N-channel"
+      },
+      {
+       "attribute_name_en": "Pd - Power Dissipation",
+       "attribute_value_name": "42W"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "MOSFETs",
+     "secondSortName": "Transistors/Thyristors",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>AOD4186</span>(ES)",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "AOD4186"
+ },
+ "message": null
+}

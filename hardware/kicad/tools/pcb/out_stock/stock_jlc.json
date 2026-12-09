@@ -1,5 +1,5 @@
 {
- "date_utc": "2026-12-09 23:07 UTC",
+ "date_utc": "2026-12-09 23:10 UTC",
  "api": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList",
  "parts": {},
  "search": {
@@ -3815,7 +3815,7 @@
     "mpn": "TYPE-C-31-M-12",
     "maker": "Korean Hroparts Elec",
     "package": "SMD",
-    "stock": 211826,
+    "stock": 211828,
     "library": "expand",
     "prices": [
      [
@@ -5255,7 +5255,7 @@
     "mpn": "CL05B104KO5NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0402",
-    "stock": 38850263,
+    "stock": 38850196,
     "library": "base",
     "prices": [
      [
@@ -5386,7 +5386,7 @@
     "mpn": "CC0603KRX7R9BB104",
     "maker": "YAGEO",
     "package": "0603",
-    "stock": 33903135,
+    "stock": 33903105,
     "library": "base",
     "prices": [
      [
@@ -5517,7 +5517,7 @@
     "mpn": "CL10A105KB8NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0603",
-    "stock": 15971814,
+    "stock": 15971764,
     "library": "base",
     "prices": [
      [
@@ -5592,7 +5592,7 @@
     "mpn": "CL21A226MAQNNNE",
     "maker": "Samsung Electro-Mechanics",
     "package": "0805",
-    "stock": 4487254,
+    "stock": 4487227,
     "library": "base",
     "prices": [
      [
@@ -5775,7 +5775,7 @@
     "mpn": "CL21A106KAYNNNE",
     "maker": "Samsung Electro-Mechanics",
     "package": "0805",
-    "stock": 9135214,
+    "stock": 9135144,
     "library": "base",
     "prices": [
      [
@@ -5901,7 +5901,7 @@
     "mpn": "CL10A475KO8NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0603",
-    "stock": 3080907,
+    "stock": 3080867,
     "library": "base",
     "prices": [
      [
@@ -5957,7 +5957,7 @@
     "mpn": "CL05A105KA5NQNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0402",
-    "stock": 8496781,
+    "stock": 8496727,
     "library": "base",
     "prices": [
      [
@@ -6032,7 +6032,7 @@
     "mpn": "CL10A225KO8NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0603",
-    "stock": 3223584,
+    "stock": 3223564,
     "library": "base",
     "prices": [
      [
@@ -6162,7 +6162,7 @@
     "mpn": "0402WGF1002TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 31321353,
+    "stock": 31321197,
     "library": "base",
     "prices": [
      [
@@ -6237,7 +6237,7 @@
     "mpn": "0402WGF1003TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 14875822,
+    "stock": 14875750,
     "library": "base",
     "prices": [
      [
@@ -6293,7 +6293,7 @@
     "mpn": "0402WGF4701TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 12661834,
+    "stock": 12661813,
     "library": "base",
     "prices": [
      [
@@ -6349,7 +6349,7 @@
     "mpn": "0402WGF1001TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 24678140,
+    "stock": 24678080,
     "library": "base",
     "prices": [
      [
@@ -6424,7 +6424,7 @@
     "mpn": "0402WGF5101TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 5722339,
+    "stock": 5722314,
     "library": "base",
     "prices": [
      [
@@ -6480,7 +6480,7 @@
     "mpn": "0402WGF2002TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 3836335,
+    "stock": 3836315,
     "library": "base",
     "prices": [
      [
@@ -6611,7 +6611,7 @@
     "mpn": "0402WGF1004TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 3441701,
+    "stock": 3441621,
     "library": "base",
     "prices": [
      [
@@ -6734,6 +6734,1806 @@
      ]
     ],
     "describe": "-55℃~+155℃ 200V 510Ω 750mW Thick Film Resistor ±1% ±100ppm/℃ 2010 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "STM32H563ZIT6": [
+   {
+    "lcsc": "C6807803",
+    "mpn": "STM32H563ZIT6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-144(20x20)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      15.8671
+     ],
+     [
+      10,
+      15.396
+     ],
+     [
+      12,
+      15.396
+     ],
+     [
+      14,
+      15.396
+     ],
+     [
+      16,
+      15.396
+     ],
+     [
+      18,
+      15.396
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 110 250MHz 2MB 32 Bit 640KB ARM Cortex-M33 Built-in+External FLASH LQFP-144(20x20) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "STM32H563RIT6": [
+   {
+    "lcsc": "C20619634",
+    "mpn": "STM32H563RIT6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-64(10x10)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      11.4353
+     ],
+     [
+      10,
+      11.0705
+     ],
+     [
+      12,
+      11.0705
+     ],
+     [
+      14,
+      11.0705
+     ],
+     [
+      16,
+      11.0705
+     ],
+     [
+      18,
+      11.0705
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 250MHz 2MB 32 Bit 53 640KB ARM Cortex-M33 Built-in+External FLASH LQFP-64(10x10) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "STM32H563VGT6": [
+   {
+    "lcsc": "C18221950",
+    "mpn": "STM32H563VGT6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 2000,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      9.7585
+     ],
+     [
+      10,
+      8.3974
+     ],
+     [
+      30,
+      7.5679
+     ],
+     [
+      90,
+      6.871
+     ],
+     [
+      92,
+      6.871
+     ],
+     [
+      94,
+      6.871
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 1MB 250MHz 32 Bit 640KB 80 ARM Cortex-M33 Built-in+External FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   },
+   {
+    "lcsc": "C29435946",
+    "mpn": "STM32H563VGT6TR",
+    "maker": "STMicroelectronics",
+    "package": "QFP-100_14x14mm",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "QFP-100_14x14mm Lack of specifications ROHS"
+   }
+  ],
+  "STM32H533VET6": [
+   {
+    "lcsc": "C22808547",
+    "mpn": "STM32H533VET6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      8.772
+     ],
+     [
+      10,
+      8.5708
+     ],
+     [
+      30,
+      8.4383
+     ],
+     [
+      100,
+      8.3041
+     ],
+     [
+      102,
+      8.3041
+     ],
+     [
+      104,
+      8.3041
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 250MHz 272KB 32 Bit 512KB 80 ARM Cortex-M33 Built-in+External FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "STM32H523VET6": [
+   {
+    "lcsc": "C27338462",
+    "mpn": "STM32H523VET6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 2,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      8.5332
+     ],
+     [
+      10,
+      8.345
+     ],
+     [
+      30,
+      8.2207
+     ],
+     [
+      90,
+      8.0947
+     ],
+     [
+      92,
+      8.0947
+     ],
+     [
+      94,
+      8.0947
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 250MHz 272KB 32 Bit 512KB 80 ARM Cortex-M33 Built-in+External FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "STM32G474VET6": [
+   {
+    "lcsc": "C431632",
+    "mpn": "STM32G474VET6",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 489,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      13.8042
+     ],
+     [
+      10,
+      13.1351
+     ],
+     [
+      30,
+      11.9736
+     ],
+     [
+      90,
+      10.9609
+     ],
+     [
+      92,
+      10.9609
+     ],
+     [
+      94,
+      10.9609
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 128KB 12bit 12bit 170MHz 32 Bit 512KB 86 ARM Cortex-M4F Built-in FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   },
+   {
+    "lcsc": "C1857438",
+    "mpn": "STM32G474VET6TR",
+    "maker": "STMicroelectronics",
+    "package": "LQFP-100(14x14)",
+    "stock": 38,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      19.283
+     ],
+     [
+      10,
+      18.393
+     ],
+     [
+      30,
+      16.852
+     ],
+     [
+      100,
+      15.5072
+     ],
+     [
+      102,
+      15.5072
+     ],
+     [
+      104,
+      15.5072
+     ]
+    ],
+    "describe": "-40℃~+85℃ 1.71V~3.6V 128KB 12bit 12bit 170MHz 32 Bit 512KB 86 ARM Cortex-M4F Built-in FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS"
+   }
+  ],
+  "TCAN1462VDRQ1": [
+   {
+    "lcsc": "C7399456",
+    "mpn": "TCAN1462VDRQ1",
+    "maker": "Texas Instruments",
+    "package": "SOIC-8",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.3235
+     ],
+     [
+      10,
+      1.2941
+     ],
+     [
+      30,
+      1.2745
+     ],
+     [
+      100,
+      1.2548
+     ],
+     [
+      102,
+      1.2548
+     ],
+     [
+      104,
+      1.2548
+     ]
+    ],
+    "describe": "-40℃~+150℃ 1 21uA 4.5V~5.5V 45mA 8Mbps CAN FD Transceiver Low-power mode、Wake-up function、TXD dominant timeout、ESD protection、Undervoltage Protection、Thermal shutdown protection、Bus fault protection、Integrated level shifting、Hot-swap protection SOIC-8 CAN Transceivers ROHS"
+   }
+  ],
+  "TCAN1044AVDRQ1": [
+   {
+    "lcsc": "C5121967",
+    "mpn": "SIT1044QT/3",
+    "maker": "SIT",
+    "package": "SOP-8",
+    "stock": 8672,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.5334
+     ],
+     [
+      10,
+      0.4287
+     ],
+     [
+      30,
+      0.3845
+     ],
+     [
+      100,
+      0.3272
+     ],
+     [
+      500,
+      0.2912
+     ],
+     [
+      1000,
+      0.2765
+     ]
+    ],
+    "describe": "-40℃~+125℃ 1 30uA 4.75V~5.25V 5Mbps 70mA CAN FD Transceiver Low-power mode、Wake-up function、TXD dominant timeout、ESD protection、Undervoltage Protection、Thermal shutdown protection、Integrated level shifting SOP-8 CAN Transceivers ROHS"
+   },
+   {
+    "lcsc": "C3234993",
+    "mpn": "TCAN1044AVDRQ1",
+    "maker": "Texas Instruments",
+    "package": "SOIC-8",
+    "stock": 1509,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.0111
+     ],
+     [
+      10,
+      0.818
+     ],
+     [
+      30,
+      0.7231
+     ],
+     [
+      100,
+      0.6266
+     ],
+     [
+      500,
+      0.5694
+     ],
+     [
+      1000,
+      0.5399
+     ]
+    ],
+    "describe": "-40℃~+150℃ 1 1.5uA 4.5V~5.5V 5Mbps 70mA CAN FD Transceiver Low-power mode、Wake-up function、TXD dominant timeout、ESD Protection、Undervoltage Protection、Thermal shutdown protection、Bus Fault Protection、Integrated level shifting、Hot-swap protection SOIC-8 CAN Transceivers ROHS"
+   },
+   {
+    "lcsc": "C9900327726",
+    "mpn": "TCAN1044AVDRQ1",
+    "maker": "JLCPCB Assembly",
+    "package": "SOP-8-150mil",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOP-8-150mil SMT ROHS"
+   },
+   {
+    "lcsc": "C9900327727",
+    "mpn": "TCAN1044AVDRQ1",
+    "maker": "JLCPCB Assembly",
+    "package": "SOP-8",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOP-8 SMT ROHS"
+   }
+  ],
+  "TJA1462AT": [
+   {
+    "lcsc": "C3234095",
+    "mpn": "TJA1462AT/0Z",
+    "maker": "NXP Semicon",
+    "package": "SOIC-8",
+    "stock": 6077,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.9849
+     ],
+     [
+      10,
+      0.7804
+     ],
+     [
+      30,
+      0.6773
+     ],
+     [
+      100,
+      0.5775
+     ],
+     [
+      500,
+      0.517
+     ],
+     [
+      1000,
+      0.4843
+     ]
+    ],
+    "describe": "-40℃~+150℃ 1 2uA 4.5V~5.5V 70mA 8Mbps CAN FD Transceiver Low-power mode、Wake-up function、TXD dominant timeout、ESD protection、Undervoltage Protection、Thermal shutdown protection、Integrated level shifting SOIC-8 CAN Transceivers ROHS"
+   },
+   {
+    "lcsc": "C3229259",
+    "mpn": "TJA1462ATK/0Z",
+    "maker": "NXP Semicon",
+    "package": "HVSON-8-EP(3x3)",
+    "stock": 5603,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.8687
+     ],
+     [
+      10,
+      0.715
+     ],
+     [
+      30,
+      0.6381
+     ],
+     [
+      100,
+      0.5612
+     ],
+     [
+      500,
+      0.5154
+     ],
+     [
+      1000,
+      0.4925
+     ]
+    ],
+    "describe": "-40℃~+150℃ 2uA 4.5V~5.5V 70mA 8Mbps CAN FD Transceiver HVSON-8-EP(3x3) CAN Transceivers ROHS"
+   },
+   {
+    "lcsc": "C4944078",
+    "mpn": "TJA1462AT",
+    "maker": "NXP Semicon",
+    "package": "SOIC-8-150MIL",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOIC-8-150mil New Arrivals ROHS"
+   }
+  ],
+  "TJA1051T/3": {
+   "lcsc": "TJA1051T/3",
+   "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  "AOD4186": [
+   {
+    "lcsc": "C18191823",
+    "mpn": "AOD4186-JSM",
+    "maker": "JSMSEMI",
+    "package": "TO-252",
+    "stock": 2244,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3515
+     ],
+     [
+      50,
+      0.276
+     ],
+     [
+      150,
+      0.2436
+     ],
+     [
+      500,
+      0.2032
+     ],
+     [
+      2500,
+      0.1852
+     ],
+     [
+      5000,
+      0.1745
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 1.8nF 12mΩ@10V 190pF 2.5V 29nC@10V 40V 60A 65W N-Channel TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C55471184",
+    "mpn": "AOD4186(ES)",
+    "maker": "ElecSuper",
+    "package": "TO-252",
+    "stock": 344,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2777
+     ],
+     [
+      50,
+      0.2199
+     ],
+     [
+      150,
+      0.1952
+     ],
+     [
+      500,
+      0.1644
+     ],
+     [
+      2500,
+      0.1507
+     ],
+     [
+      5000,
+      0.1424
+     ]
+    ],
+    "describe": "TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C22366834",
+    "mpn": "AOD4186-HXY",
+    "maker": "HXY MOSFET",
+    "package": "TO-252-2L",
+    "stock": 94,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3459
+     ],
+     [
+      50,
+      0.2716
+     ],
+     [
+      150,
+      0.2397
+     ],
+     [
+      500,
+      0.2
+     ],
+     [
+      2500,
+      0.1823
+     ],
+     [
+      5000,
+      0.1717
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 1.5V 109pF 11mΩ@10V 20W 22.9nC@10V 40V 50A 964pF 96pF N-Channel Standalone ±20V TO-252-2L MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C111914",
+    "mpn": "AOD4186",
+    "maker": "Alpha & Omega Semicon",
+    "package": "TO-252",
+    "stock": 27,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3601
+     ],
+     [
+      50,
+      0.2859
+     ],
+     [
+      150,
+      0.2541
+     ],
+     [
+      500,
+      0.2144
+     ],
+     [
+      2500,
+      0.1967
+     ],
+     [
+      5000,
+      0.1861
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 1.2nF 110pF 170pF 19mΩ@4.5V 2.7V 20nC@10V 35A 40V 50W N-Channel TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C3040326",
+    "mpn": "AOD4186-VB",
+    "maker": "VBsemi Elec",
+    "package": "TO-252",
+    "stock": 8,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.5448
+     ],
+     [
+      10,
+      0.4352
+     ],
+     [
+      30,
+      0.3878
+     ],
+     [
+      100,
+      0.3289
+     ],
+     [
+      500,
+      0.2912
+     ],
+     [
+      1000,
+      0.2749
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 1.801nF 100W 120nC@10V 14mΩ@4.5V 2.5V 40V 55A 570pF 725pF N-Channel TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C35630321",
+    "mpn": "AOD4186",
+    "maker": "Alpha (Taiwan)",
+    "package": "-",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3683
+     ],
+     [
+      10,
+      0.3683
+     ],
+     [
+      12,
+      0.3683
+     ],
+     [
+      201,
+      0.147
+     ],
+     [
+      501,
+      0.1421
+     ],
+     [
+      999,
+      0.1396
+     ]
+    ],
+    "describe": "- Lack of specifications ROHS"
+   }
+  ],
+  "IPD90N06S4-04": [
+   {
+    "lcsc": "C536904",
+    "mpn": "IPD90N06S4-04",
+    "maker": "Infineon Technologies",
+    "package": "TO-252-3",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      6.7778
+     ],
+     [
+      10,
+      6.0547
+     ],
+     [
+      30,
+      5.613
+     ],
+     [
+      100,
+      5.2433
+     ],
+     [
+      102,
+      5.2433
+     ],
+     [
+      104,
+      5.2433
+     ]
+    ],
+    "describe": "TO-252-3 MOSFETs ROHS"
+   }
+  ],
+  "SQD50N06-09L": [
+   {
+    "lcsc": "C7463652",
+    "mpn": "SQD50N06-09L-GE3-VB",
+    "maker": "VBsemi Elec",
+    "package": "TO-252",
+    "stock": 88,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.8066
+     ],
+     [
+      10,
+      0.6822
+     ],
+     [
+      30,
+      0.6184
+     ],
+     [
+      100,
+      0.5579
+     ],
+     [
+      500,
+      0.3567
+     ],
+     [
+      1000,
+      0.3371
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 10mΩ@10V 136W 2.65nF 225pF 3V 470pF 47nC@10V 58A 60V N-Channel TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C710089",
+    "mpn": "SQD50N06-09L-VB",
+    "maker": "VBsemi Elec",
+    "package": "TO-252",
+    "stock": 11,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.0013
+     ],
+     [
+      10,
+      0.8131
+     ],
+     [
+      30,
+      0.7199
+     ],
+     [
+      100,
+      0.6266
+     ],
+     [
+      500,
+      0.571
+     ],
+     [
+      1000,
+      0.5432
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 10mΩ@10V 136W 2.65nF 225pF 2V 470pF 47nC@10V 58A 60V N-Channel TO-252 MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C22366672",
+    "mpn": "SQD50N06-09L_GE3-HXY",
+    "maker": "HXY MOSFET",
+    "package": "TO-252-2L",
+    "stock": 7,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.5313
+     ],
+     [
+      10,
+      1.2663
+     ],
+     [
+      30,
+      1.1207
+     ],
+     [
+      100,
+      0.9571
+     ],
+     [
+      500,
+      0.8835
+     ],
+     [
+      1000,
+      0.8507
+     ]
+    ],
+    "describe": "-55℃~+150℃ 1 N-channel 100W 180pF 260pF 3.3nF 33nC@4.5V 3V 60V 8.3mΩ@10V 80A N-Channel TO-252-2L MOSFETs ROHS"
+   },
+   {
+    "lcsc": "C222420",
+    "mpn": "SQD50N06-09L_GE3",
+    "maker": "Vishay Intertech",
+    "package": "TO-252(DPAK)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.0618
+     ],
+     [
+      10,
+      0.8802
+     ],
+     [
+      30,
+      0.7886
+     ],
+     [
+      100,
+      0.6986
+     ],
+     [
+      500,
+      0.6446
+     ],
+     [
+      1000,
+      0.6168
+     ]
+    ],
+    "describe": "-55℃~+175℃ 1 N-channel 13mΩ@4.5V 2.5V 240pF 3.065nF 45W 50A 545pF 60V 72nC@10V N-Channel TO-252(DPAK) MOSFETs ROHS"
+   }
+  ],
+  "2010W2F5100T5E": [],
+  "TS-1088-AR02016": [
+   {
+    "lcsc": "C720477",
+    "mpn": "TS-1088-AR02016",
+    "maker": "XUNPU",
+    "package": "SMD,4x3mm",
+    "stock": 720336,
+    "library": "base",
+    "prices": [
+     [
+      1,
+      0.0504
+     ],
+     [
+      100,
+      0.0403
+     ],
+     [
+      300,
+      0.0351
+     ],
+     [
+      1000,
+      0.0308
+     ],
+     [
+      4000,
+      0.0285
+     ],
+     [
+      8000,
+      0.0275
+     ]
+    ],
+    "describe": "-30℃~+80℃ 1.6N 100,000 cycles 12V 2mm 3.9mm 3mm 50mA Black Round Button SMD(SMT) Tab SPST Surface Mount,Vertical Without Bracket SMD,4x3mm Tactile Switches ROHS"
+   },
+   {
+    "lcsc": "C9900192830",
+    "mpn": "TS-1088-AR02016",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD SMT ROHS"
+   },
+   {
+    "lcsc": "C56165513",
+    "mpn": "XD-TS-1088-AR02016",
+    "maker": "chxunda",
+    "package": "SMD,4x3mm",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0601
+     ],
+     [
+      10,
+      0.0601
+     ],
+     [
+      12,
+      0.0601
+     ],
+     [
+      200,
+      0.0241
+     ],
+     [
+      500,
+      0.0233
+     ],
+     [
+      1000,
+      0.0228
+     ]
+    ],
+    "describe": "SMD,4x3mm Tactile Switches ROHS"
+   }
+  ],
+  "Q22FA12800034": [],
+  "FC-135 32.768KHZ": [
+   {
+    "lcsc": "C7275970",
+    "mpn": "FC-135 32.7680KA-AG3",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 8618,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.187
+     ],
+     [
+      50,
+      0.1466
+     ],
+     [
+      150,
+      0.1293
+     ],
+     [
+      500,
+      0.1077
+     ],
+     [
+      3000,
+      0.098
+     ],
+     [
+      6000,
+      0.0923
+     ]
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 70kΩ 7pF ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C6554955",
+    "mpn": "FC-135R 32.7680KA-A3",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 3375,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2119
+     ],
+     [
+      50,
+      0.1647
+     ],
+     [
+      150,
+      0.1445
+     ],
+     [
+      500,
+      0.1193
+     ],
+     [
+      3000,
+      0.108
+     ],
+     [
+      6000,
+      0.1013
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 50kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C20340322",
+    "mpn": "FC-135 32.7680KA-E",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 3238,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1947
+     ],
+     [
+      50,
+      0.1543
+     ],
+     [
+      150,
+      0.1371
+     ],
+     [
+      500,
+      0.1155
+     ],
+     [
+      3000,
+      0.1155
+     ],
+     [
+      6000,
+      0.1155
+     ]
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 6pF 70kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C1986360",
+    "mpn": "FC-135 32.7680KA-E3",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 532,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1766
+     ],
+     [
+      50,
+      0.135
+     ],
+     [
+      150,
+      0.1172
+     ],
+     [
+      500,
+      0.0949
+     ],
+     [
+      3000,
+      0.0949
+     ],
+     [
+      6000,
+      0.0949
+     ]
+    ],
+    "describe": "-40℃~+85℃ 32.768kHz 6pF 70kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C9900157412",
+    "mpn": "FC-135",
+    "maker": "JLCPCB Assembly",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SMD3215-2P New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C9900128913",
+    "mpn": "FC-135R",
+    "maker": "JLCPCB Assembly",
+    "package": "MC-146_4P-L6.7-W1.5-P0.85-TL",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "MC-146_4P-L6.7-W1.5-P0.85-TL New Arrivals ROHS"
+   },
+   {
+    "lcsc": "C7275972",
+    "mpn": "FC-135 32.7680KA-K",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.5186
+     ],
+     [
+      10,
+      0.5186
+     ],
+     [
+      30,
+      0.5186
+     ],
+     [
+      200,
+      0.2078
+     ],
+     [
+      500,
+      0.1996
+     ],
+     [
+      1000,
+      0.1964
+     ]
+    ],
+    "describe": "-40℃~+85℃ 10pF 32.768kHz 70kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C1985222",
+    "mpn": "FC-135 32.7680KA-K3",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.782
+     ],
+     [
+      10,
+      0.6348
+     ],
+     [
+      30,
+      0.5595
+     ],
+     [
+      250,
+      0.4859
+     ],
+     [
+      500,
+      0.4859
+     ],
+     [
+      1000,
+      0.4859
+     ]
+    ],
+    "describe": "-40℃~+85℃ 10pF 32.768kHz 70kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C1986919",
+    "mpn": "FC-135 32.7680KA-K0",
+    "maker": "Seiko Epson",
+    "package": "SMD3215-2P",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.3192
+     ],
+     [
+      10,
+      0.2523
+     ],
+     [
+      30,
+      0.2237
+     ],
+     [
+      100,
+      0.188
+     ],
+     [
+      500,
+      0.188
+     ],
+     [
+      1000,
+      0.188
+     ]
+    ],
+    "describe": "-40℃~+85℃ 10pF 32.768kHz 70kΩ ±20ppm SMD3215-2P Crystals ROHS"
+   },
+   {
+    "lcsc": "C2650442",
+    "mpn": "FC-135 32.7680KA-A5",
+    "maker": "Seiko Epson",
+    "package": "CRYSTAL-SMD",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.2773
+     ],
+     [
+      10,
+      0.2773
+     ],
+     [
+      12,
+      0.2773
+     ],
+     [
+      200,
+      0.1074
+     ],
+     [
+      500,
+      0.1036
+     ],
+     [
+      1000,
+      0.1018
+     ]
+    ],
+    "describe": "-40℃~+85℃ 12.5pF 32.768kHz 70kΩ SMD3215-2P Crystals ROHS"
+   }
+  ],
+  "LMR36506": [
+   {
+    "lcsc": "C2870127",
+    "mpn": "LMR36506RRPER",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2x2)",
+    "stock": 2903,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.5657
+     ],
+     [
+      10,
+      1.2875
+     ],
+     [
+      30,
+      1.1354
+     ],
+     [
+      100,
+      0.9636
+     ],
+     [
+      500,
+      0.8867
+     ],
+     [
+      1000,
+      0.8524
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 18uA 200kHz~2.2MHz 3.6V~65V 600mA Adjustable Buck Buck Built-in Yes VQFN-9(2x2) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C2866484",
+    "mpn": "LMR36506R5RPER",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2.1x2.1)",
+    "stock": 2666,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      2.4556
+     ],
+     [
+      10,
+      2.081
+     ],
+     [
+      30,
+      1.847
+     ],
+     [
+      100,
+      1.6082
+     ],
+     [
+      500,
+      1.5002
+     ],
+     [
+      1000,
+      1.4528
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 200kHz~2.2MHz 3.6V~65V 4uA 5V 600mA Buck Buck Built-in Fixed Yes VQFN-9(2.1x2.1) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C3190188",
+    "mpn": "LMR36506R3RPER",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9-HR(2x2)",
+    "stock": 975,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      4.3239
+     ],
+     [
+      10,
+      3.8053
+     ],
+     [
+      30,
+      3.5419
+     ],
+     [
+      100,
+      3.1885
+     ],
+     [
+      500,
+      3.0609
+     ],
+     [
+      1000,
+      3.0069
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2.2MHz 3.3V 3V~65V 4uA 600mA Buck Built-in Fixed Operating status indication、Cycle-by-cycle current limiting、Built-in LDO regulator Step-down type Yes VQFN-9-HR(2x2) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C1882561",
+    "mpn": "LMR36506MSCQRPERQ1",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2.1x2.1)",
+    "stock": 460,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      18.1803
+     ],
+     [
+      10,
+      17.4802
+     ],
+     [
+      30,
+      17.063
+     ],
+     [
+      100,
+      16.6426
+     ],
+     [
+      500,
+      16.4479
+     ],
+     [
+      1000,
+      16.3595
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 18uA 2.2MHz 3.3V、5V 3V~65V 600mA Adjustable Buck Built-in Light load efficient mode、Operating status indication、Frequency synchronization、EMI optimization (spread spectrum) Step-down type Yes VQFN-9(2.1x2.1) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C1882564",
+    "mpn": "LMR36506MSC5RPERQ1",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2.1x2.1)",
+    "stock": 20,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      9.536
+     ],
+     [
+      10,
+      8.5037
+     ],
+     [
+      30,
+      7.8428
+     ],
+     [
+      100,
+      7.2048
+     ],
+     [
+      102,
+      7.2048
+     ],
+     [
+      104,
+      7.2048
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2.2MHz 3V~65V 4uA 5V 600mA Buck Built-in Fixed Light load efficient mode、Operating status indication、Frequency synchronization、EMI optimization (spread spectrum) Step-down type Yes VQFN-9(2.1x2.1) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C3190198",
+    "mpn": "LMR36506RFRPER",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9-HR(2x2)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      8.0816
+     ],
+     [
+      10,
+      7.2064
+     ],
+     [
+      30,
+      6.6469
+     ],
+     [
+      100,
+      6.1054
+     ],
+     [
+      102,
+      6.1054
+     ],
+     [
+      104,
+      6.1054
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 18uA 1V~65V 2.2MHz 3V~65V 600mA Adjustable Buck Buck Built-in Yes VQFN-9-HR(2x2) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C3190191",
+    "mpn": "LMR36506RF3RPER",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9-HR(2x2)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      4.5529
+     ],
+     [
+      10,
+      4.4302
+     ],
+     [
+      30,
+      4.35
+     ],
+     [
+      100,
+      4.2682
+     ],
+     [
+      102,
+      4.2682
+     ],
+     [
+      104,
+      4.2682
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2.2MHz 3.3V 3V~65V 4uA 600mA Buck Buck Built-in Fixed Yes VQFN-9-HR(2x2) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C1882562",
+    "mpn": "LMR36506MSC3RPERQ1",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2.1x2.1)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      4.9701
+     ],
+     [
+      10,
+      4.2372
+     ],
+     [
+      30,
+      3.8004
+     ],
+     [
+      100,
+      3.3603
+     ],
+     [
+      500,
+      3.1574
+     ],
+     [
+      1000,
+      3.0658
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2.2MHz 3.3V 3V~65V 4uA 600mA Buck Buck Built-in Fixed Yes VQFN-9(2.1x2.1) DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C1882563",
+    "mpn": "LMR36506RS3QRPERQ1",
+    "maker": "Texas Instruments",
+    "package": "VQFN-9(2.1x2.1)",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.4577
+     ],
+     [
+      10,
+      1.2826
+     ],
+     [
+      30,
+      1.1599
+     ],
+     [
+      100,
+      1.0487
+     ],
+     [
+      500,
+      0.9963
+     ],
+     [
+      1000,
+      0.9751
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 1.2uA 2.2MHz 3.3V 3V~65V 600mA Buck Built-in Fixed Light load efficient mode、Operating status indication、Frequency synchronization、EMI optimization (spread spectrum) Step-down type Yes VQFN-9(2.1x2.1) DC-DC Converters ROHS"
+   }
+  ],
+  "LMR51420": [
+   {
+    "lcsc": "C5246146",
+    "mpn": "LMR51420XDDCR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 21390,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.7411
+     ],
+     [
+      10,
+      0.6004
+     ],
+     [
+      30,
+      0.5285
+     ],
+     [
+      100,
+      0.4581
+     ],
+     [
+      500,
+      0.4172
+     ],
+     [
+      1000,
+      0.3959
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2A 4.5V~36V 40uA 500kHz 600mV~34.2V Adjustable Buck Built-in Overcurrent Protection、Light load efficient mode、Cycle-by-cycle current limiting、Hiccup current limiting Step-down type Yes SOT-23-6 DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C5383002",
+    "mpn": "LMR51420YDDCR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 12679,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.0307
+     ],
+     [
+      10,
+      0.8524
+     ],
+     [
+      30,
+      0.764
+     ],
+     [
+      100,
+      0.6757
+     ],
+     [
+      500,
+      0.6233
+     ],
+     [
+      1000,
+      0.5955
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 1.1MHz 2A 4.5V~36V 600mV~34.2V 65uA Adjustable Buck Buck Built-in Yes SOT-23-6 DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C7296200",
+    "mpn": "LMR51420YFDDCR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 7900,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      1.2221
+     ],
+     [
+      10,
+      1.0094
+     ],
+     [
+      30,
+      0.8933
+     ],
+     [
+      100,
+      0.7608
+     ],
+     [
+      500,
+      0.7035
+     ],
+     [
+      1000,
+      0.6773
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 1.1MHz 2A 4.5V~36V 40uA 600mV~34.2V Adjustable Buck Buck Built-in Yes SOT-23-6 DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C5752071",
+    "mpn": "LMR51420XFDDCR",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 540,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.9064
+     ],
+     [
+      10,
+      0.8
+     ],
+     [
+      30,
+      0.7019
+     ],
+     [
+      100,
+      0.6283
+     ],
+     [
+      500,
+      0.5972
+     ],
+     [
+      1000,
+      0.5824
+     ]
+    ],
+    "describe": "-40℃~+150℃@(TJ) 1 2A 4.5V~36V 40uA 500kHz 600mV~34.2V Adjustable Buck Built-in Overcurrent Protection、Light load efficient mode、Cycle-by-cycle current limiting、Hiccup current limiting Step-down type Yes SOT-23-6 DC-DC Converters ROHS"
+   },
+   {
+    "lcsc": "C5139861",
+    "mpn": "PLMR51420XDDCT",
+    "maker": "Texas Instruments",
+    "package": "SOT-23-6",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0398
+     ],
+     [
+      100,
+      0.0205
+     ]
+    ],
+    "describe": "SOT-23-6 DC-DC Converters ROHS"
    }
   ]
  }

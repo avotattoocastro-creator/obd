@@ -1,0 +1,213 @@
+{
+ "code": 200,
+ "data": {
+  "componentPageInfo": {
+   "total": 1,
+   "list": [
+    {
+     "componentId": 24535739,
+     "componentLibraryType": "expand",
+     "stockCount": 0,
+     "componentTypeEn": "Microcontrollers (MCU/MPU/SOC)",
+     "erpComponentName": "32\u4f4d\u5e26TrustZone\u7684Arm Cortex-M33 MCU\uff0c\u5177\u5907\u6d6e\u70b9\u5355\u5143\u3001\u52a0\u5bc6\u529f\u80fd\u3001\u7075\u6d3b\u7684\u5916\u90e8\u5185\u5b58\u63a7\u5236\u5668\u548c\u591a\u79cd\u901a\u4fe1\u63a5\u53e3",
+     "componentSource": "shop",
+     "lcscGoodsUrl": null,
+     "componentPrices": [
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 8.772
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 8.5708
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 8.4383
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 8.3041
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 8.3041
+      },
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 8.3041
+      }
+     ],
+     "buyComponentPrices": [
+      {
+       "startNumber": 104,
+       "endNumber": -1,
+       "productPrice": 7.9994
+      },
+      {
+       "startNumber": 30,
+       "endNumber": 99,
+       "productPrice": 8.1286
+      },
+      {
+       "startNumber": 1,
+       "endNumber": 9,
+       "productPrice": 8.4501
+      },
+      {
+       "startNumber": 100,
+       "endNumber": 101,
+       "productPrice": 7.9994
+      },
+      {
+       "startNumber": 102,
+       "endNumber": 103,
+       "productPrice": 7.9994
+      },
+      {
+       "startNumber": 10,
+       "endNumber": 29,
+       "productPrice": 8.2563
+      }
+     ],
+     "firstSortAccessId": null,
+     "secondSortAccessId": null,
+     "canPresaleNumber": 0,
+     "componentProductType": 0,
+     "mergedComponentCode": null,
+     "urlSuffix": "STMicroelectronics-STM32H533VET6/C22808547",
+     "leastPatchNumber": 0,
+     "lossNumber": 0,
+     "isBuyComponent": "1",
+     "noBuyReason": null,
+     "componentAlternativesCode": null,
+     "replaceUrlSuffix": null,
+     "preferredComponentFlag": false,
+     "allowPostFlag": true,
+     "score": null,
+     "idleFlag": null,
+     "estimateDate": null,
+     "fullReelPrice": null,
+     "encapsulationNumber": 540,
+     "shopCostPrice": 42.53473,
+     "preMinPurchaseNum": 2,
+     "minPurchaseNum": 2,
+     "initialPrice": 8.772,
+     "componentCode": "C22808547",
+     "componentBrandEn": "STMicroelectronics",
+     "componentModelEn": "STM32H533VET6",
+     "componentImageUrl": null,
+     "productBigImageAccessId": null,
+     "productBigImageAccessIdUrl": null,
+     "dataManualUrl": null,
+     "dataManualFileAccessId": null,
+     "dataManualFileAccessIdUrl": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8757131853797310464-C22808547.pdf?response-content-disposition=attachment%3B%20filename%3DC22808547.pdf%3B%20filename%2A%3DUTF-8%27%27C22808547.pdf&x-oss-date=20261209T231145Z&x-oss-expires=1800&x-oss-security-token=CAISgAN1q6Ft5B2yfSjIr6H0GezMmatrgJONWkfBvEczeMwZ3I7DtTz2IHhMdHJsAOodtv0%2FmmhT6PkclqRLcbhpcmfjV%2BZHzLB8qaFJhQkM557b16cNrbH4M4H6aXeirtuwDsz9SNTCALjPD3nPii50x5bjaDymRCbLGJaViJlhHLN1Ow6jdmhpCctxLAlvo9NgFxm3D%2Fu2NQPwiWf9FVdhvhEG6Vly8qOi2MaRmFy8yFTx0b0SvJ%2BjYMrmPctoN9JnSdC5mfdzau3a1TJ84gRD0a5wkaVA1zbDs5bfISEIuUzebreLqY03dV4mOvdqIcMe8qigz88fk%2FfIioH6xyxKOexoSCnFTOiiupCcQLPyao9jLu6iayqViY7QaIOTqQohZmkAMwVOasAsI3Ngh4zF97Qt0cVNkXO9gWfLI8DtuMleWspoS%2BdzMJSgc5lCkRRYwGs1287ugXlSQzo890KPDAEovaKCnZ2ZSfh7Y4sNknI6i%2Bfc2Se2MIkI8yHbVaKWD5sagAFtLuf6gQ8NKYJ6jTc9fyfCPfUd3g7cdFh%2Bv4MEDgQVp3vMiEfSESeW0B7tcXHJuNmpepAg05XkbrZ0zAJyu4AAEG4EueoYe9PzHXmmDNwn9qZ93oxVjI84homZseDBLiT%2BnWE%2BrkMFOfX%2FlaPELxgypEfBpEM1CEC%2FHObfSgxBtiAA&x-oss-signature-version=OSS4-HMAC-SHA256&x-oss-credential=STS.NbARVxttJ7QfXapXGftC53KhW%2F20261209%2Feu-central-1%2Foss%2Faliyun_v4_request&x-oss-signature=6f937012a6506c8681ce240ab9865112311aebd23a351119c010972d61089728",
+     "dataManualOfficialLink": "",
+     "componentName": "ST STM32H533VET6",
+     "minImage": null,
+     "minImageAccessId": null,
+     "minImageAccessIdUrl": null,
+     "imageList": null,
+     "manufacturerBlackFlag": null,
+     "componentNameEn": null,
+     "componentSpecificationEn": "LQFP-100(14x14)",
+     "describe": "-40\u2103~+85\u2103 1.71V~3.6V 250MHz 272KB 32 Bit 512KB 80 ARM Cortex-M33 Built-in+External FLASH LQFP-100(14x14) Microcontrollers (MCU/MPU/SOC) ROHS",
+     "attributes": [
+      {
+       "attribute_name_en": "EEPROM",
+       "attribute_value_name": "-"
+      },
+      {
+       "attribute_name_en": "Operating Temperature",
+       "attribute_value_name": "-40\u2103~+85\u2103"
+      },
+      {
+       "attribute_name_en": "CPU Maximum Speed",
+       "attribute_value_name": "250MHz"
+      },
+      {
+       "attribute_name_en": "Program Memory Type",
+       "attribute_value_name": "FLASH"
+      },
+      {
+       "attribute_name_en": "Program Storage Size",
+       "attribute_value_name": "512KB"
+      },
+      {
+       "attribute_name_en": "Voltage - Supply",
+       "attribute_value_name": "1.71V~3.6V"
+      },
+      {
+       "attribute_name_en": "RAM Size",
+       "attribute_value_name": "272KB"
+      },
+      {
+       "attribute_name_en": "Core Size",
+       "attribute_value_name": "32 Bit"
+      },
+      {
+       "attribute_name_en": "CPU Core",
+       "attribute_value_name": "ARM Cortex-M33"
+      },
+      {
+       "attribute_name_en": "Number of I/O",
+       "attribute_value_name": "80"
+      },
+      {
+       "attribute_name_en": "Oscillator Type",
+       "attribute_value_name": "Built-in+External"
+      }
+     ],
+     "rankScore": null,
+     "firstSortName": "Microcontrollers (MCU/MPU/SOC)",
+     "secondSortName": "Embedded Processors & Controllers",
+     "componentBrandHigh": null,
+     "remarkHigh": null,
+     "componentModelHigh": "<span class='lucene_highlight_class'>STM32H533VET6</span>",
+     "componentCodeHigh": null,
+     "componentSpecificationHigh": null,
+     "rohsFlag": 1,
+     "shopShowPriceFlag": true,
+     "shopShowForeignPriceFlag": true,
+     "shopRealPriceFlag": true,
+     "assemblyComponentFlag": false,
+     "rohsFileId": null,
+     "rohsUrl": null
+    }
+   ],
+   "pageNum": 1,
+   "pageSize": 25,
+   "size": 0,
+   "startRow": 0,
+   "endRow": 0,
+   "pages": 1,
+   "prePage": 0,
+   "nextPage": 0,
+   "isFirstPage": false,
+   "isLastPage": false,
+   "hasPreviousPage": false,
+   "hasNextPage": false,
+   "navigatePages": 0,
+   "navigatepageNums": null,
+   "navigateFirstPage": 0,
+   "navigateLastPage": 0
+  },
+  "sortAndCountVoList": null,
+  "presaleTypeList": [],
+  "brandList": [],
+  "basePart": null,
+  "preferredPart": null,
+  "economicPart": null,
+  "standardPart": null,
+  "dataSheetPart": null,
+  "photo": null,
+  "queryString": "STM32H533VET6"
+ },
+ "message": null
+}
