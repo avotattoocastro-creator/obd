@@ -13,3 +13,9 @@ Plantilla: fecha · rama · qué cambia · commits · ejecución de CI · nivel 
 - Cuatro hojas (alimentación, MCU STM32H563, CAN + K-line, ESP32-C6 + USB-C), 103 componentes.
 - CI: ERC de KiCad 9 sin errores (ejecución 48410262336), netlist igual al diseño.
 - Validación: COMPILADO / CI. Placa NO VERIFICADA.
+
+## 2026-12-09 · `claude/coste-hardware` · Coste del hardware y lista de componentes
+- `hardware/kicad/tools/pcb/coste.py`: calcula el coste por unidad (5, 100 y 1000) con las existencias y precios de JLC
+  (`out_stock/stock_jlc.json`) y la tarifa publicada de montaje JLCPCB; genera una hoja con Resumen y Componentes.
+- Resultado: ≈54 € (5 uds), ≈23,6 € (100), ≈21,4 € (1000). PCB, caja, envío y conector J1962 son estimaciones.
+- Validación: CALCULADO. Precios de componentes consultados en JLC el 2026-12-09.
