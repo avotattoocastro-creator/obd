@@ -1,4 +1,4 @@
-Severidad: {'warning': 244, 'error': 2}
-error       2  power_pin_not_driven
-warning     3  footprint_link_issues
-warning   241  lib_symbol_issues
+Severidad: {'warning': 146}
+warning     2  footprint_link_issues
+warning     4  lib_symbol_issues
+warning   140  lib_symbol_mismatch
