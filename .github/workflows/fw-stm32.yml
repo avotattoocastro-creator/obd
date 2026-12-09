@@ -1,0 +1,86 @@
+name: FW · STM32H5 (Rust embebido)
+
+# Pruebas en el ordenador (crates sin no_std) + compilación para thumbv8m.main-none-eabihf.
+# Guarda .elf/.bin, tamaños y SHA-256 en firmware/stm32/out.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'firmware/stm32/**'
+      - '!firmware/stm32/out/**'
+      - '.github/workflows/fw-stm32.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fw-stm32-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  stm32:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: firmware/stm32
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Hay firmware?
+        id: src
+        run: |
+          if [ -f Cargo.toml ]; then echo "ok=true" >> $GITHUB_OUTPUT; else echo "::notice::firmware/stm32 aún sin Cargo.toml"; echo "ok=false" >> $GITHUB_OUTPUT; fi
+      - name: Rust estable + destino Cortex-M33
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          rustup toolchain install stable --profile minimal -c llvm-tools-preview,clippy,rustfmt
+          rustup target add thumbv8m.main-none-eabihf
+          cargo install cargo-binutils --locked || true
+      - uses: Swatinem/rust-cache@v2
+        if: steps.src.outputs.ok == 'true'
+        with:
+          workspaces: firmware/stm32
+      - name: Formato y clippy
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          cargo fmt --all -- --check
+          cargo clippy --target thumbv8m.main-none-eabihf --release -- -D warnings
+      - name: Pruebas en el ordenador (protocolo, ISO-TP, UDS, reglas)
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          if [ -d host-tests ] || grep -q 'host-tests' Cargo.toml; then
+            cargo test -p host-tests --target x86_64-unknown-linux-gnu 2>&1 | tee host_tests.log
+          else
+            echo "::notice::Sin crate host-tests todavía" | tee host_tests.log
+          fi
+      - name: Compilar
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          set -o pipefail
+          cargo build --release --target thumbv8m.main-none-eabihf 2>&1 | tee build.log
+          mkdir -p out
+          for elf in $(find target/thumbv8m.main-none-eabihf/release -maxdepth 1 -type f -executable ! -name '*.d'); do
+            n=$(basename $elf)
+            cp $elf out/$n.elf
+            cargo objcopy --release --target thumbv8m.main-none-eabihf --bin $n -- -O binary out/$n.bin
+            cargo size --release --target thumbv8m.main-none-eabihf --bin $n | tee -a out/tamanos.txt
+          done
+          cp build.log host_tests.log out/ 2>/dev/null || true
+          (cd out && sha256sum *.bin *.elf > SHA256SUMS.txt)
+      - name: Guardar en la rama
+        if: steps.src.outputs.ok == 'true'
+        working-directory: .
+        run: |
+          git config user.name "avo-cad-bot"; git config user.email "avo-cad-bot@users.noreply.github.com"
+          T=$(mktemp -d); cp -r firmware/stm32/out $T/
+          git fetch origin ${{ github.ref_name }}; git reset -q --hard origin/${{ github.ref_name }}
+          rm -rf firmware/stm32/out; cp -r $T/out firmware/stm32/
+          git add -A firmware/stm32/out
+          git commit -m "FW STM32: compilado en el CI (${GITHUB_SHA::7}) [skip ci]" || echo "sin cambios"
+          git push origin HEAD:${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        if: steps.src.outputs.ok == 'true'
+        with:
+          name: FW-STM32
+          path: firmware/stm32/out
+          retention-days: 60

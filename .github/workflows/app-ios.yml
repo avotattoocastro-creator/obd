@@ -1,0 +1,146 @@
+name: APP · iPhone - build, pruebas y TestFlight
+
+# XcodeGen (ios/project.yml) + pruebas en simulador de iPhone; TestFlight con los secretos ASC_* y APPLE_TEAM_ID
+# (mismos nombres que la app de iPad de AVO). El número de build lo pone el CI (run_number): no tocarlo.
+on:
+  push:
+    paths:
+      - 'ios/**'
+      - '.github/workflows/app-ios.yml'
+  workflow_dispatch:
+    inputs:
+      testflight:
+        description: 'Subir a TestFlight (necesita los secretos de App Store Connect)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-ios-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  APP_SCHEME: ${{ vars.OBD_IOS_SCHEME || 'Nodo' }}
+  APP_BUNDLE_ID: ${{ vars.OBD_IOS_BUNDLE_ID || 'org.avoperformance.nodo' }}
+  APP_BUILD_NUMBER: ${{ github.run_number }}
+
+jobs:
+  build-test:
+    runs-on: macos-15
+    timeout-minutes: 60
+    outputs:
+      ok: ${{ steps.src.outputs.ok }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Hay proyecto?
+        id: src
+        run: |
+          if [ -f ios/project.yml ]; then echo "ok=true" >> $GITHUB_OUTPUT; else echo "::notice::ios/ aún sin project.yml (XcodeGen)"; echo "ok=false" >> $GITHUB_OUTPUT; fi
+      - name: XcodeGen y proyecto
+        if: steps.src.outputs.ok == 'true'
+        working-directory: ios
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+        run: |
+          brew install xcodegen >/dev/null
+          xcodebuild -version
+          xcodegen generate
+      - name: Simulador de iPhone
+        if: steps.src.outputs.ok == 'true'
+        id: sim
+        run: |
+          NAME=$(xcrun simctl list devices available | grep -E "iPhone 16 Pro \(" | head -1 | sed -E 's/^ *(iPhone 16 Pro) \(.*/\1/')
+          [ -n "$NAME" ] || NAME=$(xcrun simctl list devices available | grep -E "^ *iPhone" | head -1 | sed -E 's/^ *([^(]*[^ ]) *\(.*/\1/')
+          echo "Simulador: $NAME"; echo "name=$NAME" >> "$GITHUB_OUTPUT"
+      - name: Compilar y probar (simulador)
+        if: steps.src.outputs.ok == 'true'
+        working-directory: ios
+        run: |
+          set -o pipefail
+          PROJ=$(ls -d *.xcodeproj | head -1)
+          xcodebuild test -project "$PROJ" -scheme "$APP_SCHEME" \
+            -destination "platform=iOS Simulator,name=${{ steps.sim.outputs.name }}" \
+            -derivedDataPath ../dd CODE_SIGNING_ALLOWED=NO 2>&1 | tee ../test.log | grep -E "error:|Executed|\*\*" || true
+          grep -E "Executed [0-9]+ tests" ../test.log | tail -1 || true
+          grep -q "\*\* TEST SUCCEEDED \*\*" ../test.log || { grep -E "error:|failed" ../test.log | sort -u | head -80; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.src.outputs.ok == 'true'
+        with:
+          name: OBD-iPhone-registros
+          path: test.log
+          retention-days: 30
+
+  testflight:
+    needs: build-test
+    if: needs.build-test.outputs.ok == 'true' && github.event_name == 'workflow_dispatch' && inputs.testflight
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - name: Secretos de firma
+        id: check
+        run: |
+          if [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ] || { [ -z "$ASC_KEY_P8_BASE64" ] && [ -z "$ASC_KEY_P8" ]; } || [ -z "$APPLE_TEAM_ID" ]; then
+            echo "::notice::Sin secretos de App Store Connect: no se firma ni se sube a TestFlight."; echo "ok=false" >> "$GITHUB_OUTPUT"
+          else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.ok == 'true'
+      - name: Proyecto y clave de la API
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          X=$(ls -d /Applications/Xcode_26*.app 2>/dev/null | sort -V | tail -1); [ -n "$X" ] && sudo xcode-select -s "$X"
+          brew install xcodegen >/dev/null
+          (cd ios && xcodegen generate)
+          mkdir -p ~/private_keys
+          if [ -n "$ASC_KEY_P8" ]; then printf '%s' "$ASC_KEY_P8" > /tmp/key_raw.txt
+          else echo "$ASC_KEY_P8_BASE64" | base64 --decode > /tmp/key_raw.txt; fi
+          python3 - "$HOME/private_keys/AuthKey_${ASC_KEY_ID}.p8" <<'PY'
+          import re, sys, base64
+          raw = open('/tmp/key_raw.txt', encoding='utf-8', errors='ignore').read()
+          body = re.sub(r'-----(BEGIN|END) PRIVATE KEY-----', '', raw)
+          body = re.sub(r'[^A-Za-z0-9+/=]', '', body)
+          der = base64.b64decode(body)
+          b64 = base64.b64encode(der).decode()
+          pem = '-----BEGIN PRIVATE KEY-----\n' + '\n'.join(b64[i:i+64] for i in range(0, len(b64), 64)) + '\n-----END PRIVATE KEY-----\n'
+          open(sys.argv[1], 'w').write(pem)
+          PY
+          rm -f /tmp/key_raw.txt
+      - name: Archivo (ad hoc; se refirma al exportar)
+        if: steps.check.outputs.ok == 'true'
+        working-directory: ios
+        run: |
+          set -o pipefail
+          PROJ=$(ls -d *.xcodeproj | head -1)
+          xcodebuild archive -project "$PROJ" -scheme "$APP_SCHEME" -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath ../build/App.xcarchive \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" CURRENT_PROJECT_VERSION="$APP_BUILD_NUMBER" \
+            CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY="-" PROVISIONING_PROFILE_SPECIFIER="" \
+            CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=YES AD_HOC_CODE_SIGNING_ALLOWED=YES 2>&1 | tail -40
+          test -d ../build/App.xcarchive
+      - name: Subir a TestFlight
+        if: steps.check.outputs.ok == 'true'
+        run: |
+          cat > ExportOptions.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          EOF
+          set -o pipefail
+          xcodebuild -exportArchive -archivePath build/App.xcarchive -exportOptionsPlist ExportOptions.plist \
+            -exportPath build/export -allowProvisioningUpdates \
+            -authenticationKeyPath ~/private_keys/AuthKey_${ASC_KEY_ID}.p8 \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" 2>&1 | tail -40
+          echo "::notice::Build ${APP_BUILD_NUMBER} enviada a TestFlight (${APP_BUNDLE_ID})."

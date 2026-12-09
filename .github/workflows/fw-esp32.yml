@@ -1,0 +1,70 @@
+name: FW · ESP32-C6 radio (ESP-IDF)
+
+# Compila firmware/esp32 con ESP-IDF para esp32c6, comprueba la imagen y guarda binarios en firmware/esp32/out.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'firmware/esp32/**'
+      - '!firmware/esp32/out/**'
+      - '.github/workflows/fw-esp32.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fw-esp32-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  esp32:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Hay firmware?
+        id: src
+        run: |
+          if [ -f firmware/esp32/CMakeLists.txt ]; then echo "ok=true" >> $GITHUB_OUTPUT; else echo "::notice::firmware/esp32 aún sin CMakeLists.txt"; echo "ok=false" >> $GITHUB_OUTPUT; fi
+      - name: Compilar (ESP-IDF v5.5)
+        if: steps.src.outputs.ok == 'true'
+        uses: espressif/esp-idf-ci-action@v1
+        with:
+          esp_idf_version: v5.5
+          target: esp32c6
+          path: firmware/esp32
+      - name: Comprobar y empaquetar la imagen
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          cd firmware/esp32
+          sudo chmod -R a+rw build
+          mkdir -p out
+          APP=$(python3 -c "import json;print(json.load(open('build/project_description.json'))['app_bin'])")
+          cp build/$APP out/
+          cp build/bootloader/bootloader.bin build/partition_table/partition-table.bin out/ 2>/dev/null || true
+          python3 - out/$APP <<'PY'
+          import struct, sys
+          b = open(sys.argv[1], 'rb').read()
+          assert b[0] == 0xE9, 'no es una imagen ESP'
+          chip = struct.unpack('<H', b[12:14])[0]
+          assert chip == 13, f'chip id {chip}: no es ESP32-C6'
+          assert struct.unpack('<I', b[0x20:0x24])[0] == 0xABCD5432, 'sin esp_app_desc_t'
+          print(f'::notice title=ESP32-C6::imagen válida, {len(b)} bytes (compilado en CI; NO VERIFICADO en placa)')
+          PY
+          (cd out && sha256sum *.bin > SHA256SUMS.txt)
+      - name: Guardar en la rama
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          git config user.name "avo-cad-bot"; git config user.email "avo-cad-bot@users.noreply.github.com"
+          T=$(mktemp -d); cp -r firmware/esp32/out $T/
+          git fetch origin ${{ github.ref_name }}; git reset -q --hard origin/${{ github.ref_name }}
+          rm -rf firmware/esp32/out; cp -r $T/out firmware/esp32/
+          git add -A firmware/esp32/out
+          git commit -m "FW ESP32-C6: compilado en el CI (${GITHUB_SHA::7}) [skip ci]" || echo "sin cambios"
+          git push origin HEAD:${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        if: steps.src.outputs.ok == 'true'
+        with:
+          name: FW-ESP32-C6
+          path: firmware/esp32/out
+          retention-days: 60

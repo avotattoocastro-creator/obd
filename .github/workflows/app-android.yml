@@ -1,0 +1,99 @@
+name: APP · Android
+
+# Pruebas JVM + APK firmado con la clave estable AVO (secretos AVO_KEYSTORE_*), mismo esquema que AVO Performance Horse.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'android/**'
+      - '.github/workflows/app-android.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: app-android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android-apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: android
+    steps:
+      - uses: actions/checkout@v4
+      - name: ¿Hay proyecto?
+        id: src
+        run: |
+          if [ -f gradlew ] && { [ -f app/build.gradle.kts ] || [ -f app/build.gradle ]; }; then echo "ok=true" >> $GITHUB_OUTPUT; chmod +x gradlew
+          else echo "::notice::android/ aún sin proyecto Gradle"; echo "ok=false" >> $GITHUB_OUTPUT; fi
+      - uses: actions/setup-java@v5
+        if: steps.src.outputs.ok == 'true'
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v4
+        if: steps.src.outputs.ok == 'true'
+        with:
+          packages: 'platform-tools'
+      - name: Android SDK 35
+        if: steps.src.outputs.ok == 'true'
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0" "platform-tools"
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.src.outputs.ok == 'true'
+      - name: Pruebas JVM
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          set -o pipefail
+          ./gradlew --no-daemon :app:testDebugUnitTest 2>&1 | tee "$RUNNER_TEMP/test.log" || {
+            grep -E '^e: ' "$RUNNER_TEMP/test.log" | head -30 | sed -E 's#^e: (file://)?([^:]+):([0-9]+):([0-9]+) (.*)#::error file=\2,line=\3,col=\4::\5#' || true
+            exit 1
+          }
+      - name: Clave de firma estable (secretos)
+        if: steps.src.outputs.ok == 'true'
+        env:
+          AVO_KEYSTORE_BASE64: ${{ secrets.AVO_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$AVO_KEYSTORE_BASE64" ]; then
+            echo "$AVO_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/avo.jks"
+            echo "AVO_KEYSTORE_FILE=$RUNNER_TEMP/avo.jks" >> "$GITHUB_ENV"
+            echo "::notice::APK firmado con la clave estable AVO"
+          else
+            echo "::warning::Sin secreto AVO_KEYSTORE_BASE64: APK con clave debug temporal (requerirá desinstalar)"
+          fi
+      - name: Compilar APK (release con R8)
+        if: steps.src.outputs.ok == 'true'
+        env:
+          AVO_KEYSTORE_PASSWORD: ${{ secrets.AVO_KEYSTORE_PASSWORD }}
+          AVO_KEY_ALIAS: ${{ secrets.AVO_KEY_ALIAS }}
+          AVO_KEY_PASSWORD: ${{ secrets.AVO_KEY_PASSWORD }}
+        run: |
+          set -o pipefail
+          T=assembleRelease; [ -n "${AVO_KEYSTORE_FILE:-}" ] || T=assembleDebug
+          ./gradlew --no-daemon :app:$T 2>&1 | tee "$RUNNER_TEMP/build.log" || {
+            grep -E '^e: ' "$RUNNER_TEMP/build.log" | head -40 | sed -E 's#^e: (file://)?([^:]+):([0-9]+):([0-9]+) (.*)#::error file=\2,line=\3,col=\4::\5#' || true
+            exit 1
+          }
+      - name: Firma, APK descargable y SHA-256
+        if: steps.src.outputs.ok == 'true'
+        run: |
+          set -euo pipefail
+          SIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner -type f | sort -V | tail -1)
+          APK=$(find app/build/outputs/apk -name '*.apk' ! -name '*unsigned*' -print -quit)
+          test -n "$APK"
+          "$SIGNER" verify --print-certs "$APK" | grep -m1 'SHA-256' || true
+          VERSION=$(grep -m1 'versionName' app/build.gradle.kts | sed -E 's/.*"([^"]+)".*/\1/' | tr '.-' '__')
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          OUT="OBD_Android_V${VERSION}.apk"
+          cp "$APK" "$GITHUB_WORKSPACE/out/$OUT"
+          (cd "$GITHUB_WORKSPACE/out" && sha256sum "$OUT" > "$OUT.sha256" && cat "$OUT.sha256")
+          echo "APP_VERSION=$VERSION" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        if: steps.src.outputs.ok == 'true'
+        with:
+          name: OBD-Android-V${{ env.APP_VERSION }}-APK
+          path: out/
+          if-no-files-found: error
+          retention-days: 30

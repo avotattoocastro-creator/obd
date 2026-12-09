@@ -1,0 +1,54 @@
+name: HW · CAD caja (STEP/STL)
+
+# Cada script hardware/freecad/*.py (CadQuery) genera sus STEP/STL en hardware/freecad/out.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'hardware/freecad/*.py'
+      - '.github/workflows/hw-cad.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hw-cad-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cad:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CadQuery
+        run: pip install cadquery==2.4.0 "numpy<2"
+      - name: Build
+        working-directory: hardware/freecad
+        run: |
+          set -o pipefail
+          ls *.py >/dev/null 2>&1 || { echo "::notice::Sin scripts CAD todavía"; exit 0; }
+          mkdir -p out
+          for f in *.py; do
+            echo "== $f"
+            if ! python "$f" 2>&1 | tee -a out/build.log; then
+              tail -25 out/build.log | while IFS= read -r l; do echo "::error::${l//%/%25}"; done
+              exit 1
+            fi
+          done
+      - name: Guardar en la rama
+        run: |
+          [ -d hardware/freecad/out ] || exit 0
+          git config user.name "avo-cad-bot"; git config user.email "avo-cad-bot@users.noreply.github.com"
+          git add hardware/freecad/out
+          git commit -m "HW CAD: STEP/STL generados en el CI [skip ci]" || echo "sin cambios"
+          git pull --rebase -q origin ${{ github.ref_name }} && git push origin HEAD:${{ github.ref_name }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: HW-CAD
+          path: hardware/freecad/out
+          if-no-files-found: ignore
