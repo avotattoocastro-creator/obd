@@ -1,4 +1,4 @@
-ERC report (2026-12-09T23:29:38+0000, Encoding UTF8)
+ERC report (2026-12-09T23:32:17+0000, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -248,9 +248,6 @@ Report includes: Errors, Warnings, Exclusions
 [lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
     ; warning
     @(172.72 mm, 30.48 mm): Symbol #PWR048 [+3V3]
-[footprint_link_issues]: Footprint 'SOIC-8_5.275x5.275mm_P1.27mm' not found in library 'Package_SO'.
-    ; warning
-    @(172.72 mm, 43.18 mm): Symbol U5 [W25Q128JVS]
 [lib_symbol_mismatch]: Symbol 'W25Q128JVS' doesn't match copy in library 'Memory_Flash'
     ; warning
     @(172.72 mm, 43.18 mm): Symbol U5 [W25Q128JVS]
@@ -449,4 +446,4 @@ Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /Radio ESP32-C6 y USB-C/
 
- ** ERC messages: 146  Errors 0  Warnings 146
+ ** ERC messages: 145  Errors 0  Warnings 145

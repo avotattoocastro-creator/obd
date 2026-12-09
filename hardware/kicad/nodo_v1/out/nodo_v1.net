@@ -1,7 +1,7 @@
 (export (version "E")
   (design
     (source "/w/hardware/kicad/nodo_v1/obd.kicad_sch")
-    (date "2026-12-09T23:29:39+0000")
+    (date "2026-12-09T23:32:17+0000")
     (tool "Eeschema 9.0.9")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
@@ -1005,10 +1005,10 @@
       (tstamps "ec35c76f-96c5-50b6-b02f-1d2246a8ce5c"))
     (comp (ref "U5")
       (value "W25Q128JVSIQ")
-      (footprint "Package_SO:SOIC-8_5.275x5.275mm_P1.27mm")
+      (footprint "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm")
       (datasheet "http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf")
       (fields
-        (field (name "Footprint") "Package_SO:SOIC-8_5.275x5.275mm_P1.27mm")
+        (field (name "Footprint") "Package_SO:SOIC-8_5.3x5.3mm_P1.27mm")
         (field (name "Datasheet") "http://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf")
         (field (name "Description")))
       (libsource (lib "Memory_Flash") (part "W25Q128JVS") (description "128Mb Serial Flash Memory, Standard/Dual/Quad SPI, SOIC-8"))
