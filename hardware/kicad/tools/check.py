@@ -12,6 +12,7 @@ comps=find(find(N,'components')[0],'comp')
 print('components in netlist:',len(comps),' design (excl. flags):',len([p for p in design.parts if not p['ref'].startswith('#')]))
 exp={}
 for p in design.parts:
+    if p['ref'].startswith('#'): continue
     for pin,net in p['pins'].items():
         if net=='NC': continue
         exp.setdefault(net,set()).add((p['ref'],pin))

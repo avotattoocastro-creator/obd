@@ -68,6 +68,7 @@ C('10uF 50V', 'VBAT', 'GND', S, C1206)
 C('100nF 50V', 'VBAT', 'GND', S, C0603)
 P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'VBAT_IN'}, S)
 P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'VBAT'}, S)
+P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'VBAT_F'}, S)
 P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'GND'}, S)
 P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'GND_CHASSIS'}, S)
 # buck 5 V
@@ -81,7 +82,7 @@ C('4.7uF 50V', 'VBAT', 'GND', S, C1206)
 C('4.7uF 50V', 'VBAT', 'GND', S, C1206)
 C('1uF', 'BUCK_VCC', 'GND', S, C0603)
 C('100nF', 'BUCK_BOOT', 'BUCK_SW', S)
-P('L', 'Device:L', '22uH 1.5A', 'Inductor_SMD:L_Bourns_SRR6028', {'1': 'BUCK_SW', '2': '+5V'}, S)
+P('L', 'Device:L', '22uH 1.5A', 'Inductor_SMD:L_Bourns_SRN6045TA', {'1': 'BUCK_SW', '2': '+5V'}, S)
 R('100k 1%', '+5V', 'BUCK_FB', S)
 R('24.9k 1%', 'BUCK_FB', 'GND', S)
 C('22uF 10V', '+5V', 'GND', S, C0805)
@@ -127,6 +128,7 @@ C('4.7uF', '+3V3', 'GND', S, C0603)
 C('100nF', '+3V3', 'GND', S)  # VDDUSB
 P('FB', 'Device:FerriteBead_Small', 'BLM15AG121', 'Inductor_SMD:L_0402_1005Metric', {'1': '+3V3', '2': '+3V3A'}, S)
 C('1uF', '+3V3A', 'GND', S)
+P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': '+3V3A'}, S)
 C('100nF', '+3V3A', 'GND', S)
 C('2.2uF', 'VCAP1', 'GND', S, C0603)
 C('2.2uF', 'VCAP2', 'GND', S, C0603)
@@ -143,7 +145,7 @@ C('6.8pF', 'LSE_OUT', 'GND', S)
 P('J', 'Connector:Conn_ARM_SWD_TagConnect_TC2030', 'SWD TC2030', None,
   {'1': '+3V3', '2': 'SWDIO', '3': 'NRST', '4': 'SWCLK', '5': 'GND', '6': 'SWO'}, S)
 # memoria
-P('U', 'Memory_Flash:W25Q128JVS', 'W25Q128JVSIQ', None, {
+P('U', 'Memory_Flash:W25Q128JVS', 'W25Q128JVSIQ', 'Package_SO:SOIC-8_5.275x5.275mm_P1.27mm', {
     '1': 'QSPI_NCS', '2': 'QSPI_IO1', '3': 'QSPI_IO2', '4': 'GND', '5': 'QSPI_IO0',
     '6': 'QSPI_CLK', '7': 'QSPI_IO3', '8': '+3V3'}, S)
 C('100nF', '+3V3', 'GND', S)
@@ -213,7 +215,7 @@ R('10k', 'ESP_IO8', '+3V3', S)
 P('J', 'Connector:Conn_01x06_Pin', 'Prog ESP32 (pads)', 'Connector_PinHeader_1.27mm:PinHeader_1x06_P1.27mm_Vertical', {
     '1': '+3V3', '2': 'ESP_EN', '3': 'ESP_BOOT', '4': 'ESP_USB_DM', '5': 'ESP_USB_DP', '6': 'GND'}, S)
 # USB-C
-P('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C', None, {
+P('J', 'Connector:USB_C_Receptacle_USB2.0_16P', 'USB-C', 'Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12', {
     'A1': 'GND', 'A12': 'GND', 'B1': 'GND', 'B12': 'GND', 'A4': 'VBUS', 'A9': 'VBUS', 'B4': 'VBUS', 'B9': 'VBUS',
     'A5': 'USB_CC1', 'B5': 'USB_CC2', 'A6': 'USB_DP', 'B6': 'USB_DP', 'A7': 'USB_DM', 'B7': 'USB_DM',
     'A8': 'NC', 'B8': 'NC', 'S1': 'GND'}, S)
