@@ -147,7 +147,7 @@ C('6.8pF', 'LSE_OUT', 'GND', S)
 P('J', 'Connector:Conn_ARM_SWD_TagConnect_TC2030', 'SWD TC2030', None,
   {'1': '+3V3', '2': 'SWDIO', '3': 'NRST', '4': 'SWCLK', '5': 'GND', '6': 'SWO'}, S)
 # memoria
-P('U', 'Memory_Flash:W25Q128JVS', 'W25Q128JVSIQ', 'Package_SO:SOIC-8_5.275x5.275mm_P1.27mm', {
+P('U', 'Memory_Flash:W25Q128JVS', 'W25Q128JVSIQ', 'Package_SO:SOIC-8_5.3x5.3mm_P1.27mm', {
     '1': 'QSPI_NCS', '2': 'QSPI_IO1', '3': 'QSPI_IO2', '4': 'GND', '5': 'QSPI_IO0',
     '6': 'QSPI_CLK', '7': 'QSPI_IO3', '8': '+3V3'}, S)
 C('100nF', '+3V3', 'GND', S)

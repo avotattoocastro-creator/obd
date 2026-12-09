@@ -25,5 +25,6 @@ Plantilla: fecha · rama · qué cambia · commits · ejecución de CI · nivel 
   confirmados en la hoja de datos de NXP). Q1 → equivalente VBsemi. SW1 TL3342 → **TS-1088** (pieza básica de JLC).
   Y2 32,768 kHz → huella **3215** (Epson FC-135, CL 7 pF). R21/R22 510 Ω → **2512 1 W** (más margen y existencias; pendiente CI).
 - Sin cambiar: LED RGB (falta el patillaje del 1615) y buck LMR36510 (pocas existencias; requiere rediseño).
-- `__pycache__` fuera del repositorio.
+- Huella de la flash W25Q corregida a `SOIC-8_5.3x5.3mm_P1.27mm` (nombre de KiCad 9). `__pycache__` fuera del repositorio.
+- Coste recalculado: sin cambio apreciable (≈54 € / 23,6 € / 21,4 €). R21/R22: UniOhm 25121WF5100T4E (C620888, 8160 uds).
 - Validación: netlist local igual al diseño (103 componentes, BAD 0). ERC en CI.

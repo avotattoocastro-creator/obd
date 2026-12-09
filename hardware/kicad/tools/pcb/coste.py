@@ -19,7 +19,7 @@ BOM = [
     ('U3', 'LDO TLV75733PDBVR 3,3 V 1 A', 1, 'C485517', 5, ''),
     ('U5', 'Flash W25Q128JVSIQ 16 MB', 1, 'C97521', 8, ''),
     ('U6', 'Elemento seguro ATECC608B-MAHDA', 1, 'C1518773', 9, ''),
-    ('U7,U8', 'Transceptor CAN FD TJA1462AT (SOIC-8)', 2, 'C3234095', 8, 'CAMBIO: TCAN1462 casi sin stock; confirmar VIO en pin 5 o usar TCAN1044AVDRQ1 C3234993'),
+    ('U7,U8', 'Transceptor CAN FD TJA1462AT (SOIC-8)', 2, 'C3234095', 8, 'CAMBIO: TCAN1462 casi sin stock; VIO en pin 5 confirmado (hoja NXP)'),
     ('U9', 'K-line L9637D', 1, 'C153038', 8, ''),
     ('U11', 'ESD USB USBLC6-2SC6', 1, 'C2827654', 6, ''),
     ('D3,D4', 'ESD CAN NUP2105LT1G', 2, 'C2890118', 3, ''),
@@ -57,7 +57,7 @@ BOM = [
     ('R10,R11', 'Res. 4,7 k 0402', 2, 'C25900', 2, ''),
     ('R12-R14', 'Res. 1 k 0402', 3, 'C11702', 2, ''),
     ('R27,R28', 'Res. 5,1 k 0402', 2, 'C25905', 2, ''),
-    ('R21,R22', 'Res. 510 0,75 W 2010', 2, 'C877493', 2, 'POCO STOCK (120 uds)'),
+    ('R21,R22', 'Res. 510 1 W 2512 (UniOhm 25121WF5100T4E)', 2, 'C620888', 2, 'CAMBIO: 2010 con 120 uds -> 2512 con 8160'),
 ]
 OTHER = [  # fuera de JLCPCB: estimaciones, USD por unidad para 5 / 100 / 1000
     ('J1', 'Conector OBD-II J1962 macho para PCB (16 pines, soldado a mano)', [2.50, 1.20, 0.70], 'ESTIMACIÓN: no está en JLCPCB; proveedor por confirmar'),
