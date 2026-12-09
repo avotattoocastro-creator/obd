@@ -1,0 +1,452 @@
+ERC report (2026-12-09T21:32:50+0000, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(33.02 mm, 40.64 mm): Symbol #PWR001 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'obd'.
+    ; warning
+    @(22.86 mm, 49.53 mm): Symbol J1 [J1962_Male]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(36.83 mm, 83.82 mm): Symbol #PWR010 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(82.55 mm, 45.72 mm): Symbol #PWR002 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(85.09 mm, 45.72 mm): Symbol #PWR003 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(87.63 mm, 83.82 mm): Symbol #PWR011 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(134.62 mm, 38.10 mm): Symbol #PWR004 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(40.64 mm, 135.89 mm): Symbol #PWR020 [+5V]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(20.32 mm, 152.40 mm): Symbol #PWR019 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(123.19 mm, 99.06 mm): Symbol #PWR012 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(81.28 mm, 135.89 mm): Symbol #PWR022 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(60.96 mm, 152.40 mm): Symbol #PWR021 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(81.28 mm, 143.51 mm): Symbol #PWR023 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(101.60 mm, 135.89 mm): Symbol #PWR024 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(143.51 mm, 99.06 mm): Symbol #PWR013 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(101.60 mm, 143.51 mm): Symbol #PWR025 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(20.32 mm, 176.53 mm): Symbol #PWR032 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(119.38 mm, 135.89 mm): Symbol #PWR026 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(119.38 mm, 143.51 mm): Symbol #PWR027 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(60.96 mm, 176.53 mm): Symbol #PWR033 [+5V]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(133.35 mm, 135.89 mm): Symbol #PWR028 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(184.15 mm, 66.04 mm): Symbol #PWR005 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(133.35 mm, 143.51 mm): Symbol #PWR029 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(176.53 mm, 102.87 mm): Symbol #PWR014 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(207.01 mm, 29.21 mm): Symbol #PWR006 [+5V]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(207.01 mm, 31.75 mm): Symbol #PWR008 [+5V]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(191.77 mm, 102.87 mm): Symbol #PWR015 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(214.63 mm, 39.37 mm): Symbol #PWR007 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(222.25 mm, 29.21 mm): Symbol #PWR009 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(168.91 mm, 156.21 mm): Symbol #PWR030 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(209.55 mm, 99.06 mm): Symbol #PWR016 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(186.69 mm, 156.21 mm): Symbol #PWR031 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(231.14 mm, 99.06 mm): Symbol #PWR017 [GND]
+[lib_symbol_issues]: Symbol 'Q_NMOS_GDS' not found in symbol library 'Device'
+    ; warning
+    @(257.81 mm, 40.64 mm): Symbol Q1 [Q_NMOS_GDS]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(248.92 mm, 104.14 mm): Symbol #PWR018 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(39.37 mm, 30.48 mm): Symbol #PWR090 [+5V]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(26.67 mm, 43.18 mm): Symbol #PWR091 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(39.37 mm, 50.80 mm): Symbol #PWR089 [GND]
+[lib_symbol_issues]: Symbol 'Q_NMOS_GSD' not found in symbol library 'Device'
+    ; warning
+    @(36.83 mm, 87.63 mm): Symbol Q3 [Q_NMOS_GSD]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(88.90 mm, 43.18 mm): Symbol #PWR094 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(39.37 mm, 92.71 mm): Symbol #PWR099 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(101.60 mm, 30.48 mm): Symbol #PWR093 [+5V]
+[lib_symbol_issues]: Symbol 'Q_NMOS_GSD' not found in symbol library 'Device'
+    ; warning
+    @(69.85 mm, 85.09 mm): Symbol Q4 [Q_NMOS_GSD]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(101.60 mm, 50.80 mm): Symbol #PWR092 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(87.63 mm, 74.93 mm): Symbol #PWR101 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(72.39 mm, 90.17 mm): Symbol #PWR100 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(87.63 mm, 82.55 mm): Symbol #PWR102 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(102.87 mm, 74.93 mm): Symbol #PWR103 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(102.87 mm, 82.55 mm): Symbol #PWR104 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(118.11 mm, 88.90 mm): Symbol #PWR105 [+3V3]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(133.35 mm, 74.93 mm): Symbol #PWR106 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(133.35 mm, 82.55 mm): Symbol #PWR107 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(97.79 mm, 133.35 mm): Symbol #PWR115 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(162.56 mm, 35.56 mm): Symbol #PWR095 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(149.86 mm, 74.93 mm): Symbol #PWR108 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(127.00 mm, 113.03 mm): Symbol #PWR116 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(149.86 mm, 82.55 mm): Symbol #PWR109 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(162.56 mm, 55.88 mm): Symbol #PWR096 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(165.10 mm, 88.90 mm): Symbol #PWR110 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(156.21 mm, 113.03 mm): Symbol #PWR117 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(180.34 mm, 74.93 mm): Symbol #PWR111 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(180.34 mm, 82.55 mm): Symbol #PWR112 [GND]
+[lib_symbol_mismatch]: Symbol 'NUP2105L' doesn't match copy in library 'Power_Protection'
+    ; warning
+    @(196.85 mm, 48.26 mm): Symbol D3 [NUP2105L]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(196.85 mm, 53.34 mm): Symbol #PWR097 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(199.39 mm, 86.36 mm): Symbol #PWR113 [GND]
+[lib_symbol_mismatch]: Symbol 'NUP2105L' doesn't match copy in library 'Power_Protection'
+    ; warning
+    @(218.44 mm, 48.26 mm): Symbol D4 [NUP2105L]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(218.44 mm, 53.34 mm): Symbol #PWR098 [GND]
+[lib_symbol_issues]: Symbol 'Q_PMOS_GSD' not found in symbol library 'Device'
+    ; warning
+    @(247.65 mm, 43.18 mm): Symbol Q2 [Q_PMOS_GSD]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(246.38 mm, 96.52 mm): Symbol #PWR114 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(50.80 mm, 36.83 mm): Symbol #PWR041 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(53.34 mm, 36.83 mm): Symbol #PWR036 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(33.02 mm, 57.15 mm): Symbol #PWR038 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(55.88 mm, 36.83 mm): Symbol #PWR039 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(58.42 mm, 36.83 mm): Symbol #PWR040 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(60.96 mm, 36.83 mm): Symbol #PWR043 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(63.50 mm, 36.83 mm): Symbol #PWR035 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(68.58 mm, 36.83 mm): Symbol #PWR042 [+3V3]
+[lib_symbol_mismatch]: Symbol 'STM32H563VITx' doesn't match copy in library 'MCU_ST_STM32H5'
+    ; warning
+    @(58.42 mm, 107.95 mm): Symbol U4 [STM32H563VITx]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(121.92 mm, 30.48 mm): Symbol #PWR045 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(119.38 mm, 45.72 mm): Symbol #PWR046 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(121.92 mm, 45.72 mm): Symbol #PWR044 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(172.72 mm, 30.48 mm): Symbol #PWR048 [+3V3]
+[footprint_link_issues]: Footprint 'SOIC-8_5.275x5.275mm_P1.27mm' not found in library 'Package_SO'.
+    ; warning
+    @(172.72 mm, 43.18 mm): Symbol U5 [W25Q128JVS]
+[lib_symbol_mismatch]: Symbol 'W25Q128JVS' doesn't match copy in library 'Memory_Flash'
+    ; warning
+    @(172.72 mm, 43.18 mm): Symbol U5 [W25Q128JVS]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(172.72 mm, 55.88 mm): Symbol #PWR047 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(58.42 mm, 176.53 mm): Symbol #PWR034 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(60.96 mm, 176.53 mm): Symbol #PWR037 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(17.78 mm, 195.58 mm): Symbol #PWR066 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(194.31 mm, 30.48 mm): Symbol #PWR049 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(38.10 mm, 195.58 mm): Symbol #PWR068 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(194.31 mm, 50.80 mm): Symbol #PWR050 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(17.78 mm, 203.20 mm): Symbol #PWR067 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(55.88 mm, 208.28 mm): Symbol #PWR069 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(71.12 mm, 208.28 mm): Symbol #PWR070 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(87.63 mm, 208.28 mm): Symbol #PWR071 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(104.14 mm, 208.28 mm): Symbol #PWR072 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(236.22 mm, 30.48 mm): Symbol #PWR051 [GND]
+[lib_symbol_mismatch]: Symbol 'Crystal_GND24' doesn't match copy in library 'Device'
+    ; warning
+    @(236.22 mm, 35.56 mm): Symbol Y1 [Crystal_GND24]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(120.65 mm, 207.01 mm): Symbol #PWR073 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(236.22 mm, 40.64 mm): Symbol #PWR052 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(16.51 mm, 247.65 mm): Symbol #PWR087 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(135.89 mm, 208.28 mm): Symbol #PWR074 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(31.75 mm, 247.65 mm): Symbol #PWR088 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(151.13 mm, 209.55 mm): Symbol #PWR075 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(166.37 mm, 210.82 mm): Symbol #PWR076 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(283.21 mm, 35.56 mm): Symbol #PWR053 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(299.72 mm, 30.48 mm): Symbol #PWR054 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(299.72 mm, 38.10 mm): Symbol #PWR055 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(220.98 mm, 209.55 mm): Symbol #PWR077 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(237.49 mm, 210.82 mm): Symbol #PWR078 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(316.23 mm, 30.48 mm): Symbol #PWR056 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(316.23 mm, 38.10 mm): Symbol #PWR057 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(254.00 mm, 195.58 mm): Symbol #PWR079 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(254.00 mm, 203.20 mm): Symbol #PWR080 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(332.74 mm, 30.48 mm): Symbol #PWR058 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(332.74 mm, 38.10 mm): Symbol #PWR059 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(269.24 mm, 212.09 mm): Symbol #PWR081 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(284.48 mm, 195.58 mm): Symbol #PWR082 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(284.48 mm, 203.20 mm): Symbol #PWR083 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(349.25 mm, 30.48 mm): Symbol #PWR060 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(349.25 mm, 38.10 mm): Symbol #PWR061 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(365.76 mm, 30.48 mm): Symbol #PWR062 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(300.99 mm, 210.82 mm): Symbol #PWR084 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(365.76 mm, 38.10 mm): Symbol #PWR063 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(316.23 mm, 210.82 mm): Symbol #PWR085 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(382.27 mm, 30.48 mm): Symbol #PWR064 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(382.27 mm, 38.10 mm): Symbol #PWR065 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(387.35 mm, 193.04 mm): Symbol #PWR086 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(46.99 mm, 30.48 mm): Symbol #PWR118 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(46.99 mm, 81.28 mm): Symbol #PWR119 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(92.71 mm, 68.58 mm): Symbol #PWR121 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(16.51 mm, 118.11 mm): Symbol #PWR131 [+3V3]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(30.48 mm, 116.84 mm): Symbol #PWR132 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(100.33 mm, 68.58 mm): Symbol #PWR120 [GND]
+[lib_symbol_mismatch]: Symbol '+5V' doesn't match copy in library 'power'
+    ; warning
+    @(76.20 mm, 97.79 mm): Symbol #PWR135 [+5V]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(45.72 mm, 116.84 mm): Symbol #PWR133 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(60.96 mm, 116.84 mm): Symbol #PWR134 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(153.67 mm, 27.94 mm): Symbol #PWR122 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(153.67 mm, 40.64 mm): Symbol #PWR123 [GND]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(185.42 mm, 48.26 mm): Symbol #PWR124 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(213.36 mm, 30.48 mm): Symbol #PWR125 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(213.36 mm, 38.10 mm): Symbol #PWR126 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(228.60 mm, 30.48 mm): Symbol #PWR127 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(228.60 mm, 38.10 mm): Symbol #PWR128 [GND]
+[lib_symbol_mismatch]: Symbol '+3V3' doesn't match copy in library 'power'
+    ; warning
+    @(243.84 mm, 45.72 mm): Symbol #PWR129 [+3V3]
+[lib_symbol_mismatch]: Symbol 'GND' doesn't match copy in library 'power'
+    ; warning
+    @(257.81 mm, 45.72 mm): Symbol #PWR130 [GND]
+
+***** Sheet /Conector OBD y alimentacion/
+
+***** Sheet /MCU STM32H563, memoria y seguridad/
+
+***** Sheet /CAN y K-line/
+
+***** Sheet /Radio ESP32-C6 y USB-C/
+
+ ** ERC messages: 146  Errors 0  Warnings 146

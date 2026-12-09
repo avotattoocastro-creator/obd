@@ -1,0 +1,60 @@
+Failed to parse 'upgrade', did you mean 'erc'
+Usage: sch [--help] {erc,export}
+
+Schematics
+
+Optional arguments:
+  -h, --help  Shows help message and exits 
+
+Subcommands:
+  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+  export     Export utilities (netlist, pdf, bom, etc)
+upgrade alimentacion.kicad_sch falló
+Failed to parse 'upgrade', did you mean 'erc'
+Usage: sch [--help] {erc,export}
+
+Schematics
+
+Optional arguments:
+  -h, --help  Shows help message and exits 
+
+Subcommands:
+  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+  export     Export utilities (netlist, pdf, bom, etc)
+upgrade buses_obd.kicad_sch falló
+Failed to parse 'upgrade', did you mean 'erc'
+Usage: sch [--help] {erc,export}
+
+Schematics
+
+Optional arguments:
+  -h, --help  Shows help message and exits 
+
+Subcommands:
+  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+  export     Export utilities (netlist, pdf, bom, etc)
+upgrade mcu.kicad_sch falló
+Failed to parse 'upgrade', did you mean 'erc'
+Usage: sch [--help] {erc,export}
+
+Schematics
+
+Optional arguments:
+  -h, --help  Shows help message and exits 
+
+Subcommands:
+  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+  export     Export utilities (netlist, pdf, bom, etc)
+upgrade obd.kicad_sch falló
+Failed to parse 'upgrade', did you mean 'erc'
+Usage: sch [--help] {erc,export}
+
+Schematics
+
+Optional arguments:
+  -h, --help  Shows help message and exits 
+
+Subcommands:
+  erc        Runs the Electrical Rules Check (ERC) on the schematic and creates a report
+  export     Export utilities (netlist, pdf, bom, etc)
+upgrade radio_usb.kicad_sch falló

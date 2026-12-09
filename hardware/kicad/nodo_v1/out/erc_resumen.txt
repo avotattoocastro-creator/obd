@@ -1,0 +1,4 @@
+Severidad: {'warning': 146}
+warning     2  footprint_link_issues
+warning     4  lib_symbol_issues
+warning   140  lib_symbol_mismatch
