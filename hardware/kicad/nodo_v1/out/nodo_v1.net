@@ -1,7 +1,7 @@
 (export (version "E")
   (design
     (source "/w/hardware/kicad/nodo_v1/obd.kicad_sch")
-    (date "2026-12-09T21:32:52+0000")
+    (date "2026-12-09T21:35:54+0000")
     (tool "Eeschema 9.0.9")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
