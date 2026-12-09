@@ -19,3 +19,11 @@ Plantilla: fecha · rama · qué cambia · commits · ejecución de CI · nivel 
   (`out_stock/stock_jlc.json`) y la tarifa publicada de montaje JLCPCB; genera una hoja con Resumen y Componentes.
 - Resultado: ≈54 € (5 uds), ≈23,6 € (100), ≈21,4 € (1000). PCB, caja, envío y conector J1962 son estimaciones.
 - Validación: CALCULADO. Precios de componentes consultados en JLC el 2026-12-09.
+
+## 2026-12-09 · `claude/coste-hardware` · Cambios de piezas por existencias y coste
+- U4 STM32H563VIT6 → **VGT6** (mismo patillaje, 1 MB). U7/U8 → **TJA1462AT** (pin 5 VIO a 3V3 y pin 8 STB activo alto,
+  confirmados en la hoja de datos de NXP). Q1 → equivalente VBsemi. SW1 TL3342 → **TS-1088** (pieza básica de JLC).
+  Y2 32,768 kHz → huella **3215** (Epson FC-135, CL 7 pF). R21/R22 510 Ω → **2512 1 W** (más margen y existencias; pendiente CI).
+- Sin cambiar: LED RGB (falta el patillaje del 1615) y buck LMR36510 (pocas existencias; requiere rediseño).
+- `__pycache__` fuera del repositorio.
+- Validación: netlist local igual al diseño (103 componentes, BAD 0). ERC en CI.

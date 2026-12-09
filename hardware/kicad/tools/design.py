@@ -17,6 +17,7 @@ R0402 = 'Resistor_SMD:R_0402_1005Metric'
 R0603 = 'Resistor_SMD:R_0603_1608Metric'
 R1206 = 'Resistor_SMD:R_1206_3216Metric'
 R2010 = 'Resistor_SMD:R_2010_5025Metric'
+R2512 = 'Resistor_SMD:R_2512_6332Metric'
 C0402 = 'Capacitor_SMD:C_0402_1005Metric'
 C0603 = 'Capacitor_SMD:C_0603_1608Metric'
 C0805 = 'Capacitor_SMD:C_0805_2012Metric'
@@ -62,8 +63,8 @@ P('D', 'Device:D_TVS', 'SMCJ26CA', 'Diode_SMD:D_SMC', {'1': 'VBAT_F', '2': 'GND'
 P('U', 'Power_Management:LM74700', 'LM74700-Q1', 'Package_TO_SOT_SMD:SOT-23-6',
   {'1': 'LM74700_VCAP', '2': 'GND', '3': 'VBAT_F', '4': 'VBAT', '5': 'LM74700_GATE', '6': 'VBAT_F'}, S)
 C('100nF', 'LM74700_VCAP', 'VBAT_F', S)
-P('Q', 'Device:Q_NMOS_GDS', 'IPD50N06S4L-12 (60V)', 'Package_TO_SOT_SMD:TO-252-2',
-  {'1': 'LM74700_GATE', '2': 'VBAT', '3': 'VBAT_F'}, S)
+P('Q', 'Device:Q_NMOS_GDS', 'IPD50N06S4L-12-VB (60V)', 'Package_TO_SOT_SMD:TO-252-2',
+  {'1': 'LM74700_GATE', '2': 'VBAT', '3': 'VBAT_F'}, S, mpn='VBsemi IPD50N06S4L-12-VB (LCSC C7428997)')
 C('10uF 50V', 'VBAT', 'GND', S, C1206)
 C('100nF 50V', 'VBAT', 'GND', S, C0603)
 P('#FLG', 'power:PWR_FLAG', 'PWR_FLAG', None, {'1': 'VBAT_IN'}, S)
@@ -121,7 +122,8 @@ mcu = {
 }
 for n in range(1, 101):
     mcu.setdefault(str(n), 'NC')
-P('U', 'MCU_ST_STM32H5:STM32H563VITx', 'STM32H563VIT6', None, mcu, S)
+# VGT6: mismo encapsulado y patillaje que VIT6, 1 MB de flash (VIT6 sin existencias en JLC)
+P('U', 'MCU_ST_STM32H5:STM32H563VITx', 'STM32H563VGT6', None, mcu, S, mpn='STM32H563VGT6 (LCSC C18221950)')
 for _ in range(5):
     C('100nF', '+3V3', 'GND', S)
 C('4.7uF', '+3V3', 'GND', S, C0603)
@@ -138,8 +140,8 @@ P('Y', 'Device:Crystal_GND24', '25MHz', 'Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm
   {'1': 'HSE_IN', '2': 'GND', '3': 'HSE_OUT', '4': 'GND'}, S)
 C('10pF', 'HSE_IN', 'GND', S)
 C('10pF', 'HSE_OUT', 'GND', S)
-P('Y', 'Device:Crystal', '32.768kHz', 'Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm',
-  {'1': 'LSE_IN', '2': 'LSE_OUT'}, S)
+P('Y', 'Device:Crystal', '32.768kHz 7pF', 'Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm',
+  {'1': 'LSE_IN', '2': 'LSE_OUT'}, S, mpn='Epson FC-135 32.7680KA-AG3 (LCSC C7275970)')
 C('6.8pF', 'LSE_IN', 'GND', S)
 C('6.8pF', 'LSE_OUT', 'GND', S)
 P('J', 'Connector:Conn_ARM_SWD_TagConnect_TC2030', 'SWD TC2030', None,
@@ -162,19 +164,21 @@ P('D', 'Device:LED_RGBA', 'LED RGB anodo comun', 'LED_SMD:LED_RGB_1210',
 R('1k', 'LED_R', 'LED_R_K', S)
 R('1k', 'LED_G', 'LED_G_K', S)
 R('1k', 'LED_B', 'LED_B_K', S)
-P('SW', 'Switch:SW_Push', 'Pulsador', 'Button_Switch_SMD:SW_SPST_TL3342', {'1': 'BTN', '2': 'GND'}, S)
+P('SW', 'Switch:SW_Push', 'Pulsador TS-1088', 'Button_Switch_SMD:SW_SPST_TS-1088-xR020', {'1': 'BTN', '2': 'GND'}, S,
+  mpn='XUNPU TS-1088-AR02016 (LCSC C720477)')
 R('10k', 'BTN', '+3V3', S)
 C('100nF', 'BTN', 'GND', S)
 
 # ---------------------------------------------------------------- buses_obd
 S = 'buses_obd'
 for ch, (h, l) in {1: ('OBD_CAN1_H', 'OBD_CAN1_L'), 2: ('OBD_CAN2_H', 'OBD_CAN2_L')}.items():
-    P('U', 'Interface_CAN_LIN:TJA1051T-3', 'TCAN1462-Q1 / TJA1463', None, {
+    # TJA1462AT: pin 5 = VIO (3V3), pin 8 = STB activo alto (reposo hasta que el firmware lo baja)
+    P('U', 'Interface_CAN_LIN:TJA1051T-3', 'TJA1462AT', None, {
         '1': f'CAN{ch}_TX', '2': 'GND', '3': '+5V', '4': f'CAN{ch}_RX', '5': '+3V3',
-        '6': l, '7': h, '8': f'CAN{ch}_S'}, S)
+        '6': l, '7': h, '8': f'CAN{ch}_S'}, S, mpn='NXP TJA1462AT/0Z (LCSC C3234095)')
     C('100nF', '+5V', 'GND', S)
     C('100nF', '+3V3', 'GND', S)
-    R('10k', f'CAN{ch}_S', '+3V3', S)  # silencioso por defecto hasta que el firmware arranca
+    R('10k', f'CAN{ch}_S', '+3V3', S)  # en reposo (STB alto) hasta que el firmware arranca
     P('D', 'Power_Protection:NUP2105L', 'NUP2105L', None, {'1': h, '2': l, '3': 'GND'}, S)
 # K-line
 P('U', 'obd:L9637D', 'L9637D', None, {
@@ -189,8 +193,8 @@ R('10k', 'KPU_G', 'KPU_DRV', S)
 P('Q', 'Device:Q_NMOS_GSD', '2N7002', SOT23, {'1': 'KLINE_PU_EN', '2': 'GND', '3': 'KPU_DRV'}, S)
 R('100k', 'KLINE_PU_EN', 'GND', S)
 P('D', 'Device:D', 'BAS16', SOD323, {'1': 'KPU_D', '2': 'KPU_SW'}, S)
-R('510 0.75W', 'KPU_D', 'OBD_K', S, R2010)
-R('510 0.75W', 'KPU_D', 'OBD_L', S, R2010)
+R('510 1W', 'KPU_D', 'OBD_K', S, R2512)
+R('510 1W', 'KPU_D', 'OBD_L', S, R2512)
 # excitacion L-line (init 5 baudios ISO 9141)
 P('Q', 'Device:Q_NMOS_GSD', '2N7002', SOT23, {'1': 'LLINE_TX', '2': 'GND', '3': 'OBD_L'}, S)
 R('100k', 'LLINE_TX', 'GND', S)
