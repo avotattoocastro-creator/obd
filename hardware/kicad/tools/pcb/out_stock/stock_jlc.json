@@ -1,5 +1,5 @@
 {
- "date_utc": "2026-12-09 23:10 UTC",
+ "date_utc": "2026-12-09 23:29 UTC",
  "api": "https://jlcpcb.com/api/overseas-pcb-order/v1/shoppingCart/smtGood/selectSmtComponentList",
  "parts": {},
  "search": {
@@ -342,7 +342,7 @@
     "mpn": "W25Q128JVSIQ",
     "maker": "Winbond Elec",
     "package": "SOIC-8-208mil",
-    "stock": 72423,
+    "stock": 72418,
     "library": "base",
     "prices": [
      [
@@ -832,7 +832,7 @@
     "mpn": "USBLC6-2SC6",
     "maker": "TECH PUBLIC",
     "package": "SOT-23-6",
-    "stock": 173353,
+    "stock": 173299,
     "library": "expand",
     "prices": [
      [
@@ -1147,7 +1147,7 @@
     "mpn": "USBLC6-2SC6",
     "maker": "STMicroelectronics",
     "package": "SOT-23-6L",
-    "stock": 3791,
+    "stock": 3762,
     "library": "expand",
     "prices": [
      [
@@ -2312,7 +2312,7 @@
     "mpn": "2N7002",
     "maker": "Jiangsu Changjing Electronics Technology Co., Ltd.",
     "package": "SOT-23",
-    "stock": 5125581,
+    "stock": 5125467,
     "library": "base",
     "prices": [
      [
@@ -3016,7 +3016,7 @@
     "mpn": "SS14",
     "maker": "MDD(Microdiode Semiconductor)",
     "package": "SMA(DO-214AC)",
-    "stock": 1924928,
+    "stock": 1924913,
     "library": "base",
     "prices": [
      [
@@ -3815,7 +3815,7 @@
     "mpn": "TYPE-C-31-M-12",
     "maker": "Korean Hroparts Elec",
     "package": "SMD",
-    "stock": 211828,
+    "stock": 211881,
     "library": "expand",
     "prices": [
      [
@@ -4831,7 +4831,7 @@
     "mpn": "GL-1615RGB01-B",
     "maker": "Gui guang light",
     "package": "SMD-4P,1.6x1.5mm",
-    "stock": 15083,
+    "stock": 15068,
     "library": "expand",
     "prices": [
      [
@@ -5255,7 +5255,7 @@
     "mpn": "CL05B104KO5NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0402",
-    "stock": 38850196,
+    "stock": 38853777,
     "library": "base",
     "prices": [
      [
@@ -5330,7 +5330,7 @@
     "mpn": "CL31A106KBHNNNE",
     "maker": "Samsung Electro-Mechanics",
     "package": "1206",
-    "stock": 3647365,
+    "stock": 3647061,
     "library": "base",
     "prices": [
      [
@@ -5386,7 +5386,7 @@
     "mpn": "CC0603KRX7R9BB104",
     "maker": "YAGEO",
     "package": "0603",
-    "stock": 33903105,
+    "stock": 33902730,
     "library": "base",
     "prices": [
      [
@@ -5480,7 +5480,7 @@
     "mpn": "CL31B475KBHNNNE",
     "maker": "Samsung Electro-Mechanics",
     "package": "1206",
-    "stock": 210967,
+    "stock": 210899,
     "library": "expand",
     "prices": [
      [
@@ -5517,7 +5517,7 @@
     "mpn": "CL10A105KB8NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0603",
-    "stock": 15971764,
+    "stock": 15971470,
     "library": "base",
     "prices": [
      [
@@ -5592,7 +5592,7 @@
     "mpn": "CL21A226MAQNNNE",
     "maker": "Samsung Electro-Mechanics",
     "package": "0805",
-    "stock": 4487227,
+    "stock": 4490249,
     "library": "base",
     "prices": [
      [
@@ -5957,7 +5957,7 @@
     "mpn": "CL05A105KA5NQNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0402",
-    "stock": 8496727,
+    "stock": 8499540,
     "library": "base",
     "prices": [
      [
@@ -6032,7 +6032,7 @@
     "mpn": "CL10A225KO8NNNC",
     "maker": "Samsung Electro-Mechanics",
     "package": "0603",
-    "stock": 3223564,
+    "stock": 3223514,
     "library": "base",
     "prices": [
      [
@@ -6162,7 +6162,7 @@
     "mpn": "0402WGF1002TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 31321197,
+    "stock": 31320863,
     "library": "base",
     "prices": [
      [
@@ -6237,7 +6237,7 @@
     "mpn": "0402WGF1003TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 14875750,
+    "stock": 14875490,
     "library": "base",
     "prices": [
      [
@@ -6293,7 +6293,7 @@
     "mpn": "0402WGF4701TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 12661813,
+    "stock": 12661756,
     "library": "base",
     "prices": [
      [
@@ -6349,7 +6349,7 @@
     "mpn": "0402WGF1001TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 24678080,
+    "stock": 24708338,
     "library": "base",
     "prices": [
      [
@@ -6424,7 +6424,7 @@
     "mpn": "0402WGF5101TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 5722314,
+    "stock": 5722310,
     "library": "base",
     "prices": [
      [
@@ -6480,7 +6480,7 @@
     "mpn": "0402WGF2002TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 3836315,
+    "stock": 3836280,
     "library": "base",
     "prices": [
      [
@@ -6611,7 +6611,7 @@
     "mpn": "0402WGF1004TCE",
     "maker": "UNI-ROYAL(Uniroyal Elec)",
     "package": "0402",
-    "stock": 3441621,
+    "stock": 3441553,
     "library": "base",
     "prices": [
      [
@@ -7652,7 +7652,7 @@
     "mpn": "TS-1088-AR02016",
     "maker": "XUNPU",
     "package": "SMD,4x3mm",
-    "stock": 720336,
+    "stock": 720240,
     "library": "base",
     "prices": [
      [
@@ -8534,6 +8534,152 @@
      ]
     ],
     "describe": "SOT-23-6 DC-DC Converters ROHS"
+   }
+  ],
+  "25121WF5100T4E": [
+   {
+    "lcsc": "C620888",
+    "mpn": "25121WF5100T4E",
+    "maker": "UNI-ROYAL(Uniroyal Elec)",
+    "package": "2512",
+    "stock": 8160,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0382
+     ],
+     [
+      100,
+      0.031
+     ],
+     [
+      300,
+      0.027
+     ],
+     [
+      1000,
+      0.0248
+     ],
+     [
+      4000,
+      0.0203
+     ],
+     [
+      8000,
+      0.0192
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1W 200V 510Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "RC2512FK-07510RL": [
+   {
+    "lcsc": "C137022",
+    "mpn": "RC2512FK-07510RL",
+    "maker": "YAGEO",
+    "package": "2512",
+    "stock": 3593,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0632
+     ],
+     [
+      100,
+      0.0531
+     ],
+     [
+      300,
+      0.048
+     ],
+     [
+      1000,
+      0.0442
+     ],
+     [
+      4000,
+      0.037
+     ],
+     [
+      8000,
+      0.0354
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1W 200V 510Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
+   }
+  ],
+  "CRCW2512510RFKEG": [
+   {
+    "lcsc": "C2125401",
+    "mpn": "CRCW2512510RFKEG",
+    "maker": "Vishay Intertech",
+    "package": "2512",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.0328
+     ],
+     [
+      10,
+      0.0328
+     ],
+     [
+      12,
+      0.0328
+     ],
+     [
+      200,
+      0.0127
+     ],
+     [
+      500,
+      0.0122
+     ],
+     [
+      1000,
+      0.012
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1W 300V 510Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
+   },
+   {
+    "lcsc": "C1710525",
+    "mpn": "CRCW2512510RFKEGHP",
+    "maker": "Vishay Intertech",
+    "package": "2512",
+    "stock": 0,
+    "library": "expand",
+    "prices": [
+     [
+      1,
+      0.1816
+     ],
+     [
+      10,
+      0.1816
+     ],
+     [
+      12,
+      0.1816
+     ],
+     [
+      200,
+      0.0702
+     ],
+     [
+      500,
+      0.0678
+     ],
+     [
+      1000,
+      0.0666
+     ]
+    ],
+    "describe": "-55℃~+155℃ 1.5W 500V 510Ω Thick Film Resistor ±1% ±100ppm/℃ 2512 Chip Resistor - Surface Mount ROHS"
    }
   ]
  }
